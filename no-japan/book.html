@@ -51,6 +51,13 @@ section{display:grid;gap:8px}
 .pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 9px;border-radius:999px;margin-left:8px;vertical-align:1px;white-space:nowrap}
 .pill.now{background:var(--ok-bg);color:var(--ok)} .pill.after{background:var(--tint);color:var(--muted)} .pill.wait{background:var(--warn-bg);color:var(--warn)}
 .why{font-size:14px}
+.share{font-size:14px;font-weight:500}
+.alt{font-size:13.5px;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px}
+.seg button{all:unset;cursor:pointer;padding:4px 12px;border-radius:999px;font-size:13.5px;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .row{display:grid;grid-template-columns:auto 22px 1fr auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
 .row input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--ok);cursor:pointer}
 .row .main{min-width:0;display:grid;gap:2px}
@@ -76,7 +83,12 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
   <header>
     <a class="back" href="./#v1">← All routes</a>
     <h1>Booking plan: with Casper, then Hong Kong</h1>
-    <p class="muted">For you and Ina, budget rooms. Seoul 16–23 Dec, Beijing 23–27, Shanghai 27–30, Suzhou 30 Dec–2 Jan, Hong Kong 2–5 Jan. Ranked in the order to book, most urgent first. Tick each one off as you book it; the ticks are saved on this device only.</p>
+    <p class="muted">For you and Ina. Rooms re-checked 22 Nov. Seoul 16–23 Dec, Beijing 23–27, Shanghai 27–30, Suzhou 30 Dec–2 Jan, Hong Kong 2–5 Jan. Ranked in the order to book, most urgent first. Tick each one off as you book it; the ticks are saved on this device only.</p>
+    <div class="controls"><span class="label">Rooms for</span>
+      <div class="seg who" role="group" aria-label="Rooms for">
+        <button type="button" id="w-two" data-who="two">Us two</button>
+        <button type="button" id="w-three" data-who="three">All three, with Casper</button>
+      </div></div>
     <div class="progress"><span><strong id="done-n">0</strong> of <span id="all-n">0</span> booked</span><span><strong id="done-p">NZ$0</strong> of <span id="all-p">NZ$0</span></span></div>
   </header>
 
@@ -117,15 +129,21 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 
 <script>
 const T = (from,to,date)=>`https://nz.trip.com/m/flights/${from}-to-${to}/tickets-${from}-${to}/?dcitycode=${from}&acitycode=${to}&ddate=${date}&triptype=0&classtype=0&adult=2&nonstoponly=off&locale=en-NZ&curr=NZD`;
-const TH = (city,id,a,b)=>`https://www.trip.com/hotels/detail/?cityId=${city}&hotelId=${id}&checkIn=${a}&checkOut=${b}&adult=2&crn=1&curr=NZD`;
+const TH = (city,id,a,b,ad=2)=>`https://www.trip.com/hotels/detail/?cityId=${city}&hotelId=${id}&checkIn=${a}&checkOut=${b}&adult=${ad}&crn=1&curr=NZD`;
 const BK = (slug,a,b)=>`https://www.booking.com/hotel/${slug}.en-gb.html?checkin=${a}&checkout=${b}&group_adults=2&no_rooms=1&selected_currency=NZD`;
 const R12306 = 'https://www.12306.cn/en/index.html';
 
 const RANKED = [
- {id:'seoul',st:'now',why:'Free to cancel until 2 Dec, so there’s no downside. A small guesthouse in Christmas week; budget rooms in Seoul are going fast.',
-  cat:'Rooms',t:'Seoul: BlueBird Guesthouse, Daeheung',d:'16–23 Dec · 7 nights',p:474,
-  li:['Double room, private bathroom, 2 adults · rated 8.7','Foreign guests only. You land at 20:15, so message the host with your arrival time (about 22:00)','Getting there: AREX all-stop train from Incheon to Gongdeok, then Line 6 one stop to Daeheung'],
-  go:[['Book on Booking.com',BK('kr/bluebird-guesthouse','2026-12-16','2026-12-23')]]},
+ {id:'seoul',st:'now',why:'Seoul is selling out: last week’s four picks have all gone. Book this first.',
+  cat:'Rooms',d:'16–23 Dec · 7 nights',opt:{
+  two:{t:'Seoul: Joy Guesthouse, Geumho',p:519,
+    li:['Double room, private bathroom, 2 adults · rated 8.8','Free cancellation until 2 Dec','Line 3, Geumho station. From Incheon: AREX to Seoul Station, then the metro, about 1¼ hours'],
+    alt:'Nicer and closer to the airport train: Ho Home Tel, Mapo (Line 2/6), rated 9.1, NZ$703, free cancellation until 9 Dec.',
+    go:[['Book on Booking.com','https://www.booking.com/hotel/kr/joi-geseuteuhauseu-geumhojeom.en-gb.html?checkin=2026-12-16&checkout=2026-12-23&group_adults=2&no_rooms=1&selected_currency=NZD']]},
+  three:{t:'Seoul: 2-bedroom Airbnb near Bongcheon (Line 2)',p:481,total:721,casper:240,
+    li:['Whole flat for 3 adults: queen + small double in one bedroom, queen in the other, 2 bathrooms · rated 4.68 (80 reviews)','3 minutes’ walk from Bongcheon station on Line 2','Full refund only within 24 hours of booking; partial refund if you cancel before 9 Dec'],
+    alt:'Fully refundable instead: two rooms at Joy Guesthouse, Geumho, NZ$1,012 (you NZ$519, Casper NZ$493), free cancellation until 2 Dec. Or Ho Home Tel, two rooms, NZ$1,406.',
+    go:[['Book on Airbnb','https://www.airbnb.co.nz/rooms/637159361412791335?check_in=2026-12-16&check_out=2026-12-23&adults=3']]}}},
  {id:'ca138',st:'now',why:'The route depends on it, it’s the flight you share with Casper, and fares around Christmas usually keep rising.',
   cat:'Flights',t:'Flight: Seoul Gimpo → Beijing',d:'Wed 23 Dec · CA138 · 14:25 → 15:45',p:568,
   li:['<b>Air China CA138</b>, Gimpo (GMP) to Beijing Capital (PEK), 2 adults, economy','23 kg checked bag each on the fare seen','Book the same flight as Casper and choose seats together if the site lets you'],
@@ -134,22 +152,42 @@ const RANKED = [
   cat:'Flights',t:'Flight: Shanghai Hongqiao → Shenzhen',d:'Sat 2 Jan · Spring Airlines 9C8775 · 13:05 → 15:50',p:310,
   li:['<b>9C8775</b>, Shanghai Hongqiao (SHA) to Shenzhen Bao’an (SZX), 2 adults','Make sure a 20 kg checked bag is included for each of you; Spring’s cheapest fares are carry-on only (7 kg)','Leaves from the same airport an hour after Casper’s 13:00 flight to Chengdu'],
   go:[['Search on Trip.com',T('sha','szx','2027-01-02')],['Spring Airlines','https://en.ch.com/']]},
- {id:'suzhou',st:'now',why:'New Year’s Eve in Suzhou is popular. Free to cancel until 27 Dec.',
-  cat:'Rooms',t:'Suzhou: Selected Hotel, Guanqian Street',d:'30 Dec – 2 Jan · 3 nights',p:140,
-  li:['Double, 2 adults · rated 9.2 (5.4k reviews) · old town centre'],
-  go:[['Book on Trip.com',TH(14,107536821,'2026-12-30','2027-01-02')]]},
- {id:'beijing',st:'now',why:'Free to cancel until arrival day, so book it now to hold the price.',
-  cat:'Rooms',t:'Beijing: Pod Inn, Panjiayuan',d:'23–27 Dec · 4 nights',p:140,
-  li:['Double, 2 adults · rated 8.5 · by Panjiayuan subway (Line 10)','Free cancellation until 18:00 on 23 Dec','Trip.com says foreign guests are welcome. Bring both passports to check in'],
-  go:[['Book on Trip.com',TH(1,1085209,'2026-12-23','2026-12-27')]]},
- {id:'shanghai',st:'now',why:'Free to cancel until arrival day; least likely to sell out.',
-  cat:'Rooms',t:'Shanghai: Pod Inn, Dapuqiao',d:'27–30 Dec · 3 nights',p:116,
-  li:['Double, 2 adults · rated 8.5 · near Tianzifang, Line 9','Free cancellation until 18:00 on 27 Dec'],
-  go:[['Book on Trip.com',TH(2,6426537,'2026-12-27','2026-12-30')]]},
- {id:'hk',st:'after',why:'Non-refundable, so book it once both flights are confirmed. Don’t leave it long: Hong Kong is busy over the New Year weekend.',
-  cat:'Rooms',t:'Hong Kong: Good Fortune Inn, Mong Kok',d:'2–5 Jan · 3 nights',p:362,
-  li:['Double, 2 adults · rated 8.6','Non-refundable, but dates can be changed','You arrive the evening of 2 Jan from West Kowloon station: MTR to Mong Kok, about 15 minutes'],
-  go:[['Book on Booking.com',BK('hk/good-fortune-inn-south-and-north','2027-01-02','2027-01-05')]]},
+ {id:'suzhou',st:'now',why:'New Year’s Eve in Suzhou, and the best three-person option has one unit left.',
+  cat:'Rooms',d:'30 Dec – 2 Jan · 3 nights',opt:{
+  two:{t:'Suzhou: Yuan Yuan Hotel, Guanqian Street',p:150,
+    li:['Double with window, 2 adults · rated 9.3 · old town, near Pingjiang Road','Free cancellation until 18:00 on 30 Dec'],
+    alt:'Nicer: Yinxiang Yisu Inn, same street, rated 9.8, NZ$225, free cancellation until 29 Dec.',
+    go:[['Book on Trip.com',TH(14,6063495,'2026-12-30','2027-01-02')]]},
+  three:{t:'Suzhou: Yinxiang Yisu Inn, 2-bedroom suite',p:313,total:469,casper:156,
+    li:['Suite for 3: king bedroom and double bedroom, 2 private bathrooms · rated 9.8 · Guanqian Street, old town','Free cancellation until 20:00 on 29 Dec · only 1 suite left'],
+    alt:'Cheaper: Yuan Yuan Hotel family room (queen + single), NZ$230 (you NZ$153, Casper NZ$77), also 1 left.',
+    go:[['Book on Trip.com',TH(14,110191058,'2026-12-30','2027-01-02',3)]]}}},
+ {id:'beijing',st:'now',why:'Free to cancel until arrival day, so booking now just holds the price.',
+  cat:'Rooms',d:'23–27 Dec · 4 nights',opt:{
+  two:{t:'Beijing: Haoyang Hotel, Qianmen',p:265,
+    li:['Comfy Queen, 2 adults · rated 9.1 (2.5k reviews) · steps from Qianmen station, Line 2','Free cancellation until 16:00 on 23 Dec','Some rooms have no window. Ask for one with a window'],
+    alt:'Cheaper: Hi Inn by Beijing South station, NZ$186 (no window, far from the sights).',
+    go:[['Book on Trip.com',TH(1,763434,'2026-12-23','2026-12-27')]]},
+  three:{t:'Beijing: Haoyang Hotel, family room',p:239,total:359,casper:120,
+    li:['Warm Family Room for 3: a double bed and a single bed · rated 9.1 · Qianmen, Line 2','Free cancellation until 16:00 on 23 Dec'],
+    alt:'Two separate rooms at Haoyang instead: NZ$530 (NZ$265 each).',
+    go:[['Book on Trip.com',TH(1,763434,'2026-12-23','2026-12-27',3)]]}}},
+ {id:'shanghai',st:'now',why:'Free to cancel; least likely to sell out.',
+  cat:'Rooms',d:'27–30 Dec · 3 nights',opt:{
+  two:{t:'Shanghai: Pod Inn, Dapuqiao',p:118,
+    li:['Double, 2 adults · rated 8.5 · near Tianzifang, Line 9 · small (8–13 m²)','Free cancellation until 18:00 on 27 Dec'],
+    alt:'Nicer: Hi Inn by Shanghai Railway Station, rated 9.6, NZ$180, next to the station for the Suzhou train.',
+    go:[['Book on Trip.com',TH(2,6426537,'2026-12-27','2026-12-30')]]},
+  three:{t:'Shanghai: Hi Inn, Shanghai Railway Station, two rooms',p:180,total:337,casper:157,
+    li:['Superior Queen for you two, single room for Casper · rated 9.6','Next to Shanghai station, where the Suzhou trains leave','Free cancellation until 23:00 on 24 Dec'],
+    alt:'One room for three: Weiting Hotel family room (double + single), NZ$225, but small for 3 nights. A whole 2-bedroom flat: Guisu Homestay, Nanjing West Road, NZ$644.',
+    go:[['Book on Trip.com',TH(2,124575733,'2026-12-27','2026-12-30',3)]]}}},
+ {id:'hk',st:'now',why:'Just the two of you here (Casper is in Chengdu). The refundable rate means you can book now.',
+  cat:'Rooms',d:'2–5 Jan · 3 nights',opt:{
+  two:{t:'Hong Kong: Sleep Inn, Tsim Sha Tsui',p:480,
+    li:['Double, 2 adults · rated 8.4','Free cancellation through Booking.com until 29 Dec (NZ$437 if you take the non-refundable rate)','From West Kowloon station: about 10 minutes by taxi or MTR'],
+    alt:'The earlier pick, Good Fortune Inn, is down to its last room (two single beds), NZ$365, non-refundable.',
+    go:[['Book on Booking.com','https://www.booking.com/hotel/hk/sleep-in.en-gb.html?checkin=2027-01-02&checkout=2027-01-05&group_adults=2&no_rooms=1&selected_currency=NZD']]}}},
  {id:'g7',st:'wait',opens:'2026-12-13',why:'The busiest train of the trip, on a holiday-season Sunday. Book on the opening morning.',
   cat:'Trains',t:'Train: Beijing South → Shanghai Hongqiao',d:'Travel Sun 27 Dec · G7 · 09:00 → 13:37',p:375,
   li:['Second class, 2 adults','Agree the train with Casper first so you travel together','If G7 has moved, any morning G train is fine (G1 at 06:30 is NZ$324)'],
@@ -188,38 +226,49 @@ function pill(it){
   return '';
 }
 
-const ALL = G.flatMap(g=>g.items);
 const nz = n=>'NZ$'+Math.round(n).toLocaleString('en-NZ');
+const ALL = G.flatMap(g=>g.items);
+let who = 'two';
+try{ who = localStorage.getItem('nj-book-who')||'two'; }catch(e){}
+const view = it=>{ if(!it.opt) return it; const o = it.opt[who]||it.opt.two;
+  const share = o.total ? `<p class="share">Total NZ$${o.total.toLocaleString('en-NZ')}: you two pay ${nz(o.p)}, Casper ${nz(o.casper)}</p>` : '';
+  return {...it, t:o.t, li:o.li, go:o.go, p:o.p, casper:o.casper||0, share, alt:o.alt}; };
 let done = {};
 try{ done = JSON.parse(localStorage.getItem('nj-book-v1')||'{}'); }catch(e){}
 const save = ()=>{ try{ localStorage.setItem('nj-book-v1',JSON.stringify(done)); }catch(e){} };
 
 function render(){
+  document.querySelectorAll('.who button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.who===who));
   document.getElementById('groups').innerHTML = G.map(g=>`
-    <section><h2>${g.h}</h2><p class="when">${g.w}</p><div class="list">${g.items.map((it,i)=>`
+    <section><h2>${g.h}</h2><p class="when">${g.w}</p><div class="list">${g.items.map(view).map((it,i)=>`
       <div class="row ${done[it.id]?'done':''}">
         <span class="rank">${g.ranked?i+1:''}</span>
         <input type="checkbox" id="c-${it.id}" data-id="${it.id}" ${done[it.id]?'checked':''} aria-label="Booked: ${it.t}">
         <div class="main"><div><label class="t" for="c-${it.id}">${it.t}</label>${pill(it)}</div><span class="d">${it.d}</span>
           ${it.why?`<span class="why">${it.why}</span>`:''}
           ${it.li&&it.li.length?`<ul>${it.li.map(l=>`<li>${l}</li>`).join('')}</ul>`:''}
+          ${it.share||''}
+          ${it.alt?`<p class="alt">${it.alt}</p>`:''}
           ${it.flag?`<p class="flag">${it.flag}</p>`:''}
           ${it.go&&it.go.length?`<p>${it.go.map(([n,u])=>`<a class="go" href="${u}" target="_blank" rel="noopener">${n} ↗</a>`).join(' · ')}</p>`:''}
         </div>
         <span class="p num">${it.est?'≈':''}${nz(it.p)}</span>
       </div>`).join('')}</div></section>`).join('');
   document.querySelectorAll('#groups input').forEach(c=>c.onchange=()=>{ done[c.dataset.id]=c.checked; if(!c.checked) delete done[c.dataset.id]; save(); render(); });
-  const bookable = ALL.filter(i=>i.go&&i.go.length);
+  const AV = ALL.map(view);
+  const bookable = AV.filter(i=>i.go&&i.go.length);
   document.getElementById('all-n').textContent = bookable.length;
   document.getElementById('done-n').textContent = bookable.filter(i=>done[i.id]).length;
-  document.getElementById('all-p').textContent = nz(ALL.reduce((a,i)=>a+i.p,0));
-  document.getElementById('done-p').textContent = nz(ALL.filter(i=>done[i.id]).reduce((a,i)=>a+i.p,0));
+  document.getElementById('all-p').textContent = nz(AV.reduce((a,i)=>a+i.p,0));
+  document.getElementById('done-p').textContent = nz(AV.filter(i=>done[i.id]).reduce((a,i)=>a+i.p,0));
   const cats = ['Flights','Trains','Rooms','Getting around'];
-  const rows = cats.map(c=>[c, ALL.filter(i=>i.cat===c).reduce((a,i)=>a+i.p,0)]);
+  const rows = cats.map(c=>[c==='Rooms'&&who==='three'?'Rooms (your share)':c, AV.filter(i=>i.cat===c).reduce((a,i)=>a+i.p,0)]);
   const tot = rows.reduce((a,r)=>a+r[1],0);
   document.getElementById('totals').innerHTML = rows.map(([c,v])=>`<span>${c}</span><span>${nz(v)}</span>`).join('')
-    + `<span class="sum">Still to pay</span><span class="sum">${nz(tot)}</span><span class="muted">Each</span><span class="muted">${nz(tot/2)}</span>`;
+    + `<span class="sum">Still to pay</span><span class="sum">${nz(tot)}</span><span class="muted">Each</span><span class="muted">${nz(tot/2)}</span>`
+    + (who==='three' ? `<span class="muted">Casper’s share of the rooms you book</span><span class="muted">${nz(AV.reduce((a,i)=>a+(i.casper||0),0))}</span>` : '');
 }
+document.querySelectorAll('.who button').forEach(b=>b.onclick=()=>{ who=b.dataset.who; try{localStorage.setItem('nj-book-who',who);}catch(e){} render(); });
 render();
 </script>
 </body>
