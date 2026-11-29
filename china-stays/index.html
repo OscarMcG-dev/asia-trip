@@ -70,7 +70,35 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 
 .main{display:grid;grid-template-columns:minmax(380px,460px) 1fr;min-height:0}
 .pane{min-height:0;overflow:auto;background:var(--bg);border-right:1px solid var(--line);position:relative}
+.side{display:grid;grid-template-rows:minmax(0,1fr);min-height:0}
+.side.has-stage{grid-template-rows:minmax(0,1.75fr) minmax(200px,1fr)}
 .mapwrap{position:relative;min-height:0}
+.showph{position:absolute;top:max(10px,env(safe-area-inset-top,0px));right:max(10px,env(safe-area-inset-right,0px));z-index:600;box-shadow:var(--shadow)}
+
+/* ---------- photo stage (desktop, opens with a stay; deliberately dark in both themes) ---------- */
+.stage{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;background:#0b0f13;color:#eef2f5;min-height:0;overflow:hidden;border-bottom:1px solid var(--line)}
+.stage .blur{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(30px) brightness(.4) saturate(1.2);transition:background-image .2s}
+.stage .sv{position:relative;min-height:0}
+.stage .sv img{position:absolute;left:64px;right:64px;top:52px;bottom:4px;width:calc(100% - 128px);height:calc(100% - 56px);object-fit:contain;cursor:zoom-in;animation:fadein .22s ease}
+@keyframes fadein{from{opacity:.25}to{opacity:1}}
+.stage .shead{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;align-items:center;gap:10px;padding:12px 14px;background:linear-gradient(rgba(0,0,0,.45),transparent)}
+.stage .shead .t{font-family:var(--display);font-weight:650;font-size:18px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stage .shead .t small{font:500 13px var(--body);opacity:.7;margin-left:8px}
+.stage .shead .acts{margin-left:auto;display:flex;gap:6px;flex:none}
+.sbtn{all:unset;cursor:pointer;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:6px;background:rgba(255,255,255,.12);color:#eef2f5;font-size:13px;padding:6px 12px;backdrop-filter:blur(6px)}
+.sbtn:hover{background:rgba(255,255,255,.22)}
+.sbtn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.stage .arr{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0;font-size:22px;z-index:2}
+.stage .arr.l{left:12px} .stage .arr.r{right:12px}
+.stage .sbar{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:end;padding:8px 16px 14px}
+.stage .cap{font-size:14px;line-height:1.35;min-width:0}
+.stage .cap .n{font-family:var(--mono);font-size:12px;opacity:.65;margin-right:8px}
+.stage .thumbs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:52vw}
+.stage .thumbs button{all:unset;cursor:pointer;width:62px;height:44px;border-radius:6px;overflow:hidden;opacity:.5;flex:none;transition:opacity .12s}
+.stage .thumbs button:hover{opacity:.85}
+.stage .thumbs button[aria-current="true"]{opacity:1;outline:2px solid #fff;outline-offset:-2px}
+.stage .thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+@media (min-width:861px){ .main:not(.stage-off) .galwrap{display:none} }
 #map{position:absolute;inset:0;background:var(--raised)}
 .leaflet-tile-pane{filter:var(--tile-filter)}
 .leaflet-container{font:13px/1.4 var(--body);background:var(--raised)}
@@ -129,6 +157,8 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .gallery button:focus-visible{outline:2px solid var(--indigo);outline-offset:-2px}
 .gallery img{width:100%;height:100%;object-fit:cover;display:block}
 .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 7px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.galwrap{position:relative}
+.gcount{position:absolute;top:22px;right:22px;z-index:1;font:500 12px/1 var(--mono);color:#fff;background:rgba(0,0,0,.55);padding:5px 8px;border-radius:999px;pointer-events:none}
 .dhead{padding:4px 16px 14px;display:grid;gap:8px}
 .dhead h2{font-size:24px;font-weight:750;letter-spacing:-.01em}
 .dhead .local{font-size:14px;color:var(--muted);font-weight:500}
@@ -138,7 +168,8 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .pricebox .k{font-size:11.5px;color:var(--muted)}
 .vs{margin:10px 16px 0;font-size:13px;color:var(--muted)}
 .vs b{font-weight:600;color:var(--fg)}
-.sections{padding:12px 16px 40px;display:grid;gap:8px}
+.sections{padding:12px 16px 40px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.sections>*{min-width:0}
 details{border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 summary{cursor:pointer;list-style:none;padding:12px 14px;display:flex;align-items:center;gap:10px;font-weight:600}
 summary::-webkit-details-marker{display:none}
@@ -219,6 +250,15 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
   .detail{position:static;padding-bottom:env(safe-area-inset-bottom,0px)}
   .dtop{position:static}
   .pane.has-detail #listview{display:none}
+  .side{display:contents}
+  .stage,.showph{display:none!important}
+  .main.detail-on .mapwrap{order:1;position:relative;height:48vh;border-top:1px solid var(--line)}
+  .main.detail-on .dtop{position:sticky;top:0}
+  .gallery{grid-auto-columns:100%;gap:0;padding:0;scrollbar-width:none}
+  .gallery::-webkit-scrollbar{display:none}
+  .gallery button{border-radius:0;aspect-ratio:4/3}
+  .gallery figcaption{font-size:13px;padding:28px 14px 10px}
+  .gcount{top:12px;right:12px}
   .brand .sub{display:none}
   .brand h1{font-size:19px}
   .top{gap:4px;padding-top:8px}
@@ -258,9 +298,13 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
       </div>
       <article class="detail" id="detail" hidden></article>
     </section>
-    <section class="mapwrap" aria-label="Map">
-      <div id="map"></div>
-      <div class="legend" id="legend"></div>
+    <section class="side" id="side">
+      <div class="stage" id="stage" hidden aria-label="Photos"></div>
+      <div class="mapwrap" aria-label="Map">
+        <div id="map"></div>
+        <div class="legend" id="legend"></div>
+        <button class="btn showph" id="showph" hidden>Show photos</button>
+      </div>
     </section>
   </div>
 </div>
@@ -387,6 +431,7 @@ function renderDetail(){
   const el = $('#detail');
   const p = D.properties.find(x => x.id === state.sel);
   $('#pane').classList.toggle('has-detail', !!p);
+  layoutStage(p);
   if (!p){ el.hidden = true; return; }
   const ps = visible(); const i = ps.findIndex(x => x.id === p.id);
   const prev = ps[i-1], next = ps[i+1];
@@ -406,9 +451,9 @@ function renderDetail(){
         <button class="btn" id="next" ${next?'':'disabled'} aria-label="Next stay">›</button>
       </div>
     </div>
-    <div class="gallery" id="gal">${(p.photos||[]).map((ph,k) => `
+    <div class="galwrap"><span class="gcount" id="gcount">1 / ${(p.photos||[]).length}</span><div class="gallery" id="gal">${(p.photos||[]).map((ph,k) => `
       <button data-k="${k}" aria-label="Open photo ${k+1}: ${esc(ph.caption)}"><img src="${safeUrl(ph.url)}" alt="${esc(ph.caption)}" loading="${k<2?'eager':'lazy'}" referrerpolicy="no-referrer"><figcaption>${esc(ph.caption)}</figcaption></button>`).join('')}
-    </div>
+    </div></div>
     <div class="dhead">
       <div class="chips">
         ${p.recommended ? '<span class="chip rec">Top pick</span>' : ''}
@@ -467,12 +512,56 @@ function renderDetail(){
   $('#back').onclick = () => go({sel:null});
   if (prev) $('#prev').onclick = () => go({sel:prev.id});
   if (next) $('#next').onclick = () => go({sel:next.id});
-  $('#gal').onclick = e => { const b = e.target.closest('button'); if (b) openLb(p, +b.dataset.k); };
+  const gal = $('#gal');
+  gal.onclick = e => { const b = e.target.closest('button'); if (b) openLb(p, +b.dataset.k); };
+  gal.onscroll = () => { const k = Math.round(gal.scrollLeft / (gal.firstElementChild?.offsetWidth || 1)); $('#gcount').textContent = `${Math.min(k+1, p.photos.length)} / ${p.photos.length}`; };
   el.querySelectorAll('.nearrow').forEach(b => b.onclick = () => {
-    const n = p.nearby[+b.dataset.k]; if (n?.lat) { map.flyTo([n.lat,n.lng], 16, {duration:.6}); layers.poiMarkers?.[+b.dataset.k]?.openPopup(); }
+    const n = p.nearby[+b.dataset.k]; if (n?.lat) {
+      if (isPhone()) $('.mapwrap').scrollIntoView({behavior:'smooth', block:'start'});
+      map.flyTo([n.lat,n.lng], 16, {duration:.6}); layers.poiMarkers?.[+b.dataset.k]?.openPopup(); }
 
   });
 }
+
+/* ---------- photo stage (desktop) ---------- */
+const isPhone = () => matchMedia('(max-width:860px)').matches;
+let stP = null, stK = 0, stageOff = store.get('stageOff', false);
+function layoutStage(p){
+  const main = $('.main'), side = $('#side'), wasOn = side.classList.contains('has-stage');
+  const on = !!(p && p.photos?.length && !stageOff);
+  main.classList.toggle('detail-on', !!p);
+  main.classList.toggle('stage-off', !!p && stageOff);
+  side.classList.toggle('has-stage', on);
+  $('#stage').hidden = !on;
+  $('#showph').hidden = !(p && p.photos?.length && stageOff);
+  if (p && p !== stP){ stP = p; stK = 0; }
+  if (!p) stP = null;
+  if (on) drawStage();
+  if (map) map.invalidateSize({pan:false});
+  if (wasOn !== on && map) setTimeout(() => map.invalidateSize({pan:false}), 50);
+}
+function drawStage(){
+  const p = stP, ph = p.photos[stK], n = p.photos.length;
+  $('#stage').innerHTML = `
+    <div class="blur" style="background-image:url('${esc(safeUrl(ph.url))}')"></div>
+    <div class="shead"><span class="t">${esc(p.name)}<small>${esc(p.name_local||'')}</small></span>
+      <span class="acts"><button class="sbtn" id="st-full" aria-label="Open photos full screen">⤢ Full screen</button><button class="sbtn" id="st-hide">Hide photos</button></span></div>
+    <div class="sv"><img src="${safeUrl(ph.url)}" alt="${esc(ph.caption)}" referrerpolicy="no-referrer"></div>
+    ${n > 1 ? `<button class="sbtn arr l" aria-label="Previous photo">‹</button><button class="sbtn arr r" aria-label="Next photo">›</button>` : ''}
+    <div class="sbar"><div class="cap"><span class="n">${stK+1} / ${n}</span>${esc(ph.caption)}</div>
+      <div class="thumbs">${p.photos.map((q,i) => `<button data-i="${i}" aria-current="${i===stK}" aria-label="Photo ${i+1}: ${esc(q.caption)}"><img src="${safeUrl(q.url)}" alt="" referrerpolicy="no-referrer" loading="lazy"></button>`).join('')}</div></div>`;
+  const s = $('#stage');
+  s.querySelector('.sv img').onclick = () => openLb(p, stK);
+  $('#st-full').onclick = () => openLb(p, stK);
+  $('#st-hide').onclick = () => { stageOff = true; store.set('stageOff', true); layoutStage(p); };
+  s.querySelector('.arr.l')?.addEventListener('click', () => stepStage(-1));
+  s.querySelector('.arr.r')?.addEventListener('click', () => stepStage(1));
+  s.querySelector('.thumbs').onclick = e => { const b = e.target.closest('button'); if (b){ stK = +b.dataset.i; drawStage(); } };
+  s.querySelector('[aria-current="true"]')?.scrollIntoView({block:'nearest', inline:'nearest'});
+  const nx = p.photos[(stK+1) % n]; if (nx) new Image().src = safeUrl(nx.url);
+}
+function stepStage(d){ if (!stP) return; stK = (stK + d + stP.photos.length) % stP.photos.length; drawStage(); }
+$('#showph').onclick = () => { stageOff = false; store.set('stageOff', false); layoutStage(D.properties.find(x => x.id === state.sel)); };
 
 /* ---------- lightbox ---------- */
 let lbP, lbK;
@@ -491,9 +580,10 @@ function drawLb(){
   st.ontouchend = e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) stepLb(dx < 0 ? 1 : -1); x0 = null; };
 }
 function stepLb(d){ lbK = (lbK + d + lbP.photos.length) % lbP.photos.length; drawLb(); }
-function closeLb(){ $('#lb').hidden = true; }
+function closeLb(){ $('#lb').hidden = true; if (stP && lbP === stP && !$('#stage').hidden){ stK = lbK; drawStage(); } }
 document.addEventListener('keydown', e => {
   if (!$('#lb').hidden){ if (e.key==='Escape') closeLb(); if (e.key==='ArrowRight') stepLb(1); if (e.key==='ArrowLeft') stepLb(-1); return; }
+  if (!$('#stage').hidden && !e.target.closest?.('input,textarea,select') && (e.key==='ArrowRight' || e.key==='ArrowLeft')){ e.preventDefault(); stepStage(e.key==='ArrowRight' ? 1 : -1); return; }
   if (e.key === 'Escape' && state.sel) go({sel:null});
 });
 
