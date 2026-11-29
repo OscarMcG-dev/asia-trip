@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pick Our Stays</title>
+<meta name="description" content="Swipe through Oscar's shortlist of China stays and leave notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3f4f2; --surface:#ffffff; --raised:#eef0ed; --fg:#14202b; --muted:#5d6872; --line:#dde1dc; --ink:#14202b;
+  --jade:#0f7a68; --jade-soft:#dcf1ec; --indigo:#3446c9; --indigo-soft:#e3e7fb;
+  --cinnabar:#c23a22; --cinnabar-soft:#f8e3de; --amber:#8a5a00; --amber-soft:#fbefd6; --plum:#7b3f8c; --plum-soft:#f1e4f4;
+  --yes:#1f9d6b; --no:#e0484d; --love:#d99a00;
+  --shadow:0 2px 6px rgba(20,32,43,.08),0 18px 40px rgba(20,32,43,.14);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a0e12; --surface:#131a21; --raised:#1a232c; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --plum:#d79be6; --plum-soft:#2f1d36;
+  --yes:#3ddc97; --no:#ff6b6f; --love:#ffc24b;
+  --shadow:0 2px 6px rgba(0,0,0,.35),0 18px 40px rgba(0,0,0,.5); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a0e12; --surface:#131a21; --raised:#1a232c; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --plum:#d79be6; --plum-soft:#2f1d36;
+  --yes:#3ddc97; --no:#ff6b6f; --love:#ffc24b;
+  --shadow:0 2px 6px rgba(0,0,0,.35),0 18px 40px rgba(0,0,0,.5); color-scheme:dark}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 var(--body);overscroll-behavior:none}
+body.swiping{overflow:hidden}
+body.swiping #app{height:100%}
+button,input,textarea{font:inherit;color:inherit}
+a{color:var(--indigo);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;background:var(--surface);white-space:nowrap}
+.btn:hover{background:var(--raised)}
+.btn:focus-visible{outline:2px solid var(--indigo)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.big{padding:13px 22px;font-size:16px;font-weight:600}
+.btn svg{width:18px;height:18px}
+.page{max-width:620px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(30px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+
+/* ---------- standard icons ---------- */
+.ic{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;flex:none}
+.ic svg{width:18px;height:18px}
+.ic.good{background:var(--jade-soft);color:var(--jade)}
+.ic.ok{background:var(--indigo-soft);color:var(--indigo)}
+.ic.meh{background:var(--raised);color:var(--muted)}
+.ic.bad{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.ic.gold{background:var(--amber-soft);color:var(--amber)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
+.fact{display:flex;align-items:center;gap:9px;min-width:0}
+.fact .tx{min-width:0;line-height:1.2}
+.fact .tx b{display:block;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fact .tx span{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ---------- welcome ---------- */
+.hero h1{font-size:34px;font-weight:750;letter-spacing:-.02em;margin:6px 0 10px}
+.hero p{font-size:16px;color:var(--muted);max-width:52ch;margin:0 0 12px}
+.how{display:grid;gap:10px;margin:18px 0 22px}
+.how div{display:flex;align-items:center;gap:12px;font-size:15px}
+.how .k{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--surface);box-shadow:var(--shadow);flex:none}
+.how .k svg{width:20px;height:20px}
+.who{display:grid;gap:8px;margin:14px 0 18px}
+.who .row{display:flex;flex-wrap:wrap;gap:8px}
+.who input{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:10px 16px;min-width:0;flex:1}
+.namebtn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+details.legend{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-top:16px}
+details.legend summary{cursor:pointer;padding:12px 14px;font-weight:600;list-style:none}
+details.legend summary::-webkit-details-marker{display:none}
+details.legend .facts{padding:0 14px 14px}
+
+/* ---------- swipe screen ---------- */
+.swipe{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;
+  padding:env(safe-area-inset-top,0px) max(14px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(14px,env(safe-area-inset-left,0px))}
+.stop{display:grid;gap:8px;padding:10px 0 6px;max-width:520px;width:100%;margin:0 auto}
+.stoprow{display:flex;align-items:center;gap:10px}
+.stoprow h2{font-size:17px;font-weight:700}
+.stoprow .me{font-size:13px;color:var(--muted)}
+.stoprow .fin{margin-left:auto;padding:6px 12px;font-size:13px}
+.cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.city{all:unset;cursor:pointer;display:grid;gap:4px;padding:6px 10px 7px;border-radius:12px;border:1px solid var(--line);background:var(--surface);min-width:0}
+.city[aria-selected="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.city .n{font-family:var(--display);font-weight:650;font-size:14.5px;display:flex;align-items:baseline;gap:6px}
+.city .n small{font:500 11.5px var(--mono);color:var(--muted);margin-left:auto}
+.bar{height:4px;border-radius:99px;background:var(--raised);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.bar .l{background:var(--love)} .bar .y{background:var(--yes)} .bar .x{background:var(--no);opacity:.7}
+.stage{position:relative;max-width:460px;width:100%;margin:0 auto;min-height:0}
+.card{position:absolute;inset:4px 0 8px;display:grid;grid-template-rows:minmax(150px,1fr) auto;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;
+  touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s}
+.card.dragging{cursor:grabbing;transition:none}
+.card.back{transform:scale(.95) translateY(10px);filter:brightness(.92);pointer-events:none}
+.photo{position:relative;background:var(--raised);min-height:0;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.dots{position:absolute;top:8px;left:10px;right:10px;display:flex;gap:4px;z-index:2}
+.dots i{flex:1;height:3px;border-radius:99px;background:rgba(255,255,255,.42)}
+.dots i.on{background:#fff}
+.pcap{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;z-index:2;display:grid;gap:3px}
+.pcap .cap{font-size:12px;opacity:.85}
+.pcap h3{font-size:21px;font-weight:700;color:#fff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pcap .area{font-size:12.5px;opacity:.9}
+.stamp{position:absolute;top:30px;z-index:3;font:800 28px/1 var(--display);letter-spacing:.05em;padding:6px 12px;border:4px solid;border-radius:10px;opacity:0;pointer-events:none}
+.stamp.y{left:18px;color:var(--yes);border-color:var(--yes);transform:rotate(-12deg)}
+.stamp.x{right:18px;color:var(--no);border-color:var(--no);transform:rotate(12deg)}
+.stamp.l{left:50%;top:auto;bottom:38%;transform:translateX(-50%);color:var(--love);border-color:var(--love)}
+.mine{position:absolute;top:20px;right:12px;z-index:3;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:rgba(0,0,0,.62);color:#fff}
+.info{padding:12px 14px 12px;display:grid;gap:10px}
+.pricerow{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px}
+.pricerow .pn{font-size:25px;letter-spacing:-.02em}
+.pricerow .sm{font-size:12.5px;color:var(--muted)}
+.pricerow .vs{margin-left:auto;font-size:12.5px;font-weight:600}
+.vs.less{color:var(--jade)} .vs.more{color:var(--cinnabar)}
+.cardacts{display:flex;gap:8px;align-items:center}
+.notebtn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--indigo);padding:4px 2px}
+.notebtn svg{width:16px;height:16px}
+.notebtn.has{color:var(--amber)}
+.morebtn{all:unset;cursor:pointer;font-size:13.5px;font-weight:600;color:var(--muted);margin-left:auto;padding:4px 2px}
+.notebtn:focus-visible,.morebtn:focus-visible{outline:2px solid var(--indigo)}
+.notepeek{font-size:13px;color:var(--amber);background:var(--amber-soft);border-radius:10px;padding:6px 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.controls{display:flex;justify-content:center;align-items:center;gap:16px;padding:6px 0 10px}
+.cbtn{all:unset;cursor:pointer;display:grid;place-items:center;border-radius:50%;background:var(--surface);box-shadow:var(--shadow);transition:transform .12s;position:relative}
+.cbtn:hover{transform:scale(1.07)} .cbtn:active{transform:scale(.94)}
+.cbtn:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+.cbtn svg{width:46%;height:46%}
+.cbtn.x{width:62px;height:62px;color:var(--no)}
+.cbtn.y{width:62px;height:62px;color:var(--yes)}
+.cbtn.l{width:52px;height:52px;color:var(--love)}
+.cbtn.u{width:44px;height:44px;color:var(--muted)}
+.cbtn[disabled]{opacity:.35;cursor:default;transform:none}
+.cbtn .t{position:absolute;top:calc(100% + 3px);font-size:11px;color:var(--muted);white-space:nowrap}
+.controls{padding-bottom:22px}
+
+/* ---------- sheets ---------- */
+.sheet{position:fixed;inset:0;z-index:50;display:grid;align-items:end;justify-items:center;background:rgba(5,8,12,.55);animation:fade .15s}
+@keyframes fade{from{opacity:0}}
+.panel{width:min(620px,100%);max-height:88vh;overflow:auto;background:var(--surface);border-radius:20px 20px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px));display:grid;gap:14px;animation:up .2s ease}
+@keyframes up{from{transform:translateY(30px);opacity:.4}}
+.panel h3{font-size:20px}
+.panel h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.panel .sec{display:grid;gap:6px;font-size:14px}
+.panel .room{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--raised)}
+.panel .gal{display:grid;grid-auto-flow:column;grid-auto-columns:70%;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory}
+.panel .gal figure{margin:0;scroll-snap-align:start}
+.panel .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.panel .gal figcaption{font-size:12px;color:var(--muted);padding-top:3px}
+.pts{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-size:14px}
+.pts li{display:grid;grid-template-columns:16px 1fr;gap:6px}
+.pts li::before{content:"+";font-weight:700;color:var(--jade)}
+.pts li.w::before{content:"!";color:var(--cinnabar)}
+.panelhead{display:flex;align-items:flex-start;gap:10px}
+.panelhead .btn{margin-left:auto;padding:6px 12px}
+textarea{width:100%;min-height:110px;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;resize:vertical;font-size:16px;line-height:1.4}
+.quick{display:flex;flex-wrap:wrap;gap:6px}
+.quick button{all:unset;cursor:pointer;font-size:13px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.quick button:hover{background:var(--raised)}
+.quick button:focus-visible{outline:2px solid var(--indigo)}
+.verdicts{display:flex;gap:8px;flex-wrap:wrap}
+.vbtn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid var(--line);font-size:13.5px;font-weight:600}
+.vbtn svg{width:16px;height:16px}
+.vbtn[aria-pressed="true"].l{background:var(--love);border-color:var(--love);color:#1a1200}
+.vbtn[aria-pressed="true"].y{background:var(--yes);border-color:var(--yes);color:#fff}
+.vbtn[aria-pressed="true"].x{background:var(--no);border-color:var(--no);color:#fff}
+.vbtn:focus-visible{outline:2px solid var(--indigo)}
+
+/* ---------- summary + results ---------- */
+.sum h1{font-size:28px;font-weight:750;margin:4px 0 6px}
+.sum .lead{color:var(--muted);margin:0 0 16px}
+.sendbox{display:grid;gap:10px;padding:14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin:6px 0 22px}
+.sendbox .row{display:flex;flex-wrap:wrap;gap:8px}
+.sendbox pre{margin:0;white-space:pre-wrap;font:13px/1.45 var(--body);background:var(--raised);border-radius:10px;padding:10px 12px;max-height:180px;overflow:auto}
+.cityblock{margin:18px 0 8px}
+.cityblock h2{font-size:20px;font-weight:700;margin-bottom:8px;display:flex;align-items:baseline;gap:8px}
+.cityblock h2 small{font:500 13px var(--body);color:var(--muted)}
+.srow{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.srow img{width:56px;height:46px;object-fit:cover;border-radius:9px;display:block;background:var(--raised)}
+.srow .nm{font-weight:600;line-height:1.25}
+.srow .sub{font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}
+.srow .sub .mini{display:inline-flex;align-items:center;gap:4px}
+.srow .sub .mini svg{width:13px;height:13px}
+.srow .note{grid-column:2/-1;font-size:13px;color:var(--amber);background:var(--amber-soft);border-radius:8px;padding:5px 9px}
+.srow .edit{all:unset;cursor:pointer;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--line)}
+.srow .edit:focus-visible{outline:2px solid var(--indigo)}
+.vtag{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;white-space:nowrap}
+.vtag svg{width:13px;height:13px}
+.vtag.l{background:var(--amber-soft);color:var(--love)} .vtag.y{background:var(--jade-soft);color:var(--yes)} .vtag.x{background:var(--cinnabar-soft);color:var(--no)} .vtag.n{background:var(--raised);color:var(--muted)}
+.people{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.person{display:inline-flex;align-items:center;gap:8px;padding:5px 6px 5px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-weight:600;font-size:14px}
+.person button{all:unset;cursor:pointer;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:var(--raised);font-size:13px}
+.pastebox{display:flex;gap:8px;margin:8px 0 6px}
+.pastebox input{flex:1;min-width:0;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 14px;font-size:14px}
+.rrow{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.rrow img{width:56px;height:46px;object-fit:cover;border-radius:9px;display:block;grid-row:1/3}
+.rrow .nm{font-weight:600}
+.rrow .votes{grid-column:2;display:grid;gap:4px}
+.rrow .v{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;font-size:13.5px}
+.rrow .v .who{font-weight:600;min-width:52px}
+.rrow .v .nt{color:var(--fg)}
+.score{font:600 12px var(--mono);padding:2px 8px;border-radius:99px;background:var(--raised);margin-left:6px}
+.toast{position:fixed;left:50%;bottom:calc(110px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 15px;border-radius:99px;font-size:13.5px;z-index:60;box-shadow:var(--shadow);animation:fade .15s;max-width:90vw}
+
+@media (max-height:720px){ .facts .fact:nth-child(n+5){display:none} }
+@media (max-width:400px){ .pricerow .pn{font-size:22px} .pcap h3{font-size:19px} .fact .tx span{display:none} .ic{width:26px;height:26px} .ic svg{width:16px;height:16px} }
+@media (prefers-reduced-motion:reduce){ .card{transition:none} }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true"></div>
+
+<script>
+/* Oscar's shortlist (30 Nov). Can be overridden with ?ids=a,b,c */
+const SHORTLIST = 'bj-north-star-huiyuan,bj-guanyue-xizhimen,bj-yihe-xizhimen,bj-truego-lanyue-dongsi,bj-renjoy-ritan,bj-scitech-jianguomenwai,bj-hwa-xidan,bj-livefortuna-yabao,sh-tonight-maoming,sh-yitel-railway-south,sh-citadines-xujiahui,sh-yuju-jiashan,sh-mike-apartment-changshou,sz-citadines-jinji-lake,sz-yinxiang-yisu-guanqian,sz-vchill-shantang,sz-phoenix-intl-apartment,sz-anyi-hotel-guanqian,sz-whisper-terrace-taohuawu,sz-zizai-jiasu-inn,sz-liuxiang-lindun,sz-one-hotel-yinguo,sz-jinling-aster-sanxiang'.split(',');
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(String(u||'')) ? String(u) : '';
+const nz = v => v == null || isNaN(v) ? '–' : '$' + Math.round(v).toLocaleString('en-NZ');
+const store = { get(k,d){ try{ const v = localStorage.getItem('vote.'+k); return v == null ? d : JSON.parse(v); }catch{ return d; } },
+                set(k,v){ try{ localStorage.setItem('vote.'+k, JSON.stringify(v)); }catch{} } };
+function toast(t){ const el = document.createElement('div'); el.className = 'toast'; el.textContent = t; document.body.append(el); setTimeout(() => el.remove(), 1800); }
+
+/* ---------- standard icon set (24px grid, stroke) ---------- */
+const S = (d, fill) => `<svg viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="${fill ? 'none' : 'currentColor'}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const I = {
+  rooms2: S('<path d="M2.5 21h19"/><path d="M4 21V4h6.5v17"/><path d="M13.5 21V4H20v17"/><circle cx="8.6" cy="12.5" r=".7" fill="currentColor"/><circle cx="15.4" cy="12.5" r=".7" fill="currentColor"/>'),
+  beds2:  S('<path d="M3 20v-5.5h18V20"/><path d="M3 17h18"/><path d="M12 14.5V20"/><path d="M5 14.5v-3h4.5v3"/><path d="M14.5 14.5v-3H19v3"/><path d="M3 9.5V6M21 9.5V6"/>'),
+  shared: S('<path d="M3 20v-6h18v6"/><path d="M3 17h18"/><circle cx="7" cy="11" r="1.6"/><circle cx="12" cy="11" r="1.6"/><circle cx="17" cy="11" r="1.6"/>'),
+  bath:   S('<path d="M3 12h18v2.5a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M6 12V6a2 2 0 0 1 3.6-1.2"/><path d="M7 19.5 6 21.5M17 19.5l1 2"/>'),
+  hotel:  S('<path d="M4 21V3.5h11V21"/><path d="M15 9h5v12"/><path d="M2.5 21h19"/><path d="M7.5 7h1M11 7h1M7.5 10.5h1M11 10.5h1M7.5 14h1M11 14h1"/><path d="M9 21v-3h1.5v3"/>'),
+  flat:   S('<path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>'),
+  metro:  S('<rect x="5.5" y="3" width="13" height="14" rx="3"/><path d="M5.5 11h13"/><circle cx="9" cy="14" r=".8" fill="currentColor"/><circle cx="15" cy="14" r=".8" fill="currentColor"/><path d="M8 20.5 9.5 17M16 20.5 14.5 17"/>'),
+  rating: S('<path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8 6.8 19.5l1-5.8-4.2-4.1 5.8-.8z"/>'),
+  stars:  S('<path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8 6.8 19.5l1-5.8-4.2-4.1 5.8-.8z"/>', true),
+  cancel: S('<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 14.5 2 2 4-4"/>'),
+  passport:S('<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10.5" r="3.2"/><path d="M8.8 10.5h6.4M12 7.3c1.2 1.3 1.2 5.1 0 6.4M12 7.3c-1.2 1.3-1.2 5.1 0 6.4"/><path d="M9 17h6"/>'),
+  size:   S('<path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/>'),
+  price:  S('<path d="M3.5 12.5 11.5 4.5H20v8.5l-8 8z"/><circle cx="15.8" cy="8.2" r="1.3"/>'),
+  note:   S('<path d="M4 20h4l10.5-10.5a2.1 2.1 0 0 0-3-3L5 17z"/><path d="M13.5 6.5l3 3"/>'),
+  yes:    S('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
+  no:     S('<path d="M6 6l12 12M18 6 6 18"/>'),
+  love:   S('<path d="M12 20.5s-7.5-4.5-9.5-9.2C1 7.9 3.1 4.3 6.7 4.3c2.1 0 3.6 1.1 5.3 3 1.7-1.9 3.2-3 5.3-3 3.6 0 5.7 3.6 4.2 7C19.5 16 12 20.5 12 20.5z"/>', true),
+  undo:   S('<path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>'),
+  share:  S('<path d="M12 15V3.5M7.5 8 12 3.5 16.5 8"/><path d="M5 12.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-6.5"/>'),
+  copy:   S('<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/>'),
+};
+const PRIV = {
+  separate_rooms:   {icon:'rooms2', t:'Separate rooms',   d:'Own room and bathroom each', tone:'good', short:'Own rooms'},
+  two_bed_two_bath: {icon:'beds2',  t:'Separate bedrooms', d:'One flat, 2 bathrooms',     tone:'good', short:'2 bed · 2 bath'},
+  two_bed:          {icon:'beds2',  t:'Separate bedrooms', d:'One flat, shared bathroom', tone:'ok',   short:'2 bed · 1 bath'},
+  shared:           {icon:'shared', t:'Shared room',       d:'All three in one room',     tone:'meh',  short:'Shared room'},
+};
+const TYPE = {hotel:['hotel','Hotel'], serviced_apartment:['flat','Serviced apt'], apartment:['flat','Apartment'], homestay:['flat','Homestay']};
+const fact = (icon, tone, b, span, title) => `<div class="fact" ${title ? `title="${esc(title)}"` : ''}><span class="ic ${tone}">${I[icon]}</span><span class="tx"><b>${esc(b)}</b>${span ? `<span>${esc(span)}</span>` : ''}</span></div>`;
+const V = {l:{icon:'love', t:'Love it'}, y:{icon:'yes', t:'Happy with it'}, x:{icon:'no', t:'Not for me'}};
+const vtag = v => v ? `<span class="vtag ${v}">${I[V[v].icon]}${V[v].t}</span>` : '<span class="vtag n">Not seen</span>';
+
+/* ---------- state ---------- */
+let D, IDS, P = {}, city, deck = [], photoIdx = 0, busy = false, hist = [];
+let me = store.get('me', {name:'', v:{}, t:{}}); // v: id -> 'l'|'y'|'x'; t: id -> note
+const saveMe = () => store.set('me', me);
+const nightsOf = p => D.cities.find(c => c.key === p.city_key).nights;
+const cityList = k => IDS.filter(id => P[id].city_key === k);
+const ratingNum = p => parseFloat(String(p.rating||'').match(/[\d.]+/)?.[0] || 0) * (/\/\s*5\b/.test(String(p.rating)) ? 2 : 1);
+const yesText = s => s && !/^(no|not|none)\b/i.test(String(s).trim());
+
+function factsHtml(p, full){
+  const pr = PRIV[p.privacy] || PRIV.shared, ty = TYPE[p.type] || ['hotel', 'Stay'];
+  const st = p.transit?.stations?.[0], rv = Number(String(p.reviews||'').replace(/[^\d]/g,'')) || 0, r = ratingNum(p);
+  const free = /free cancel/i.test(typeof p.cancel === 'string' ? p.cancel : JSON.stringify(p.cancel || ''));
+  const sizes = (p.rooms || []).map(x => x.size_m2).filter(Boolean)[0];
+  const out = [
+    fact(pr.icon, pr.tone, full ? pr.t : pr.short, full ? pr.d : pr.t, p.privacy_note),
+    fact('metro', st ? (st.walk_min <= 8 ? 'good' : st.walk_min <= 12 ? 'ok' : 'bad') : 'meh', st ? `${st.walk_min} min to metro` : 'Metro not listed', st ? st.name : ''),
+    fact('rating', r >= 9.5 ? 'good' : r >= 9 ? 'ok' : 'meh', r ? `${r.toFixed(1)} / 10` : 'No rating', rv ? `${rv.toLocaleString('en-NZ')} reviews` : ''),
+    fact(ty[0], p.stars ? 'gold' : 'meh', ty[1] + (p.stars ? ` · ${p.stars}★` : ''), p.area || p.address?.split(',').slice(-2, -1)[0]?.trim() || ''),
+  ];
+  if (full){
+    out.push(fact('cancel', free ? 'good' : 'bad', free ? 'Free cancellation' : 'Check cancellation', '', typeof p.cancel === 'string' ? p.cancel : ''));
+    out.push(fact('passport', p.foreigners_ok === 'yes' ? 'good' : 'bad', p.foreigners_ok === 'yes' ? 'Takes foreign guests' : 'Foreigners unconfirmed', ''));
+    if (sizes) out.push(fact('size', 'meh', `${sizes} m²`, 'room size'));
+    if (yesText(p.facts?.kitchen)) out.push(fact('flat', 'meh', 'Kitchen', String(p.facts.kitchen).slice(0, 40)));
+  }
+  return `<div class="facts">${out.join('')}</div>`;
+}
+function priceHtml(p){
+  const n = nightsOf(p), two = p.privacy_total_nzd && Math.abs(p.privacy_total_nzd - (p.total_nzd||0)) > 5;
+  const pn = two ? p.privacy_total_nzd / n : p.per_night_nzd, tot = two ? p.privacy_total_nzd : p.total_nzd, diff = pn - D.bench.per_night;
+  return `<div class="pricerow"><span class="pn num">${nz(pn)}</span><span class="sm">a night for all three · ${nz(tot)} for ${n} nights${two ? ' as two rooms' : ''}</span>
+    <span class="vs ${diff <= 0 ? 'less' : 'more'}">${diff <= 0 ? nz(-diff) + ' less' : nz(diff) + ' more'} than Seoul</span></div>`;
+}
+
+/* ---------- screens ---------- */
+function show(view){
+  document.body.classList.toggle('swiping', view === 'swipe');
+  ({welcome:renderWelcome, swipe:renderSwipe, summary:renderSummary, results:renderResults})[view]();
+  store.set('view', view);
+}
+
+function renderWelcome(){
+  const names = ['Casper','Ina'];
+  $('#app').innerHTML = `<div class="page hero">
+    <span class="muted">China, 23 Dec – 2 Jan</span>
+    <h1>Help pick where we stay</h1>
+    <p>Oscar has a shortlist of ${IDS.length} places across Beijing, Shanghai and Suzhou. Swipe through them and say what you think. It takes about five minutes.</p>
+    <div class="how">
+      <div><span class="k" style="color:var(--yes)">${I.yes}</span><span><b>Swipe right</b> if you'd be happy staying there</span></div>
+      <div><span class="k" style="color:var(--no)">${I.no}</span><span><b>Swipe left</b> if it's not for you</span></div>
+      <div><span class="k" style="color:var(--love)">${I.love}</span><span><b>Swipe up</b> if you love it</span></div>
+      <div><span class="k" style="color:var(--amber)">${I.note}</span><span><b>Add a note</b> any time: what you like, what worries you</span></div>
+    </div>
+    <div class="who"><b>Who's swiping?</b>
+      <div class="row">${names.map(n => `<button class="btn namebtn" data-n="${n}" aria-pressed="${me.name === n}">${n}</button>`).join('')}
+        <input id="nm" placeholder="Or type your name" value="${esc(names.includes(me.name) ? '' : me.name)}" aria-label="Your name" maxlength="30"></div></div>
+    <button class="btn primary big" id="go">${Object.keys(me.v).length ? 'Carry on swiping' : 'Start swiping'} →</button>
+    ${Object.keys(me.v).length ? ' <button class="btn" id="tosum">See my answers</button>' : ''}
+    <details class="legend"><summary>What the icons mean</summary>
+      <div class="facts">
+        ${fact('rooms2','good','Separate rooms','Own room and bathroom each')}
+        ${fact('beds2','good','Separate bedrooms','One flat; bathrooms shown')}
+        ${fact('shared','meh','Shared room','All three in one room')}
+        ${fact('metro','good','Walk to metro','Green ≤ 8 min, red > 12')}
+        ${fact('rating','good','Guest rating','Out of 10')}
+        ${fact('hotel','meh','Hotel','Stars where official')}
+        ${fact('flat','meh','Apartment','Serviced flat or homestay')}
+        ${fact('cancel','good','Free cancellation','Red if not')}
+        ${fact('passport','good','Takes foreign guests','Must be yes in China')}
+        ${fact('size','meh','Room size','Square metres')}
+      </div></details>
+    <p class="muted" style="font-size:13px;margin-top:16px">Your answers stay on this phone until you press <b>Send to Oscar</b> at the end.</p>
+  </div>`;
+  const pick = n => { me.name = n; saveMe(); document.querySelectorAll('.namebtn').forEach(b => b.setAttribute('aria-pressed', b.dataset.n === n)); };
+  document.querySelectorAll('.namebtn').forEach(b => b.onclick = () => { $('#nm').value = ''; pick(b.dataset.n); });
+  $('#nm').oninput = e => pick(e.target.value.trim());
+  $('#go').onclick = () => { if (!me.name){ toast('Pick your name first'); $('#nm').focus(); return; } buildDeck(); show('swipe'); };
+  if ($('#tosum')) $('#tosum').onclick = () => show('summary');
+}
+
+function buildDeck(k){
+  city = k || store.get('city', null) || D.cities.find(c => cityList(c.key).some(id => !me.v[id]))?.key || D.cities[0].key;
+  store.set('city', city);
+  deck = cityList(city).filter(id => !me.v[id]);
+  if (!deck.length) deck = [...cityList(city)];
+  photoIdx = 0;
+}
+function cityProgress(k){ const ids = cityList(k), c = {l:0, y:0, x:0}; ids.forEach(id => me.v[id] && c[me.v[id]]++); return {n:ids.length, ...c, done:c.l + c.y + c.x}; }
+
+function renderSwipe(){
+  $('#app').innerHTML = `<div class="swipe">
+    <header class="stop">
+      <div class="stoprow"><h2>Hi ${esc(me.name)}</h2><span class="me" id="left"></span><button class="btn fin" id="fin">My answers</button></div>
+      <div class="cities" role="tablist" aria-label="City">${D.cities.map(c => { const g = cityProgress(c.key); return `<button class="city" role="tab" data-c="${c.key}" aria-selected="${c.key === city}" aria-label="${esc(c.name)}: ${g.done} of ${g.n} done">
+        <span class="n">${esc(c.name)}<small>${g.done}/${g.n}</small></span>
+        <span class="bar" aria-hidden="true"><i class="l" style="width:${g.l / g.n * 100}%"></i><i class="y" style="width:${g.y / g.n * 100}%"></i><i class="x" style="width:${g.x / g.n * 100}%"></i></span></button>`; }).join('')}</div>
+    </header>
+    <main class="stage" id="stage" aria-live="polite"></main>
+    <div class="controls">
+      <button class="cbtn u" id="b-u" aria-label="Undo">${I.undo}<span class="t">Undo</span></button>
+      <button class="cbtn x" id="b-x" aria-label="Not for me">${I.no}<span class="t">Not for me</span></button>
+      <button class="cbtn l" id="b-l" aria-label="Love it">${I.love}<span class="t">Love it</span></button>
+      <button class="cbtn y" id="b-y" aria-label="Happy with it">${I.yes}<span class="t">Happy</span></button>
+    </div></div>`;
+  document.querySelectorAll('.city').forEach(b => b.onclick = () => { if (b.dataset.c !== city){ buildDeck(b.dataset.c); hist = []; renderSwipe(); } });
+  $('#fin').onclick = () => show('summary');
+  $('#b-x').onclick = () => decide('x'); $('#b-y').onclick = () => decide('y'); $('#b-l').onclick = () => decide('l'); $('#b-u').onclick = undo;
+  renderStage();
+}
+function cardHtml(p, back){
+  const ph = p.photos || [], i = back ? 0 : Math.min(photoIdx, ph.length - 1), v = me.v[p.id], note = me.t[p.id];
+  return `<article class="card ${back ? 'back' : ''}" data-id="${esc(p.id)}" aria-label="${esc(p.name)}">
+    <div class="photo">
+      ${ph.length > 1 ? `<div class="dots" aria-hidden="true">${ph.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>` : ''}
+      ${ph[i] ? `<img src="${esc(safeUrl(ph[i].url))}" alt="${esc(ph[i].caption || '')}" referrerpolicy="no-referrer" draggable="false">` : ''}
+      ${v ? `<span class="mine">You said: ${V[v].t}</span>` : ''}
+      <div class="stamp y">HAPPY</div><div class="stamp x">NOPE</div><div class="stamp l">LOVE IT</div>
+      <div class="pcap"><span class="cap">${esc(ph[i]?.caption || '')}</span><h3>${esc(p.name)}</h3></div>
+    </div>
+    <div class="info">
+      ${priceHtml(p)}
+      ${factsHtml(p)}
+      ${note ? `<div class="notepeek">“${esc(note)}”</div>` : ''}
+      <div class="cardacts"><button class="notebtn ${note ? 'has' : ''}" data-note>${I.note}${note ? 'Edit note' : 'Add a note'}</button><button class="morebtn" data-more>More details ↑</button></div>
+    </div></article>`;
+}
+function renderStage(){
+  const st = $('#stage'), ps = deck.map(id => P[id]);
+  const g = cityProgress(city); $('#left').textContent = deck.length ? `${deck.length} left in ${D.cities.find(c => c.key === city).name}` : '';
+  if (!ps.length){
+    const next = D.cities.find(c => cityList(c.key).some(id => !me.v[id]));
+    st.innerHTML = `<section class="panel" style="position:absolute;inset:4px 0 8px;border-radius:22px;box-shadow:var(--shadow);align-content:start;animation:none">
+      <h3>${esc(D.cities.find(c => c.key === city).name)} done</h3>
+      <p class="muted">${g.l} loved, ${g.y} happy, ${g.x} not for you.</p>
+      ${next ? `<button class="btn primary big" id="nx">Next: ${esc(next.name)} →</button>` : `<button class="btn primary big" id="nx">See my answers and send →</button>`}
+      <button class="btn" id="again">Go through ${esc(D.cities.find(c => c.key === city).name)} again</button></section>`;
+    $('#nx').onclick = () => { if (next){ buildDeck(next.key); hist = []; renderSwipe(); } else show('summary'); };
+    $('#again').onclick = () => { deck = [...cityList(city)]; photoIdx = 0; renderStage(); };
+  } else {
+    st.innerHTML = (ps[1] ? cardHtml(ps[1], true) : '') + cardHtml(ps[0]);
+    bindCard(st.querySelector('.card:not(.back)'));
+    const nx = ps[1]?.photos?.[0]; if (nx){ const im = new Image(); im.referrerPolicy = 'no-referrer'; im.src = safeUrl(nx.url); }
+  }
+  ['#b-x','#b-y','#b-l'].forEach(s => $(s).disabled = !ps.length);
+  $('#b-u').disabled = !hist.length;
+}
+function bindCard(el){
+  let sx, sy, dx = 0, dy = 0, t0, moving = false;
+  const stamps = {y:el.querySelector('.stamp.y'), x:el.querySelector('.stamp.x'), l:el.querySelector('.stamp.l')};
+  el.querySelector('[data-note]').onclick = e => { e.stopPropagation(); openNote(el.dataset.id); };
+  el.querySelector('[data-more]').onclick = e => { e.stopPropagation(); openMore(el.dataset.id); };
+  el.onpointerdown = e => {
+    if (busy || e.button > 0 || e.target.closest('button')) return;
+    sx = e.clientX; sy = e.clientY; dx = dy = 0; t0 = performance.now(); moving = true;
+    try{ el.setPointerCapture(e.pointerId); }catch{} el.classList.add('dragging');
+  };
+  el.onpointermove = e => {
+    if (!moving) return; dx = e.clientX - sx; dy = e.clientY - sy;
+    el.style.transform = `translate(${dx}px, ${dy}px) rotate(${dx / 16}deg)`;
+    stamps.y.style.opacity = Math.max(0, Math.min(1, dx / 100));
+    stamps.x.style.opacity = Math.max(0, Math.min(1, -dx / 100));
+    stamps.l.style.opacity = Math.abs(dx) < 60 ? Math.max(0, Math.min(1, -dy / 100)) : 0;
+  };
+  const end = e => {
+    if (!moving) return; moving = false; el.classList.remove('dragging');
+    const vx = dx / Math.max(1, performance.now() - t0);
+    if (dx > 110 || (dx > 40 && vx > .6)) return decide('y');
+    if (dx < -110 || (dx < -40 && vx < -.6)) return decide('x');
+    if (dy < -120 && Math.abs(dx) < 80) return decide('l');
+    el.style.transform = ''; Object.values(stamps).forEach(s => s.style.opacity = 0);
+    if (Math.abs(dx) < 6 && Math.abs(dy) < 6 && e.type === 'pointerup'){
+      const ph = el.querySelector('.photo').getBoundingClientRect();
+      if (e.clientY < ph.bottom) stepPhoto(e.clientX - ph.left < ph.width * .35 ? -1 : 1);
+    }
+  };
+  el.onpointerup = end; el.onpointercancel = end;
+}
+function stepPhoto(d){
+  const p = P[deck[0]]; if (!p?.photos?.length) return;
+  photoIdx = (photoIdx + d + p.photos.length) % p.photos.length;
+  const el = $('#stage .card:not(.back)'), ph = p.photos[photoIdx];
+  el.querySelector('.photo img').src = safeUrl(ph.url); el.querySelector('.photo img').alt = ph.caption || '';
+  el.querySelector('.pcap .cap').textContent = ph.caption || '';
+  el.querySelectorAll('.dots i').forEach((x, k) => x.classList.toggle('on', k === photoIdx));
+}
+function decide(v){
+  if (busy || !deck.length) return;
+  const id = deck[0], el = $('#stage .card:not(.back)');
+  hist.push({id, prev:me.v[id] || null, deck:[...deck], city});
+  me.v[id] = v; saveMe(); deck.shift(); busy = true;
+  el.style.transform = v === 'y' ? `translate(${innerWidth}px,-40px) rotate(28deg)` : v === 'x' ? `translate(${-innerWidth}px,-40px) rotate(-28deg)` : `translate(0,${-innerHeight}px)`;
+  el.style.opacity = '0'; el.querySelector('.stamp.' + v).style.opacity = 1; photoIdx = 0;
+  setTimeout(() => { busy = false; renderSwipe(); }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 260);
+}
+function undo(){
+  const h = hist.pop(); if (!h) return;
+  if (h.prev) me.v[h.id] = h.prev; else delete me.v[h.id];
+  saveMe(); city = h.city; deck = h.deck; photoIdx = 0; renderSwipe(); toast('Undone');
+}
+
+/* ---------- note + details sheets ---------- */
+const QUICK = ['Love the location','Looks great inside','Good value','Too far from the metro','Rooms look small','Want my own bathroom','Looks dated','Happy to share','Prefer a flat','Prefer a hotel'];
+function openNote(id){
+  const p = P[id], sh = $('#sheet');
+  sh.innerHTML = `<div class="panel" role="document">
+    <div class="panelhead"><div><h3 id="nt-title">Note on ${esc(p.name)}</h3><span class="muted">Oscar will see this with your answers.</span></div>
+      <button class="btn" data-close>Done</button></div>
+    <div class="verdicts" aria-label="Your answer">${['l','y','x'].map(v => `<button class="vbtn ${v}" data-v="${v}" aria-pressed="${me.v[id] === v}">${I[V[v].icon]}${V[v].t}</button>`).join('')}</div>
+    <div class="quick" aria-label="Quick phrases">${QUICK.map(q => `<button data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div>
+    <textarea id="nt" aria-labelledby="nt-title" placeholder="What do you think?" maxlength="400">${esc(me.t[id] || '')}</textarea>
+  </div>`;
+  sh.setAttribute('aria-labelledby', 'nt-title'); sh.hidden = false;
+  const ta = $('#nt'); setTimeout(() => ta.focus(), 50);
+  const save = () => { const v = ta.value.trim(); if (v) me.t[id] = v; else delete me.t[id]; saveMe(); };
+  ta.oninput = save;
+  sh.querySelectorAll('[data-q]').forEach(b => b.onclick = () => { ta.value = (ta.value.trim() ? ta.value.trim().replace(/[.,;]?$/, '. ') : '') + b.dataset.q; save(); ta.focus(); });
+  sh.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { me.v[id] = b.dataset.v; saveMe(); sh.querySelectorAll('[data-v]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
+  const close = () => { save(); sh.hidden = true; const view = store.get('view'); if (view === 'swipe'){ if (me.v[id] && deck[0] === id) deck.shift(); renderSwipe(); } else if (view === 'summary') renderSummary(); };
+  sh.onclick = e => { if (e.target === sh || e.target.closest('[data-close]')) close(); };
+  sh._close = close;
+}
+function openMore(id){
+  const p = P[id], sh = $('#sheet');
+  sh.innerHTML = `<div class="panel">
+    <div class="panelhead"><div><h3 id="mo-title">${esc(p.name)}</h3>${p.name_local ? `<span class="muted" lang="zh">${esc(p.name_local)}</span>` : ''}</div><button class="btn" data-close>Close</button></div>
+    <div class="gal">${(p.photos || []).map(ph => `<figure><img src="${esc(safeUrl(ph.url))}" alt="${esc(ph.caption || '')}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${esc(ph.caption || '')}</figcaption></figure>`).join('')}</div>
+    ${priceHtml(p)}
+    ${factsHtml(p, true)}
+    ${p.privacy_note ? `<div class="sec"><h4>Who sleeps where</h4><div>${esc(p.privacy_note)}</div></div>` : ''}
+    ${(p.rooms || []).length ? `<div class="sec"><h4>Rooms</h4>${p.rooms.map(r => `<div class="room"><b>${esc(r.room)}</b><div class="muted">${esc([r.beds, r.size_m2 ? r.size_m2 + ' m²' : '', r.bathroom].filter(Boolean).join(' · '))}</div></div>`).join('')}</div>` : ''}
+    ${(p.good || []).length ? `<div class="sec"><h4>Guests like</h4><ul class="pts">${p.good.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+    ${(p.watch || []).length ? `<div class="sec"><h4>Watch for</h4><ul class="pts">${p.watch.map(t => `<li class="w">${esc(t)}</li>`).join('')}</ul></div>` : ''}
+    ${(p.nearby || []).length ? `<div class="sec"><h4>Nearby</h4>${p.nearby.map(n => `<div>${esc(n.name)} <span class="muted">· ${esc(n.how || '')}</span></div>`).join('')}</div>` : ''}
+    <div class="verdicts">${['l','y','x'].map(v => `<button class="vbtn ${v}" data-v="${v}" aria-pressed="${me.v[id] === v}">${I[V[v].icon]}${V[v].t}</button>`).join('')}
+      <button class="vbtn" data-note>${I.note}${me.t[id] ? 'Edit note' : 'Add a note'}</button></div>
+    <a href="../#${esc(p.city_key)}--${esc(p.id)}" target="_blank" rel="noopener">See it on the map ↗</a>
+  </div>`;
+  sh.setAttribute('aria-labelledby', 'mo-title'); sh.hidden = false; sh.querySelector('[data-close]').focus();
+  const close = () => { sh.hidden = true; };
+  sh._close = close;
+  sh.onclick = e => {
+    if (e.target === sh || e.target.closest('[data-close]')) return close();
+    if (e.target.closest('[data-note]')) return openNote(id);
+    const b = e.target.closest('[data-v]');
+    if (b){ close(); if (store.get('view') === 'swipe' && deck[0] === id) decide(b.dataset.v); else { me.v[id] = b.dataset.v; saveMe(); store.get('view') === 'summary' ? renderSummary() : renderSwipe(); } }
+  };
+}
+
+/* ---------- results link: compact, compressed, in the URL hash ---------- */
+const b64u = u8 => { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode(...u8.subarray(i, i + 0x8000)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+const unb64u = s => { const b = atob(s.replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(b, c => c.charCodeAt(0)); };
+async function pack(o){
+  const bytes = new TextEncoder().encode(JSON.stringify(o));
+  if ('CompressionStream' in window){ try{
+    const buf = await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer();
+    return 'z' + b64u(new Uint8Array(buf)); }catch{} }
+  return 'j' + b64u(bytes);
+}
+async function unpack(s){
+  const raw = unb64u(s.slice(1));
+  const bytes = s[0] === 'z' ? new Uint8Array(await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer()) : raw;
+  return JSON.parse(new TextDecoder().decode(bytes));
+}
+async function resultsLink(){
+  const v = {}, t = {};
+  IDS.forEach(id => { if (me.v[id]) v[id] = me.v[id]; if (me.t[id]) t[id] = me.t[id]; });
+  const u = new URL(location.href); u.search = ''; u.hash = 'r=' + await pack({n:me.name, d:new Date().toISOString().slice(0, 10), v, t});
+  return u.href;
+}
+function summaryText(){
+  const lines = [`${me.name}'s picks for the China stays`];
+  D.cities.forEach(c => {
+    const ids = cityList(c.key); if (!ids.length) return;
+    lines.push('', c.name.toUpperCase());
+    const order = {l:0, y:1, x:2, undefined:3};
+    [...ids].sort((a, b) => order[me.v[a]] - order[me.v[b]]).forEach(id => {
+      const v = me.v[id], mark = v === 'l' ? '❤' : v === 'y' ? '✓' : v === 'x' ? '✗' : '–';
+      lines.push(`${mark} ${P[id].name}${me.t[id] ? ` — "${me.t[id]}"` : ''}`);
+    });
+  });
+  return lines.join('\n');
+}
+
+function renderSummary(){
+  const done = IDS.filter(id => me.v[id]).length;
+  $('#app').innerHTML = `<div class="page sum">
+    <a href="#" id="back">← Back to swiping</a>
+    <h1>${esc(me.name || 'Your')} answers</h1>
+    <p class="lead">${done} of ${IDS.length} answered${done < IDS.length ? `. You can send now or finish the rest first.` : '. All done, thank you!'}</p>
+    <div class="sendbox">
+      <b>Send them to Oscar</b>
+      <div class="row">
+        <button class="btn primary big" id="send">${I.share} Send to Oscar</button>
+        <button class="btn" id="copy">${I.copy} Copy instead</button>
+      </div>
+      <pre id="preview">${esc(summaryText())}</pre>
+      <span class="muted" style="font-size:12.5px">This sends the list above plus a link. When Oscar opens the link, your answers and notes appear next to everyone else's.</span>
+    </div>
+    ${D.cities.map(c => { const ids = cityList(c.key); return ids.length ? `<section class="cityblock"><h2>${esc(c.name)} <small>${esc(c.dates)}</small></h2>
+      ${ids.map(id => { const p = P[id], pr = PRIV[p.privacy] || PRIV.shared; return `<div class="srow">
+        <img src="${esc(safeUrl(p.photos?.[0]?.url))}" alt="" loading="lazy" referrerpolicy="no-referrer">
+        <div><div class="nm">${esc(p.name)}</div><div class="sub">${vtag(me.v[id])}<span class="mini">${I[pr.icon]}${esc(pr.short)}</span><span class="num">${nz(p.per_night_nzd)}/night</span></div></div>
+        <button class="edit" data-edit="${esc(id)}" aria-label="Change answer or note for ${esc(p.name)}">${I.note}</button>
+        ${me.t[id] ? `<div class="note">“${esc(me.t[id])}”</div>` : ''}</div>`; }).join('')}</section>` : ''; }).join('')}
+    <p style="margin-top:24px"><button class="btn" id="rename">Not ${esc(me.name)}? Change name</button></p>
+  </div>`;
+  $('#back').onclick = e => { e.preventDefault(); buildDeck(); show('swipe'); };
+  $('#rename').onclick = () => show('welcome');
+  document.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => openMore(b.dataset.edit));
+  $('#send').onclick = async () => {
+    const url = await resultsLink(), text = summaryText();
+    if (navigator.share){ try{ await navigator.share({title:`${me.name}'s stay picks`, text: text + '\n\nOpen to compare:', url}); return; }catch(e){ if (e.name === 'AbortError') return; } }
+    copyOut(text + '\n\n' + url);
+  };
+  $('#copy').onclick = async () => copyOut(summaryText() + '\n\n' + await resultsLink());
+}
+function copyOut(txt){
+  navigator.clipboard.writeText(txt).then(() => toast('Copied. Paste it into a message to Oscar.'), () => {
+    $('#preview').textContent = txt; const r = document.createRange(); r.selectNodeContents($('#preview')); getSelection().removeAllRanges(); getSelection().addRange(r);
+    toast('Select all and copy the text above');
+  });
+}
+
+/* ---------- Oscar's combined results ---------- */
+let inbox = store.get('inbox', {}); // name -> {d, v, t}
+async function addResult(s){
+  const o = await unpack(s); if (!o?.n) throw new Error('No name in that link');
+  inbox[o.n] = {d:o.d, v:o.v || {}, t:o.t || {}}; store.set('inbox', inbox); return o.n;
+}
+function renderResults(){
+  const people = Object.keys(inbox);
+  const SC = {l:2, y:1, x:-1};
+  const score = id => people.reduce((a, n) => a + (SC[inbox[n].v[id]] || 0), 0);
+  $('#app').innerHTML = `<div class="page sum">
+    <span class="muted">Combined answers</span>
+    <h1>What everyone thinks</h1>
+    <div class="people">${people.length ? people.map(n => `<span class="person">${esc(n)} <span class="muted" style="font-weight:400;font-size:12px">${esc(inbox[n].d || '')}</span><button data-rm="${esc(n)}" aria-label="Remove ${esc(n)}'s answers">×</button></span>`).join('') : '<span class="muted">No answers yet. Open a link someone sent you, or paste it below.</span>'}</div>
+    <div class="pastebox"><input id="paste" placeholder="Paste a link Casper or Ina sent" aria-label="Paste a results link"><button class="btn" id="add">Add</button></div>
+    <p class="muted" style="font-size:12.5px">Saved in this browser. Score: love 2, happy 1, not for me −1.</p>
+    ${people.length ? D.cities.map(c => { const ids = cityList(c.key); return ids.length ? `<section class="cityblock"><h2>${esc(c.name)} <small>${esc(c.dates)}</small></h2>
+      ${[...ids].sort((a, b) => score(b) - score(a)).map(id => { const p = P[id], pr = PRIV[p.privacy] || PRIV.shared; return `<div class="rrow">
+        <img src="${esc(safeUrl(p.photos?.[0]?.url))}" alt="" loading="lazy" referrerpolicy="no-referrer">
+        <div><span class="nm">${esc(p.name)}</span><span class="score" title="Score">${score(id) > 0 ? '+' : ''}${score(id)}</span>
+          <div class="sub muted" style="font-size:12.5px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="mini" style="display:inline-flex;gap:4px;align-items:center">${I[pr.icon].replace('<svg', '<svg width="13" height="13"')}${esc(pr.short)}</span><span class="num">${nz(p.per_night_nzd)}/night</span><a href="../#${esc(p.city_key)}--${esc(id)}" target="_blank" rel="noopener">Open ↗</a></div></div>
+        <div class="votes">${people.map(n => `<div class="v"><span class="who">${esc(n)}</span>${vtag(inbox[n].v[id])}${inbox[n].t[id] ? `<span class="nt">“${esc(inbox[n].t[id])}”</span>` : ''}</div>`).join('')}</div></div>`; }).join('')}</section>` : ''; }).join('') : ''}
+    <p style="margin-top:24px"><a href="#" id="me">Swipe through them yourself →</a></p>
+  </div>`;
+  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { delete inbox[b.dataset.rm]; store.set('inbox', inbox); renderResults(); });
+  $('#add').onclick = async () => {
+    const m = $('#paste').value.match(/#r=([A-Za-z0-9_-]+)/);
+    if (!m){ toast('That doesn’t look like a results link'); return; }
+    try{ const n = await addResult(m[1]); toast(`Added ${n}'s answers`); renderResults(); }catch(e){ toast('Couldn’t read that link'); }
+  };
+  $('#me').onclick = e => { e.preventDefault(); show(me.name ? 'summary' : 'welcome'); };
+}
+
+/* ---------- keys ---------- */
+document.addEventListener('keydown', e => {
+  const sh = $('#sheet');
+  if (!sh.hidden){ if (e.key === 'Escape') sh._close?.(); return; }
+  if (store.get('view') !== 'swipe' || e.target.closest?.('input,textarea')) return;
+  if (e.key === 'ArrowRight'){ e.preventDefault(); decide('y'); }
+  else if (e.key === 'ArrowLeft'){ e.preventDefault(); decide('x'); }
+  else if (e.key === 'ArrowUp'){ e.preventDefault(); decide('l'); }
+  else if (e.key === ' ' && !e.target.closest?.('button,a')){ e.preventDefault(); stepPhoto(e.shiftKey ? -1 : 1); }
+  else if ((e.key === 'n' || e.key === 'N') && deck[0]){ e.preventDefault(); openNote(deck[0]); }
+  else if (e.key === 'z' || e.key === 'Z'){ undo(); }
+});
+
+/* ---------- start ---------- */
+fetch('../data.json').then(r => r.json()).then(async d => {
+  D = d; D.properties.forEach(p => P[p.id] = p);
+  const q = new URLSearchParams(location.search).get('ids');
+  IDS = (q ? q.split(',') : SHORTLIST).filter(id => P[id]);
+  const cityOrder = D.cities.map(c => c.key);
+  IDS.sort((a, b) => cityOrder.indexOf(P[a].city_key) - cityOrder.indexOf(P[b].city_key));
+  const m = location.hash.match(/^#r=([A-Za-z0-9_-]+)/);
+  if (m){
+    try{ const n = await addResult(m[1]); history.replaceState(null, '', location.pathname + location.search + '#results'); toast(`Added ${n}'s answers`); }
+    catch{ toast('Couldn’t read that results link'); }
+    return show('results');
+  }
+  addEventListener('hashchange', async () => {
+    const r = location.hash.match(/^#r=([A-Za-z0-9_-]+)/);
+    if (r){ try{ const n = await addResult(r[1]); toast(`Added ${n}'s answers`); }catch{ toast('Couldn’t read that results link'); }
+      history.replaceState(null, '', location.pathname + location.search + '#results'); show('results'); }
+    else if (location.hash === '#results') show('results');
+  });
+  if (location.hash === '#results') return show('results');
+  const view = store.get('view', 'welcome');
+  if (!me.name) return show('welcome');
+  if (view === 'swipe'){ buildDeck(); return show('swipe'); }
+  show(view === 'summary' ? 'summary' : 'welcome');
+}).catch(err => { $('#app').innerHTML = `<div class="page"><h1>Couldn't load the stays</h1><p class="muted">${esc(err.message)}</p></div>`; });
+</script>
+</body>
+</html>
