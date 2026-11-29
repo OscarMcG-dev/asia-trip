@@ -19,6 +19,7 @@
   --indigo:#3346b8; --indigo-soft:#e3e7fa;      /* match band */
   --cinnabar:#c23a22; --cinnabar-soft:#f8e3de;  /* accent: Seoul benchmark, warnings */
   --amber:#8a5a00; --amber-soft:#fbefd6;
+  --plum:#7b3f8c; --plum-soft:#f1e4f4;
   --shadow:0 1px 2px rgba(20,32,43,.06),0 8px 24px rgba(20,32,43,.08);
   --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
   --body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -28,12 +29,12 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0c1116; --surface:#131a21; --raised:#18212a; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
   --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
-  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --plum:#d79be6; --plum-soft:#2f1d36;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35); --tile-filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.6); color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0c1116; --surface:#131a21; --raised:#18212a; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
   --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
-  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --plum:#d79be6; --plum-soft:#2f1d36;
   --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35); --tile-filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.6); color-scheme:dark}
 
 *{box-sizing:border-box}
@@ -130,6 +131,7 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .chip.cheaper{background:var(--jade-soft);color:var(--jade);border-color:transparent}
 .chip.match{background:var(--indigo-soft);color:var(--indigo);border-color:transparent}
 .chip.stretch{background:var(--amber-soft);color:var(--amber);border-color:transparent}
+.chip.premium{background:var(--plum-soft);color:var(--plum);border-color:transparent}
 .chip.rec{background:var(--ink);color:var(--bg);border-color:transparent}
 .chip.warn{background:var(--cinnabar-soft);color:var(--cinnabar);border-color:transparent}
 .chip.priv{display:inline-flex;align-items:center;gap:4px;color:var(--fg);background:var(--surface)}
@@ -147,7 +149,7 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 /* price-vs-Seoul meter: scale 0..260 NZD/night */
 .meter{position:relative;height:6px;border-radius:3px;background:var(--raised);border:1px solid var(--line);margin-top:2px}
 .meter i{position:absolute;left:0;top:-1px;bottom:-1px;border-radius:3px}
-.meter i.cheaper{background:var(--jade)} .meter i.match{background:var(--indigo)} .meter i.stretch{background:var(--amber)}
+.meter i.cheaper{background:var(--jade)} .meter i.match{background:var(--indigo)} .meter i.stretch{background:var(--amber)} .meter i.premium{background:var(--plum)}
 .meter b{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--cinnabar)}
 
 /* ---------- detail ---------- */
@@ -206,9 +208,9 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
 /* ---------- map markers ---------- */
 .pm{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:999px;background:var(--surface);color:var(--fg);
   border:1.5px solid var(--ink);font:600 12px/1.1 var(--mono);white-space:nowrap;box-shadow:var(--shadow);transform:translate(-50%,-50%);position:absolute;left:0;top:0;transition:transform .12s}
-.pm.cheaper{border-color:var(--jade)} .pm.match{border-color:var(--indigo)} .pm.stretch{border-color:var(--amber)}
-.pm.cheaper i,.pm.match i,.pm.stretch i{width:7px;height:7px;border-radius:50%;display:inline-block}
-.pm.cheaper i{background:var(--jade)} .pm.match i{background:var(--indigo)} .pm.stretch i{background:var(--amber)}
+.pm.cheaper{border-color:var(--jade)} .pm.match{border-color:var(--indigo)} .pm.stretch{border-color:var(--amber)} .pm.premium{border-color:var(--plum)}
+.pm.cheaper i,.pm.match i,.pm.stretch i,.pm.premium i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.pm.cheaper i{background:var(--jade)} .pm.match i{background:var(--indigo)} .pm.stretch i{background:var(--amber)} .pm.premium i{background:var(--plum)}
 .pm.on,.pm:hover{background:var(--ink);color:var(--bg);transform:translate(-50%,-50%) scale(1.08);z-index:1000}
 .pm.dim{opacity:.45}
 .mk-st{width:18px;height:18px;border-radius:50%;background:var(--surface);border:2px solid var(--ink);display:grid;place-items:center;font:700 9px/1 var(--mono);color:var(--fg);transform:translate(-50%,-50%);position:absolute}
@@ -356,7 +358,7 @@ let D, map, layers = {}, state = {
 
 const TYPE_GROUP = t => (t === 'hotel') ? 'hotel' : 'flat';
 const TYPE_LABEL = {hotel:'Hotel', serviced_apartment:'Serviced apt', apartment:'Apartment', homestay:'Homestay'};
-const BAND_LABEL = {cheaper:'A bit cheaper', match:'Like Seoul', stretch:'Stretch'};
+const BAND_LABEL = {cheaper:'A bit cheaper', match:'Like Seoul', stretch:'Stretch', premium:'4–5 star'};
 const PRIV = {separate_rooms:{l:'Two separate rooms', s:'Own rooms + baths', r:3}, two_bed_two_bath:{l:'Two bedrooms, two bathrooms', s:'2 bed · 2 bath', r:3},
   two_bed:{l:'Two bedrooms, shared bathroom', s:'2 bedrooms', r:2}, shared:{l:'All three share', s:'Shared room', r:1}};
 const DOOR = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 14.5h10M4.5 14.5V2.5h7v12"/><circle cx="9.3" cy="8.7" r=".8" fill="currentColor" stroke="none"/></svg>';
@@ -383,7 +385,7 @@ function visible(){
 function ratingText(p){ const r = String(p.rating||'').trim(); return r ? r + (p.reviews ? ` · ${Number(String(p.reviews).replace(/[^\d]/g,'')).toLocaleString('en-NZ')} reviews` : '') : ''; }
 function nearestStation(p){ const s = p.transit?.stations?.[0]; return s ? `${s.name}${s.walk_min!=null?` · ${s.walk_min} min walk`:''}` : ''; }
 function meter(p){
-  const max = 260, w = Math.min(100, (p.per_night_nzd||0)/max*100), b = D.bench.per_night/max*100;
+  const max = Math.max(260, ...D.properties.map(q => q.per_night_nzd || 0)), w = Math.min(100, (p.per_night_nzd||0)/max*100), b = D.bench.per_night/max*100;
   return `<div class="meter" aria-hidden="true"><i class="${esc(p.band)}" style="width:${w}%"></i><b style="left:${b}%"></b></div>`;
 }
 function photo(p, i=0){ return safeUrl(p.photos?.[i]?.url); }
@@ -409,7 +411,7 @@ function renderList(){
   const c = D.cities.find(c => c.key === state.city);
   $('#cityline').innerHTML = `<span>${esc(c.arrive)}</span><span>${esc(c.leave)}</span>`;
   const [cl,ch] = D.bands.cheaper, [ml,mh] = D.bands.match;
-  seg($('#f-band'), 'band', [['all','All'],['cheaper',`Cheaper`],['match','Like Seoul']]);
+  seg($('#f-band'), 'band', [['all','All'],['cheaper',`Cheaper`],['match','Like Seoul'],['premium','4–5 star']]);
   seg($('#f-type'), 'type', [['all','Any'],['flat','Apartments'],['hotel','Hotels']]);
   seg($('#f-priv'), 'priv', [['all','Any privacy'],['bed','Own bedrooms'],['bath','Own bathrooms too']]);
   seg($('#f-sort'), 'sort', [['price','Price'],['rating','Rating']]);
@@ -417,7 +419,7 @@ function renderList(){
   $('#count').textContent = `${ps.length} of ${cityProps().length} stays · prices per night for all three, taxes in`;
   if (!ps.length){ $('#list').innerHTML = `<div class="empty">No stays match these filters. Try “All” or “Any”.</div>`; return; }
   const groups = state.sort === 'price' && state.band === 'all'
-    ? [['cheaper', `A bit cheaper than Seoul`, `$${cl}–${ch} a night`], ['match', 'About the same as Seoul', `$${ml}–${mh} a night`], ['stretch','Just over', `above $${mh}`]]
+    ? [['cheaper', `A bit cheaper than Seoul`, `$${cl}–${ch} a night`], ['match', 'About the same as Seoul', `$${ml}–${mh} a night`], ['stretch','Just over', `above $${mh}`], ['premium','4–5 star hotels, good value', 'priced against nearby 4–5 stars']]
     : [[null]];
   $('#list').innerHTML = groups.map(([band, title, range]) => {
     const g = band ? ps.filter(p => p.band === band) : ps;
@@ -437,9 +439,9 @@ function card(p){
     <img src="${photo(p)}" alt="" loading="lazy" referrerpolicy="no-referrer">
     <div class="cbody">
       <div class="chips">
-        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : 'Top pick'}</span>` : ''}
+        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : 'Top pick'}</span>` : ''}
         ${p.round === 'privacy' ? '<span class="chip new">New</span>' : ''}
-        <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>
+        <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>${p.stars ? `<span class="chip premium" title="${esc(p.stars_source||'')}">${esc(p.stars)}-star</span>` : ''}
         ${privChip(p)}
         ${warn ? '<span class="chip warn">Foreigners unconfirmed</span>' : ''}
       </div>
@@ -480,9 +482,9 @@ function renderDetail(){
     </div></div>
     <div class="dhead">
       <div class="chips">
-        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : 'Top pick'}</span>` : ''}
+        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : 'Top pick'}</span>` : ''}
         <span class="chip ${esc(p.band)}">${esc(BAND_LABEL[p.band] || p.band)}</span>
-        <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>
+        <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>${p.stars ? `<span class="chip premium" title="${esc(p.stars_source||'')}">${esc(p.stars)}-star</span>` : ''}
         ${privChip(p)}
         ${p.foreigners_ok === 'yes' ? '<span class="chip cheaper">Foreign passports OK</span>' : '<span class="chip warn">Foreign passports unconfirmed</span>'}
       </div>
