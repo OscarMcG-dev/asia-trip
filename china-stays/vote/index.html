@@ -230,8 +230,12 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https?:\/\//i.test(String(u||'')) ? String(u) : '';
 const nz = v => v == null || isNaN(v) ? '–' : '$' + Math.round(v).toLocaleString('en-NZ');
-const store = { get(k,d){ try{ const v = localStorage.getItem('vote.'+k); return v == null ? d : JSON.parse(v); }catch{ return d; } },
-                set(k,v){ try{ localStorage.setItem('vote.'+k, JSON.stringify(v)); }catch{} } };
+const PEOPLE = {casper:'Casper', ina:'Ina'};
+const FOR_KEY = (new URLSearchParams(location.search).get('for') || '').toLowerCase();
+const FOR = PEOPLE[FOR_KEY] || '';
+const pk = k => 'vote.' + (FOR && k !== 'inbox' ? FOR_KEY + '.' : '') + k;
+const store = { get(k,d){ try{ const v = localStorage.getItem(pk(k)); return v == null ? d : JSON.parse(v); }catch{ return d; } },
+                set(k,v){ try{ localStorage.setItem(pk(k), JSON.stringify(v)); }catch{} } };
 function toast(t){ const el = document.createElement('div'); el.className = 'toast'; el.textContent = t; document.body.append(el); setTimeout(() => el.remove(), 1800); }
 
 /* ---------- standard icon set (24px grid, stroke) ---------- */
@@ -272,6 +276,7 @@ const vtag = v => v ? `<span class="vtag ${v}">${I[V[v].icon]}${V[v].t}</span>` 
 /* ---------- state ---------- */
 let D, IDS, P = {}, city, deck = [], photoIdx = 0, busy = false, hist = [];
 let me = store.get('me', {name:'', v:{}, t:{}}); // v: id -> 'l'|'y'|'x'; t: id -> note
+if (FOR) me.name = FOR;
 const saveMe = () => store.set('me', me);
 const nightsOf = p => D.cities.find(c => c.key === p.city_key).nights;
 const cityList = k => IDS.filter(id => P[id].city_key === k);
@@ -315,7 +320,7 @@ function renderWelcome(){
   const names = ['Casper','Ina'];
   $('#app').innerHTML = `<div class="page hero">
     <span class="muted">China, 23 Dec – 2 Jan</span>
-    <h1>Help pick where we stay</h1>
+    <h1>${FOR ? `Hi ${esc(FOR)}, help pick where we stay` : 'Help pick where we stay'}</h1>
     <p>Oscar has a shortlist of ${IDS.length} places across Beijing, Shanghai and Suzhou. Swipe through them and say what you think. It takes about five minutes.</p>
     <div class="how">
       <div><span class="k" style="color:var(--yes)">${I.yes}</span><span><b>Swipe right</b> if you'd be happy staying there</span></div>
@@ -323,7 +328,7 @@ function renderWelcome(){
       <div><span class="k" style="color:var(--love)">${I.love}</span><span><b>Swipe up</b> if you love it</span></div>
       <div><span class="k" style="color:var(--amber)">${I.note}</span><span><b>Add a note</b> any time: what you like, what worries you</span></div>
     </div>
-    <div class="who"><b>Who's swiping?</b>
+    <div class="who" ${FOR ? 'hidden' : ''}><b>Who's swiping?</b>
       <div class="row">${names.map(n => `<button class="btn namebtn" data-n="${n}" aria-pressed="${me.name === n}">${n}</button>`).join('')}
         <input id="nm" placeholder="Or type your name" value="${esc(names.includes(me.name) ? '' : me.name)}" aria-label="Your name" maxlength="30"></div></div>
     <button class="btn primary big" id="go">${Object.keys(me.v).length ? 'Carry on swiping' : 'Start swiping'} →</button>
@@ -574,10 +579,10 @@ function renderSummary(){
         <div><div class="nm">${esc(p.name)}</div><div class="sub">${vtag(me.v[id])}<span class="mini">${I[pr.icon]}${esc(pr.short)}</span><span class="num">${nz(p.per_night_nzd)}/night</span></div></div>
         <button class="edit" data-edit="${esc(id)}" aria-label="Change answer or note for ${esc(p.name)}">${I.note}</button>
         ${me.t[id] ? `<div class="note">“${esc(me.t[id])}”</div>` : ''}</div>`; }).join('')}</section>` : ''; }).join('')}
-    <p style="margin-top:24px"><button class="btn" id="rename">Not ${esc(me.name)}? Change name</button></p>
+    ${FOR ? '' : `<p style="margin-top:24px"><button class="btn" id="rename">Not ${esc(me.name)}? Change name</button></p>`}
   </div>`;
   $('#back').onclick = e => { e.preventDefault(); buildDeck(); show('swipe'); };
-  $('#rename').onclick = () => show('welcome');
+  if ($('#rename')) $('#rename').onclick = () => show('welcome');
   document.querySelectorAll('[data-edit]').forEach(b => b.onclick = () => openMore(b.dataset.edit));
   $('#send').onclick = async () => {
     const url = await resultsLink(), text = summaryText();
@@ -642,6 +647,7 @@ document.addEventListener('keydown', e => {
 /* ---------- start ---------- */
 fetch('../data.json').then(r => r.json()).then(async d => {
   D = d; D.properties.forEach(p => P[p.id] = p);
+  if (FOR) document.title = `Pick Our Stays · ${FOR}`;
   const q = new URLSearchParams(location.search).get('ids');
   IDS = (q ? q.split(',') : SHORTLIST).filter(id => P[id]);
   const cityOrder = D.cities.map(c => c.key);
@@ -660,7 +666,7 @@ fetch('../data.json').then(r => r.json()).then(async d => {
   });
   if (location.hash === '#results') return show('results');
   const view = store.get('view', 'welcome');
-  if (!me.name) return show('welcome');
+  if (!me.name || (FOR && !Object.keys(me.v).length && view === 'welcome')) return show('welcome');
   if (view === 'swipe'){ buildDeck(); return show('swipe'); }
   show(view === 'summary' ? 'summary' : 'welcome');
 }).catch(err => { $('#app').innerHTML = `<div class="page"><h1>Couldn't load the stays</h1><p class="muted">${esc(err.message)}</p></div>`; });
