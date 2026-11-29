@@ -243,7 +243,7 @@ function cardHtml(p, cls){
     </div>
     <div class="info">
       <div class="chips">
-        ${p.recommended ? '<span class="chip pick">Pick</span>' : ''}${p.round === 'more' ? '<span class="chip new">New</span>' : ''}
+        ${p.recommended ? '<span class="chip pick">Pick</span>' : ''}${['more','ring'].includes(p.round) ? '<span class="chip new">New</span>' : ''}
         <span class="chip ${esc(p.band)}">${esc(BAND[p.band] || p.band)}</span>
         <span class="chip">${esc(TYPE[p.type] || p.type || 'Stay')}${p.stars ? ` · ${esc(p.stars)}★` : ''}</span>
         <span class="chip ${pr[1] > 1 ? 'p' + pr[1] : ''}">${esc(pr[0])}</span>
@@ -311,7 +311,7 @@ function bindCard(el){
   el.onpointerdown = e => {
     if (busy || e.button > 0 || e.target.closest('[data-more]')) return;
     sx = e.clientX; sy = e.clientY; dx = dy = 0; t0 = performance.now(); moving = true;
-    el.setPointerCapture(e.pointerId); el.classList.add('dragging');
+    try{ el.setPointerCapture(e.pointerId); }catch{} el.classList.add('dragging');
   };
   el.onpointermove = e => {
     if (!moving) return;

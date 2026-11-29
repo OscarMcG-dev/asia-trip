@@ -679,7 +679,7 @@ function edRow(p, i, rm){
   const st = p.transit?.stations?.[0], v = PRIV[p.privacy] || PRIV.shared;
   const pp = p.privacy_total_nzd && Math.abs(p.privacy_total_nzd - (p.total_nzd||0)) > 5 ? `<div class="sm">two rooms ${nz(p.privacy_total_nzd / c.nights)}</div>` : '';
   const rv = Number(String(p.reviews||'').replace(/[^\d]/g,'')) || 0;
-  const meta = [esc(TYPE_LABEL[p.type] || p.type || 'Stay'), p.stars ? `${esc(p.stars)}★` : '', p.round === 'more' ? '<span class="chip new">New</span>' : '',
+  const meta = [esc(TYPE_LABEL[p.type] || p.type || 'Stay'), p.stars ? `${esc(p.stars)}★` : '', ['more','ring'].includes(p.round) ? '<span class="chip new">New</span>' : '',
     p.recommended ? '<span class="ed-rec">Pick</span>' : '', p.foreigners_ok && p.foreigners_ok !== 'yes' ? '<span class="ed-warn">Foreigners unconfirmed</span>' : ''].filter(Boolean).join('<span aria-hidden="true">·</span>');
   return `<tr class="ed-row ${inList(p) ? '' : 'out'} ${t ? 'tagged' : ''}" data-i="${i}" data-id="${esc(p.id)}">
     <td class="c-chk"><input type="checkbox" ${t ? 'checked' : ''} aria-label="${rm ? 'Remove' : 'Keep'} ${esc(p.name)}"></td>
@@ -801,8 +801,8 @@ function card(p){
     <img src="${photo(p)}" alt="" loading="lazy" referrerpolicy="no-referrer">
     <div class="cbody">
       <div class="chips">
-        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : p.round === 'more' ? 'Best new find' : 'Top pick'}</span>` : ''}
-        ${p.round === 'more' ? '<span class="chip new">New</span>' : ''}
+        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : ['more','ring'].includes(p.round) ? 'Best new find' : 'Top pick'}</span>` : ''}
+        ${['more','ring'].includes(p.round) ? '<span class="chip new">New</span>' : ''}
         <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>${p.stars ? `<span class="chip premium" title="${esc(p.stars_source||'')}">${esc(p.stars)}-star</span>` : ''}
         ${privChip(p)}
         ${warn ? '<span class="chip warn">Foreigners unconfirmed</span>' : ''}
@@ -872,7 +872,7 @@ function renderDetail(){
     </div></div>
     <div class="dhead">
       <div class="chips">
-        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : p.round === 'more' ? 'Best new find' : 'Top pick'}</span>` : ''}
+        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : ['more','ring'].includes(p.round) ? 'Best new find' : 'Top pick'}</span>` : ''}
         <span class="chip ${esc(p.band)}">${esc(BAND_LABEL[p.band] || p.band)}</span>
         <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>${p.stars ? `<span class="chip premium" title="${esc(p.stars_source||'')}">${esc(p.stars)}-star</span>` : ''}
         ${privChip(p)}
