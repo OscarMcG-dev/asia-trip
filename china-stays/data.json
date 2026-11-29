@@ -291,6 +291,10 @@
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "trip_hotel_id": "65392529",
    "notes": "Two-room search (crn=2). Price is a promo rate.",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: 2 x Ultimate Double Bed Room (about $740 total)",
+   "privacy_total_nzd": 740,
    "city_key": "beijing"
   },
   {
@@ -477,6 +481,9 @@
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "trip_hotel_id": "1776741",
    "notes": "Three adults in one room (adult=3, crn=1).",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "beijing"
   },
   {
@@ -657,6 +664,10 @@
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "trip_hotel_id": "2175163",
    "notes": "Two-room search (crn=2).",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: 2 x Cozy Queen Room (about $831 total)",
+   "privacy_total_nzd": 831,
    "city_key": "beijing"
   },
   {
@@ -838,6 +849,9 @@
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "trip_hotel_id": "1216806",
    "notes": "The only two-bedroom unit found in the match band with 9+ and foreign guests confirmed.",
+   "round": "first",
+   "privacy": "two_bed",
+   "privacy_note": "Two bedrooms in one suite; bathroom count not stated",
    "city_key": "beijing"
   },
   {
@@ -999,6 +1013,9 @@
    ],
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "notes": "The Booking.com apartment option; kept out of the top picks because of the sofa bed and unconfirmed foreigner registration.",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "beijing"
   },
   {
@@ -1195,6 +1212,9 @@
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "trip_hotel_id": "123066351",
    "notes": "Opened 2024. Same block as Yi He Hotel (bj-yihe-xizhimen).",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "beijing"
   },
   {
@@ -1373,6 +1393,9 @@
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "trip_hotel_id": "17077287",
    "notes": "Listed under the Trip.com \"Serviced apartment\" filter.",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "beijing"
   },
   {
@@ -1564,6 +1587,10 @@
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "trip_hotel_id": "76482399",
    "notes": "",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: 2 x Biezhi Jingque Mini Room (about $746 total)",
+   "privacy_total_nzd": 746,
    "city_key": "beijing"
   },
   {
@@ -1732,6 +1759,987 @@
    "checked_at": "2026-11-28, about 23:00-23:59 NZDT",
    "trip_hotel_id": "763434",
    "notes": "Reused from the 22 Nov scan and re-priced live for two rooms. Its Warm Family Room (359 on 22 Nov) is below the cheaper band.",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: 2 x Comfy Queen Room (or Comfy Double Room, 2 singles) (about $589 total)",
+   "privacy_total_nzd": 589,
+   "city_key": "beijing"
+  },
+  {
+   "id": "bj-zhongan-jianguomen",
+   "city": "Beijing",
+   "dates": "23-27 Dec 2026 (4 nights)",
+   "name": "Beijing Zhong'an Hotel (Jianguomen, Beijing Railway Station)",
+   "name_local": "北京中安宾馆(建国门北京站店)",
+   "address": "No. 6 Kuijiachang, Dayangmao Hutong, Beijingzhan East Street, Dongcheng District, Beijing",
+   "address_local": null,
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two small windowed queen rooms (13 m2 each, own bathroom each); same floor not guaranteed, so ask when booking. A 2-bedroom family suite (one bathroom) is the fallback.",
+   "band": "match",
+   "per_night_nzd": 181,
+   "total_nzd": 724,
+   "recommended": true,
+   "rating": "9.4/10",
+   "reviews": 3089,
+   "rating_source": "Trip.com",
+   "lat": 39.90175,
+   "lng": 116.42599,
+   "lat_gcj02": 39.903131,
+   "lng_gcj02": 116.432209,
+   "coord_source": "Trip.com listing map pin (treated as GCJ-02), converted to WGS-84 with _tools/geo.py",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/200h0p000000fjizb5405_R_960_660_R5_D.jpg",
+     "caption": "Hotel lane with colourful old-style facades and outdoor tables"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200p14000000x2gniF8B2_R_960_660_R5_D.jpg",
+     "caption": "Business Queen Room: double bed, striped curtains, sketch mural"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200c14000000x5z171B3F_R_960_660_R5_D.jpg",
+     "caption": "Business Queen Room from the door: bed, desk and wall TV"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0AD49120009f1qo2t28B9_R_960_660_R5_D.jpg",
+     "caption": "Windowed room with desk and wall TV, daylight through the window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3i12000f37sax2DDE2_R_960_660_R5_D.jpg",
+     "caption": "Family Suite bedroom 1: king bed, hutong sketch on the wall"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200814000000x3iuz62D5_R_960_660_R5_D.jpg",
+     "caption": "Family Suite second room: bed under a line-drawing mural"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4h12000lv66p294712_R_960_660_R5_D.jpg",
+     "caption": "Washbasin unit with mirror next to the bedroom"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5312000f37q7i1890F_R_960_660_R5_D.jpg",
+     "caption": "Bathroom vanity with lit mirror"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Business Queen Room",
+     "beds": "1 double bed (1.5 m) each",
+     "size_m2": "13",
+     "window": "yes (has windows)",
+     "bathroom": "private in each",
+     "extras": "floors 1-4; free coffee and snacks",
+     "total_nzd": 724,
+     "shares_nzd": {
+      "couple": 362,
+      "casper": 362
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Business Queen (couple) + Business Room 2 beds (Casper)",
+     "beds": "double / 2 singles",
+     "size_m2": "13 / 15",
+     "window": "yes",
+     "bathroom": "private in each",
+     "extras": "Casper's twin room is a bit roomier; worked out from the two-room prices (724 and 768 per pair)",
+     "total_nzd": 746,
+     "shares_nzd": {
+      "couple": 362,
+      "casper": 384
+     }
+    },
+    {
+     "mode": "one_unit",
+     "room": "Enjoy A Family Suite (2 bedrooms, 1 bathroom)",
+     "beds": "Bedroom 1: king (2 m); bedroom 2: 2 singles (1 m)",
+     "size_m2": "30",
+     "window": "yes",
+     "bathroom": "1 shared",
+     "extras": "two_bed fallback at 227.50/night",
+     "total_nzd": 910,
+     "shares_nzd": {
+      "couple": 606.67,
+      "casper": 303.33
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Beijing Railway Station",
+      "lines": [
+       "Line 2"
+      ],
+      "walk_min": 8,
+      "lat": 39.90364,
+      "lng": 116.42094
+     },
+     {
+      "name": "Jianguomen (approx. pin)",
+      "lines": [
+       "Line 1",
+       "Line 2"
+      ],
+      "walk_min": 11,
+      "lat": 39.9075,
+      "lng": 116.4284
+     }
+    ],
+    "from_arrival": "PEK T3 (~16:30, 23 Dec): Airport Express to Dongzhimen (~35 min), Line 2 four stops to Beijing Railway Station, 8 min walk. About 1 h 5 min. Taxi 40-50 min.",
+    "to_departure": "Beijing South ~08:30, 27 Dec: Line 2 west to Xuanwumen, Line 4 three stops south to Beijing South. About 35 min door to door. Taxi about 20 min. Leave by 07:30."
+   },
+   "nearby": [
+    {
+     "name": "Beijing Ancient Observatory (approx. pin)",
+     "category": "sight",
+     "how": "15 min walk",
+     "lat": 39.9052,
+     "lng": 116.4317
+    },
+    {
+     "name": "Dongjiaominxiang legation quarter (approx. pin)",
+     "category": "sight",
+     "how": "Line 2 to Qianmen, or 25 min walk",
+     "lat": 39.9015,
+     "lng": 116.4085
+    },
+    {
+     "name": "Tiananmen Square",
+     "category": "sight",
+     "how": "Line 2 to Qianmen (3 stops)",
+     "lat": 39.9032,
+     "lng": 116.3976
+    },
+    {
+     "name": "Forbidden City (Palace Museum)",
+     "category": "sight",
+     "how": "Line 1 from Jianguomen to Tiananmen East",
+     "lat": 39.9135,
+     "lng": 116.397
+    },
+    {
+     "name": "Wangfujing shopping street and malls",
+     "category": "shop",
+     "how": "Line 1 two stops from Jianguomen",
+     "lat": 39.913,
+     "lng": 116.411
+    },
+    {
+     "name": "Temple of Heaven",
+     "category": "park",
+     "how": "Line 5 from Chongwenmen, or taxi 10 min",
+     "lat": 39.8822,
+     "lng": 116.4066
+    }
+   ],
+   "good": [
+    "Eight-minute walk to Beijing Railway Station metro (Line 2), with Line 1 at Jianguomen close by",
+    "Quiet hutong setting with friendly staff used to foreign guests",
+    "Good buffet breakfast and free coffee and snacks"
+   ],
+   "watch": [
+    "Queen rooms are only 13 m2: tight with two big suitcases",
+    "Lift not listed; rooms are on floors 1-4",
+    "Some reviewers mention railway-area noise and a hard-to-find entrance"
+   ],
+   "facts": {
+    "check_in": "after 12:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "not listed (floors 1-4)",
+    "wifi": "free",
+    "laundry": "on-site laundry service",
+    "kitchen": "no",
+    "breakfast": "buffet 06:30-10:00, CNY 38 per adult",
+    "luggage_storage": "yes",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "not stated"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation until 23:59 on 22 Dec 2026 (prepay, or pay at hotel). No cheaper non-refundable rate shown.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=473542&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+    }
+   ],
+   "checked_at": "2026-11-29, about 16:30-18:00 NZDT",
+   "trip_hotel_id": "473542",
+   "notes": "The two-room search (crn=2) showed 724 for 2 x Business Queen. The earlier round cut this hotel only because its triple room has no window.",
+   "round": "privacy",
+   "city_key": "beijing"
+  },
+  {
+   "id": "bj-renjoy-ritan",
+   "city": "Beijing",
+   "dates": "23-27 Dec 2026 (4 nights)",
+   "name": "Renjoy Hotel (Beijing Shoudu Eryansuo Sanlitun)",
+   "name_local": "云居酒店(北京首都儿研所三里屯店)",
+   "address": "8th Floor, Yabaocheng International Building, No. 19 Ritan North Road, Chaoyang District, Beijing",
+   "address_local": null,
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two 32-38 m2 queen rooms with floor-to-ceiling city windows, each with its own bathroom; all rooms are on floor 8.",
+   "band": "stretch",
+   "per_night_nzd": 248.5,
+   "total_nzd": 994,
+   "recommended": false,
+   "rating": "9.6/10",
+   "reviews": 2018,
+   "rating_source": "Trip.com",
+   "lat": 39.91734,
+   "lng": 116.43547,
+   "lat_gcj02": 39.918709,
+   "lng_gcj02": 116.441673,
+   "coord_source": "Trip.com listing map pin (treated as GCJ-02), converted to WGS-84 with _tools/geo.py",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6g12000qusd6it9F26_R_960_660_R5_D.jpg",
+     "caption": "Building exterior at dusk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5c12000qusdex64D91_R_960_660_R5_D.jpg",
+     "caption": "Hotel entrance with lit glass frontage"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4a12000qusjujh2B15_R_960_660_R5_D.jpg",
+     "caption": "Deluxe Double Bed Room: queen bed facing a full-height window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3a12000quskhrm69AD_R_960_660_R5_D.jpg",
+     "caption": "Deluxe Double Bed Room looking back to the door and TV wall"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1o12000quske7k29AF_R_960_660_R5_D.jpg",
+     "caption": "Deluxe Double Bed Room window corner with armchair and table"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc2912000quskk1s4277_R_960_660_R5_D.jpg",
+     "caption": "Deluxe Double Bed Room: bed, desk and TV"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc2r12000quso08h564A_R_960_660_R5_D.jpg",
+     "caption": "Larger room type with city-view window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0i12000qusm7cj4596_R_960_660_R5_D.jpg",
+     "caption": "Bathroom: glass shower and toilet"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Deluxe Double Bed Room (floor-to-ceiling window)",
+     "beds": "1 queen (1.8 m) each",
+     "size_m2": "32-38",
+     "window": "yes, city view",
+     "bathroom": "private in each",
+     "extras": "floor 8; free-cancellation rate",
+     "total_nzd": 994,
+     "shares_nzd": {
+      "couple": 497,
+      "casper": 497
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "2 x Deluxe Double Bed Room, breakfast for 1 per room, non-refundable",
+     "beds": "1 queen each",
+     "size_m2": "32-38",
+     "window": "yes",
+     "bathroom": "private in each",
+     "extras": "non-refundable",
+     "total_nzd": 930,
+     "shares_nzd": {
+      "couple": 465,
+      "casper": 465
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Chaoyangmen (approx. pin)",
+      "lines": [
+       "Line 2",
+       "Line 6"
+      ],
+      "walk_min": 16,
+      "lat": 39.9243,
+      "lng": 116.4285
+     },
+     {
+      "name": "Jianguomen (approx. pin)",
+      "lines": [
+       "Line 1",
+       "Line 2"
+      ],
+      "walk_min": 20,
+      "lat": 39.9075,
+      "lng": 116.4284
+     }
+    ],
+    "from_arrival": "PEK T3 (~16:30, 23 Dec): Airport Express to Dongzhimen, Line 2 two stops to Chaoyangmen, then a 16 min walk or a short taxi. About 1 h 10 min. Taxi from the airport 35-45 min.",
+    "to_departure": "Beijing South ~08:30, 27 Dec: taxi about 30 min (simplest). By metro: Line 2 from Chaoyangmen to Xuanwumen, then Line 4 to Beijing South, about 50 min including the walk. Leave by 07:20."
+   },
+   "nearby": [
+    {
+     "name": "Ritan Park (approx. pin)",
+     "category": "park",
+     "how": "4 min walk",
+     "lat": 39.9145,
+     "lng": 116.4393
+    },
+    {
+     "name": "Silk Street market (approx. pin)",
+     "category": "shop",
+     "how": "15 min walk",
+     "lat": 39.9077,
+     "lng": 116.4473
+    },
+    {
+     "name": "Sanlitun Taikoo Li (shops, bars; approx. pin)",
+     "category": "nightlife",
+     "how": "Taxi 10 min",
+     "lat": 39.9338,
+     "lng": 116.4482
+    },
+    {
+     "name": "Wangfujing shopping street and malls",
+     "category": "shop",
+     "how": "Taxi 15 min",
+     "lat": 39.913,
+     "lng": 116.411
+    },
+    {
+     "name": "Forbidden City (Palace Museum)",
+     "category": "sight",
+     "how": "Taxi 20 min, or Line 1 from Jianguomen",
+     "lat": 39.9135,
+     "lng": 116.397
+    },
+    {
+     "name": "Guijie (Ghost Street) food street (approx. pin)",
+     "category": "food",
+     "how": "Taxi 10 min",
+     "lat": 39.9405,
+     "lng": 116.4235
+    }
+   ],
+   "good": [
+    "Newer hotel (2025) with large, bright rooms and very clean bathrooms",
+    "Good buffet breakfast and helpful staff",
+    "Next to Ritan Park, with malls and restaurants close by"
+   ],
+   "watch": [
+    "Metro is 15-20 min on foot; expect to use taxis or DiDi",
+    "Only the floor-to-ceiling-window rooms are worth it here: the cheaper types have no window",
+    "At 248.50/night it is at the top of the range"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "yes (8th-floor hotel in an office tower)",
+    "wifi": "free",
+    "laundry": "not stated",
+    "kitchen": "no",
+    "breakfast": "buffet 07:00-10:00, CNY 48 per adult",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "no deposit required"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation until 18:00 on 23 Dec 2026 (994). Non-refundable with breakfast for 1 per room: 930.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=130973924&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+    }
+   ],
+   "checked_at": "2026-11-29, about 16:30-18:00 NZDT",
+   "trip_hotel_id": "130973924",
+   "notes": "Same building as Estee ApartHotel. Trip.com's suggested 2-room combo (788) uses windowless Leisure rooms; the windowed pair is the 994 option.",
+   "round": "privacy",
+   "city_key": "beijing"
+  },
+  {
+   "id": "bj-furun-jingyun-dashilan",
+   "city": "Beijing",
+   "dates": "23-27 Dec 2026 (4 nights)",
+   "name": "Furun Jingyun Hotel (Beijing Qianmen Dashilan)",
+   "name_local": "富润·璟韵酒店(北京前门大栅栏店)",
+   "address": "No. 104 Yangmeizhu Xiejie, Xicheng District, Beijing",
+   "address_local": null,
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two queen rooms (15-17 m2), each with its own bathroom; single-storey hutong hotel, all rooms on floor 1 around a glass-roofed atrium.",
+   "band": "match",
+   "per_night_nzd": 175.5,
+   "total_nzd": 702,
+   "recommended": false,
+   "rating": "9.5/10",
+   "reviews": 1841,
+   "rating_source": "Trip.com",
+   "lat": 39.89385,
+   "lng": 116.38488,
+   "lat_gcj02": 39.895251,
+   "lng_gcj02": 116.391116,
+   "coord_source": "Trip.com listing map pin (treated as GCJ-02), converted to WGS-84 with _tools/geo.py",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc7112000onijz3iB366_R_960_660_R5_D.jpg",
+     "caption": "Hutong entrance at night with red lanterns"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1012000byshlr1A7E5_R_960_660_R5_D.jpg",
+     "caption": "Glass-roofed atrium with a blossom tree, room doors around it"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4k12000byshx3k9C92_R_960_660_R5_D.jpg",
+     "caption": "Atrium seating area under the skylight"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3p12000bysg12u78B4_R_960_660_R5_D.jpg",
+     "caption": "Guestroom with View: queen bed and TV wall"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5q12000bysg9d0DD76_R_960_660_R5_D.jpg",
+     "caption": "Guestroom with View from the window side"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc2y12000bysg195183D_R_960_660_R5_D.jpg",
+     "caption": "Guestroom window with curtains, and the door"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3e12000bysgpuc5FB0_R_960_660_R5_D.jpg",
+     "caption": "Jing Yun twin room (two single beds)"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6f12000cb4j2s7B0E3_R_960_660_R5_D.jpg",
+     "caption": "Bathroom with lit mirror and smart toilet"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Guestroom - with View",
+     "beds": "1 queen (1.8 m) each",
+     "size_m2": "15-17",
+     "window": "\"Some rooms have fixed windows\" (Trip.com); ask for windowed rooms",
+     "bathroom": "private in each",
+     "extras": "pay-at-hotel rate",
+     "total_nzd": 702,
+     "shares_nzd": {
+      "couple": 351,
+      "casper": 351
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "2 x Jing Yun Scenic Twin Room",
+     "beds": "2 singles each",
+     "size_m2": "16-19",
+     "window": "some fixed windows",
+     "bathroom": "private in each",
+     "extras": "pay at hotel",
+     "total_nzd": 752,
+     "shares_nzd": {
+      "couple": 376,
+      "casper": 376
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Zhushikou",
+      "lines": [
+       "Line 7",
+       "Line 8"
+      ],
+      "walk_min": 13,
+      "lat": 39.88931,
+      "lng": 116.39219
+     },
+     {
+      "name": "Qianmen",
+      "lines": [
+       "Line 2",
+       "Line 8"
+      ],
+      "walk_min": 14,
+      "lat": 39.89828,
+      "lng": 116.39294
+     },
+     {
+      "name": "Hepingmen",
+      "lines": [
+       "Line 2"
+      ],
+      "walk_min": 13,
+      "lat": 39.89869,
+      "lng": 116.37778
+     }
+    ],
+    "from_arrival": "PEK T3 (~16:30, 23 Dec): Airport Express to Dongzhimen, Line 2 to Qianmen, then a 14 min walk through Dashilan (or taxi from Qianmen). About 1 h 15 min. Taxi 45-60 min.",
+    "to_departure": "Beijing South ~08:30, 27 Dec: 13 min walk to Zhushikou, Line 7 one stop to Caishikou, Line 4 two stops to Beijing South. About 35 min. Taxi about 15 min. Leave by 07:30."
+   },
+   "nearby": [
+    {
+     "name": "Yangmeizhu Xiejie hutong cafes (approx. pin)",
+     "category": "food",
+     "how": "On the doorstep",
+     "lat": 39.8945,
+     "lng": 116.3878
+    },
+    {
+     "name": "Qianmen Street and Dashilan (food, shops)",
+     "category": "food",
+     "how": "5-10 min walk",
+     "lat": 39.8955,
+     "lng": 116.3958
+    },
+    {
+     "name": "Tiananmen Square",
+     "category": "sight",
+     "how": "25 min walk",
+     "lat": 39.9032,
+     "lng": 116.3976
+    },
+    {
+     "name": "Forbidden City (Palace Museum)",
+     "category": "sight",
+     "how": "Taxi 10 min",
+     "lat": 39.9135,
+     "lng": 116.397
+    },
+    {
+     "name": "Temple of Heaven",
+     "category": "park",
+     "how": "Taxi 10 min",
+     "lat": 39.8822,
+     "lng": 116.4066
+    },
+    {
+     "name": "Houhai lakes and bar street",
+     "category": "nightlife",
+     "how": "Line 8 from Zhushikou to Shichahai",
+     "lat": 39.941,
+     "lng": 116.387
+    }
+   ],
+   "good": [
+    "Quiet, safe hutong lane right by Dashilan and Qianmen",
+    "Very clean rooms with smart toilets and a fresh-air system",
+    "Staff praised for being warm and helpful"
+   ],
+   "watch": [
+    "Rooms are small, and windows may be fixed or face the atrium",
+    "Metro is a 13-14 min walk",
+    "No breakfast; a few reviewers mention stuffy air or smells"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "not needed (all rooms on floor 1)",
+    "wifi": "free",
+    "laundry": "not stated",
+    "kitchen": "no",
+    "breakfast": "not provided",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "no deposit required"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation until 18:00 on 23 Dec 2026 (pay at hotel 702; prepay 747). No non-refundable rate shown.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=2299175&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+    }
+   ],
+   "checked_at": "2026-11-29, about 16:30-18:00 NZDT",
+   "trip_hotel_id": "2299175",
+   "notes": "The cheapest two-room pair (647) is windowless 11-13 m2 Special Queen rooms, so not used. The earlier round cut this hotel for the sofa bed in its loft family room.",
+   "round": "privacy",
+   "city_key": "beijing"
+  },
+  {
+   "id": "bj-renren-qianmen",
+   "city": "Beijing",
+   "dates": "23-27 Dec 2026 (4 nights)",
+   "name": "Beijing Renren Grand Hotel (Tiananmen Square, Qianmen Station)",
+   "name_local": "燕京人人大酒店(北京天安门广场前门地铁站店)",
+   "address": "Building 16, Qianmen East Street, Dongcheng District, Beijing",
+   "address_local": null,
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two compact windowed twin rooms (12 m2), each with its own bathroom; the couple gets two 1 m singles.",
+   "band": "cheaper",
+   "per_night_nzd": 154.25,
+   "total_nzd": 617,
+   "recommended": false,
+   "rating": "9.2/10",
+   "reviews": 833,
+   "rating_source": "Trip.com",
+   "lat": 39.89867,
+   "lng": 116.39717,
+   "lat_gcj02": 39.900073,
+   "lng_gcj02": 116.403411,
+   "coord_source": "Trip.com listing map pin (treated as GCJ-02), converted to WGS-84 with _tools/geo.py",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4812000tv9umhcB8C6_R_960_660_R5_D.jpg",
+     "caption": "Street entrance with the hotel sign"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3w12000tva1lflE9DA_R_960_660_R5_D.jpg",
+     "caption": "Premium Standard Room: two single beds and a window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0z12000tva2znb0F15_R_960_660_R5_D.jpg",
+     "caption": "Premium Standard Room, beds and headboard"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0712000tva32tz6BFF_R_960_660_R5_D.jpg",
+     "caption": "Twin room with window and curtains"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5712000tva2jm68734_R_960_660_R5_D.jpg",
+     "caption": "Desk and wall TV opposite the beds"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3y12000tva0v03C94A_R_960_660_R5_D.jpg",
+     "caption": "Double-bed room type with radiator and desk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0212000tva33dy6EC4_R_960_660_R5_D.jpg",
+     "caption": "Bathroom: shower, toilet and basin"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Premium Standard Room",
+     "beds": "2 singles (1 m) each",
+     "size_m2": "12",
+     "window": "yes",
+     "bathroom": "private in each",
+     "extras": "opened 2026",
+     "total_nzd": 617,
+     "shares_nzd": {
+      "couple": 308.5,
+      "casper": 308.5
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Trip.com combo: Premium Standard (couple) + Cozy Queen (Casper)",
+     "beds": "2 singles / 1 double",
+     "size_m2": "12 / 8-11",
+     "window": "twin has a window; Cozy Queen window faces the hallway",
+     "bathroom": "private in each",
+     "extras": "cheaper combo, but Casper gets a box room with a hallway window",
+     "total_nzd": 574,
+     "shares_nzd": {
+      "couple": 308.5,
+      "casper": 265.5
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Qianmen",
+      "lines": [
+       "Line 2",
+       "Line 8"
+      ],
+      "walk_min": 6,
+      "lat": 39.89828,
+      "lng": 116.39294
+     },
+     {
+      "name": "Chongwenmen",
+      "lines": [
+       "Line 2",
+       "Line 5"
+      ],
+      "walk_min": 21,
+      "lat": 39.89974,
+      "lng": 116.41196
+     }
+    ],
+    "from_arrival": "PEK T3 (~16:30, 23 Dec): Airport Express to Dongzhimen, Line 2 to Qianmen (8 stops), 6 min walk. About 1 h 5 min. Taxi 45-60 min.",
+    "to_departure": "Beijing South ~08:30, 27 Dec: Line 2 two stops west to Xuanwumen, Line 4 three stops to Beijing South. About 30 min. Taxi about 15 min. Leave by 07:40."
+   },
+   "nearby": [
+    {
+     "name": "Qianmen Street and Dashilan (food, shops)",
+     "category": "food",
+     "how": "3 min walk",
+     "lat": 39.8955,
+     "lng": 116.3958
+    },
+    {
+     "name": "Tiananmen Square",
+     "category": "sight",
+     "how": "12 min walk",
+     "lat": 39.9032,
+     "lng": 116.3976
+    },
+    {
+     "name": "Forbidden City (Palace Museum)",
+     "category": "sight",
+     "how": "25 min walk via the square",
+     "lat": 39.9135,
+     "lng": 116.397
+    },
+    {
+     "name": "Dongjiaominxiang legation quarter (approx. pin)",
+     "category": "sight",
+     "how": "10 min walk",
+     "lat": 39.9015,
+     "lng": 116.4085
+    },
+    {
+     "name": "Temple of Heaven",
+     "category": "park",
+     "how": "Taxi 8 min or 25 min walk",
+     "lat": 39.8822,
+     "lng": 116.4066
+    },
+    {
+     "name": "Wangfujing shopping street and malls",
+     "category": "shop",
+     "how": "Line 8 from Qianmen to Jinyu Hutong",
+     "lat": 39.913,
+     "lng": 116.411
+    }
+   ],
+   "good": [
+    "Walking distance to Tiananmen Square and Qianmen; easy for the flag-raising",
+    "New (2026), clean, warm rooms",
+    "Qianmen metro (Lines 2 and 8) a few minutes away"
+   ],
+   "watch": [
+    "Rooms are very small (12 m2) with 1 m single beds: no double for the couple at this price",
+    "Some reviewers mention thin walls and hallway noise",
+    "CNY 100 deposit; no breakfast"
+   ],
+   "facts": {
+    "check_in": "after 15:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "not stated",
+    "wifi": "free",
+    "laundry": "not stated",
+    "kitchen": "no",
+    "breakfast": "not provided",
+    "luggage_storage": "free",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "CNY 100"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation until 12:00 on 23 Dec 2026 (prepay; pay nothing until 20 Dec). The price is a \"first stay deal\" shown while logged out.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=133538591&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+    }
+   ],
+   "checked_at": "2026-11-29, about 16:30-18:00 NZDT",
+   "trip_hotel_id": "133538591",
+   "notes": "The earlier round cut it as a one-room triple. Here the pick is a pair of windowed twin rooms.",
+   "round": "privacy",
+   "city_key": "beijing"
+  },
+  {
+   "id": "bj-sanquan-liangmaqiao",
+   "city": "Beijing",
+   "dates": "23-27 Dec 2026 (4 nights)",
+   "name": "Beijing Sanquan Apartment",
+   "name_local": "北京三全公寓",
+   "address": "No. 38 Maizidian Street, Chaoyang District, Beijing",
+   "address_local": null,
+   "type": "serviced_apartment",
+   "privacy": "two_bed_two_bath",
+   "privacy_note": "110-113 m2 flat with two bedrooms and, per the room notice, two bathrooms; Casper's room has a 1 m single bed.",
+   "band": "stretch",
+   "per_night_nzd": 229.25,
+   "total_nzd": 917,
+   "recommended": false,
+   "rating": "9.1/10",
+   "reviews": 51,
+   "rating_source": "Trip.com",
+   "lat": 39.94571,
+   "lng": 116.46098,
+   "lat_gcj02": 39.947027,
+   "lng_gcj02": 116.467109,
+   "coord_source": "Trip.com listing map pin (treated as GCJ-02), converted to WGS-84 with _tools/geo.py",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/0204w120009d9br5lF849_R_960_660_R5_D.jpg",
+     "caption": "Apartment towers lit up at night"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0200y1200095wotiiD4D1_R_960_660_R5_D.jpg",
+     "caption": "San Quan Apartment gate and towers"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0201r120009d9iow4E00A_R_960_660_R5_D.jpg",
+     "caption": "Marble lobby"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0203d120009d9j7dw95DD_R_960_660_R5_D.jpg",
+     "caption": "Living room with sofas, TV unit and a big window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0206v120009d9j6gh5AB7_R_960_660_R5_D.jpg",
+     "caption": "Master bedroom: double bed, bedside lamps, window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0201w120009d9iqxmDC26_R_960_660_R5_D.jpg",
+     "caption": "Second bedroom: single bed and wardrobe"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0202q120009d9ihyz3B2F_R_960_660_R5_D.jpg",
+     "caption": "Bathroom with tub, toilet and basin"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/02004120009d9itng6B72_R_960_660_R5_D.jpg",
+     "caption": "Indoor swimming pool"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "one_unit",
+     "room": "2-Bedroom Deluxe Suite",
+     "beds": "Bedroom 1: double (1.5 m); bedroom 2: single (1 m)",
+     "size_m2": "110-113",
+     "window": "yes",
+     "bathroom": "2 (per the room notice; the room header says 1, so confirm)",
+     "extras": "kitchen, oven, washing machine, living room",
+     "total_nzd": 917,
+     "shares_nzd": {
+      "couple": 611.33,
+      "casper": 305.67
+     }
+    },
+    {
+     "mode": "one_unit",
+     "room": "Executive Suite - 2-Room",
+     "beds": "double + single",
+     "size_m2": "115-127",
+     "window": "yes",
+     "bathroom": "not stated",
+     "extras": "",
+     "total_nzd": 1039,
+     "shares_nzd": {
+      "couple": 692.67,
+      "casper": 346.33
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Liangmaqiao (approx. pin)",
+      "lines": [
+       "Line 10"
+      ],
+      "walk_min": 7,
+      "lat": 39.9493,
+      "lng": 116.462
+     }
+    ],
+    "from_arrival": "PEK T3 (~16:30, 23 Dec): Airport Express to Sanyuanqiao (~25 min), Line 10 one stop to Liangmaqiao, 7 min walk. About 45 min: the easiest arrival of these options. Taxi about 30 min.",
+    "to_departure": "Beijing South ~08:30, 27 Dec: taxi 30-40 min (simplest). By metro: Line 10 to Jiaomen West, then Line 4 two stops to Beijing South, about 1 h. Leave by 07:15."
+   },
+   "nearby": [
+    {
+     "name": "Liangma River waterfront walk (approx. pin)",
+     "category": "park",
+     "how": "7 min walk",
+     "lat": 39.9475,
+     "lng": 116.466
+    },
+    {
+     "name": "Solana lifestyle mall (approx. pin)",
+     "category": "shop",
+     "how": "10 min walk",
+     "lat": 39.9516,
+     "lng": 116.4755
+    },
+    {
+     "name": "Sanlitun Taikoo Li (shops, bars; approx. pin)",
+     "category": "nightlife",
+     "how": "Taxi 10 min",
+     "lat": 39.9338,
+     "lng": 116.4482
+    },
+    {
+     "name": "Guijie (Ghost Street) food street (approx. pin)",
+     "category": "food",
+     "how": "Taxi 15 min",
+     "lat": 39.9405,
+     "lng": 116.4235
+    },
+    {
+     "name": "Forbidden City (Palace Museum)",
+     "category": "sight",
+     "how": "Taxi 30 min",
+     "lat": 39.9135,
+     "lng": 116.397
+    },
+    {
+     "name": "Houhai lakes and bar street",
+     "category": "nightlife",
+     "how": "Taxi 25 min",
+     "lat": 39.941,
+     "lng": 116.387
+    }
+   ],
+   "good": [
+    "Huge flat with a full kitchen and washing machine",
+    "Quiet embassy-area block with Japanese restaurants and supermarkets nearby",
+    "Indoor pool; Line 10 and the Airport Express are close"
+   ],
+   "watch": [
+    "No free cancellation: only a 30-minute window after booking",
+    "Only 51 reviews; some say the decor is dated, and one found it cold in winter",
+    "Casper's bed is a 1 m single, and the page is inconsistent on bathrooms, so confirm there are 2 with the property"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "yes (elevator listed)",
+    "wifi": "free",
+    "laundry": "washing machine in unit",
+    "kitchen": "full kitchen with stove, oven and microwave",
+    "breakfast": "not provided",
+    "luggage_storage": "yes",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "not stated"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "No free cancellation: 30-minute cancellation window after booking, then non-refundable. Prepay.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 1 unit)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=36257020&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX"
+    }
+   ],
+   "checked_at": "2026-11-29, about 16:30-18:00 NZDT",
+   "trip_hotel_id": "36257020",
+   "notes": "The only 2-bedroom/2-bathroom unit found in Beijing within the range that accepts foreign guests. The earlier round cut it for few reviews and no free cancellation; it is included here because privacy is the priority.",
+   "round": "privacy",
    "city_key": "beijing"
   },
   {
@@ -1966,6 +2974,9 @@
    "rating_source": "Booking.com (Trip.com for the Guisu listing)",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "Tonight Homestay (Booking) and Guisu 归宿 (Trip.com) are the same operator (Booking slug \"gui-su-min-su\"). Previous scan pick sh-guisu-nanjing-west; re-checked live: Trip.com 2BR now NZ$646 (was 644), Booking 2BR cheaper at NZ$578.",
+   "round": "first",
+   "privacy": "two_bed",
+   "privacy_note": "Two bedrooms, one shared bathroom",
    "city_key": "shanghai"
   },
   {
@@ -2161,6 +3172,9 @@
    "rating_source": "Trip.com",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "\"Our last 1\" at NZ$520 (26% China travel deal shown logged out).",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "shanghai"
   },
   {
@@ -2367,6 +3381,10 @@
    "rating_source": "Trip.com",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "Family room (1 queen + 1 single, one room) was NZ$485 on the list page.",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: 2 x Queen-Bed Room (book this) (about $579 total)",
+   "privacy_total_nzd": 579,
    "city_key": "shanghai"
   },
   {
@@ -2573,6 +3591,10 @@
    "rating_source": "Trip.com",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "\"Our last 3\" at the Business Queen price.",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: 2 x Business Queen Room (book this) (about $608 total)",
+   "privacy_total_nzd": 608,
    "city_key": "shanghai"
   },
   {
@@ -2770,6 +3792,10 @@
    "rating_source": "Trip.com",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "In the 22 Nov scan as a couple pick (sh-yitel-railway-south); now priced for two rooms.",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: 2 x Business Queen Room (book this) (about $481 total)",
+   "privacy_total_nzd": 481,
    "city_key": "shanghai"
   },
   {
@@ -2995,6 +4021,9 @@
    "rating_source": "Trip.com",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "Pick for the cheaper band.",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "shanghai"
   },
   {
@@ -3189,6 +4218,9 @@
    "rating_source": "Trip.com",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "Opened recently; photos show several loft units, the Nan He unit is not labelled.",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "shanghai"
   },
   {
@@ -3401,6 +4433,10 @@
    "rating_source": "Trip.com",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "\"Our last 1\" family room at this price.",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: Twin room + Smart Single (Trip.com 2-room combo) (about $559 total)",
+   "privacy_total_nzd": 559,
    "city_key": "shanghai"
   },
   {
@@ -3583,6 +4619,1061 @@
    "rating_source": "Trip.com",
    "checked_at": "2026-11-28 22:45-23:59 NZDT",
    "notes": "",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
+   "city_key": "shanghai"
+  },
+  {
+   "id": "sh-aqua-suhe-no1",
+   "city": "Shanghai",
+   "dates": "27-30 Dec 2026 (3 nights)",
+   "name": "Aqua Suhe NO.1 Hotel (Shanghai Jing'an)",
+   "name_local": "上海静安苏河1號酒店",
+   "address": "No. 688 Hengfeng Road, Jing'an District, Shanghai 200070",
+   "address_local": "上海市静安区恒丰路688号",
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two Business Queen rooms with real windows, each with its own bathroom, in the same tower. Same floor not guaranteed: ask when booking.",
+   "band": "match",
+   "per_night_nzd": 202,
+   "total_nzd": 606,
+   "recommended": true,
+   "lat": 31.25002,
+   "lng": 121.44675,
+   "lat_gcj02": 31.248144,
+   "lng_gcj02": 121.451344,
+   "coord_source": "Trip.com detail page map pin (GCJ-02) converted with geo.py gcj",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5812000slf03lw50E1_R_960_660_R5_D.jpg",
+     "caption": "Exterior: curved stone-and-glass hotel tower on Hengfeng Road"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4w12000bfm8y6h98AA_R_960_660_R5_D.jpg",
+     "caption": "The tower and entrance plaza at dusk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0c12000kgqo2td841D_R_960_660_R5_D.jpg",
+     "caption": "Lobby with marble floor, sofas and front desk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1g12000snv41xqE825_R_960_660_R5_D.jpg",
+     "caption": "Double room with a large window over the river and city"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4i12000snvbe2x4569_R_960_660_R5_D.jpg",
+     "caption": "Bright room with two beds and sheer curtains"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc2212000snv9vmv8EDE_R_960_660_R5_D.jpg",
+     "caption": "Room with two beds and city-skyline wall art"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1r12000slf13fh4A4C_R_960_660_R5_D.jpg",
+     "caption": "Bathroom: basin and glass-walled shower"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0x12000slf1atgBEA2_R_960_660_R5_D.jpg",
+     "caption": "View across Suzhou Creek to the terraced 1000 Trees building"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Business Queen Room (book this)",
+     "beds": "1 double bed per room",
+     "size_m2": "18-25",
+     "window": "yes",
+     "bathroom": "private, each room",
+     "extras": "floors 2-3, 5-12; breakfast CNY 68 extra",
+     "total_nzd": 606,
+     "shares_nzd": {
+      "couple": 303,
+      "casper": 303
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "2 x Deluxe 2-bed Room",
+     "beds": "2 single beds per room",
+     "size_m2": "25",
+     "window": "yes",
+     "bathroom": "private, each room",
+     "extras": "same price as the queen rooms; singles suit Casper",
+     "total_nzd": 606,
+     "shares_nzd": {
+      "couple": 303,
+      "casper": 303
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "2 x Business 2-bed Room (cheapest)",
+     "beds": "2 single beds per room",
+     "size_m2": "20",
+     "window": "no windows (flag)",
+     "bathroom": "private, each room",
+     "extras": "",
+     "total_nzd": 566,
+     "shares_nzd": {
+      "couple": 283,
+      "casper": 283
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Shanghai Railway Station",
+      "lines": [
+       "Line 1",
+       "Line 3",
+       "Line 4"
+      ],
+      "walk_min": 7,
+      "lat": 31.24898,
+      "lng": 121.45116
+     },
+     {
+      "name": "Hanzhong Road",
+      "lines": [
+       "Line 1",
+       "Line 12",
+       "Line 13"
+      ],
+      "walk_min": 18,
+      "lat": 31.24261,
+      "lng": 121.45423
+     }
+    ],
+    "from_arrival": "Hongqiao Railway Station (~13:40, 27 Dec): Line 2 to People's Square, then Line 1 three stops north to Shanghai Railway Station, about 50 min plus 7 min walk. Taxi about 30-40 min.",
+    "to_departure": "30 Dec: Shanghai Railway Station (trains to Suzhou) is a 7-min walk."
+   },
+   "nearby": [
+    {
+     "name": "M50 art district (galleries)",
+     "category": "sight",
+     "how": "3 min walk",
+     "lat": 31.24987,
+     "lng": 121.44466
+    },
+    {
+     "name": "Shanghai Railway Station (trains to Suzhou)",
+     "category": "sight",
+     "how": "7 min walk",
+     "lat": 31.25156,
+     "lng": 121.45116
+    },
+    {
+     "name": "Shanghai Natural History Museum & Jing'an Sculpture Park",
+     "category": "park",
+     "how": "about 1.8 km: Line 13 from Hanzhong Road, 1 stop",
+     "lat": 31.23687,
+     "lng": 121.4577
+    },
+    {
+     "name": "Jing'an Joy City mall (rooftop Ferris wheel)",
+     "category": "shop",
+     "how": "about 2 km: taxi or 33 min walk",
+     "lat": 31.24599,
+     "lng": 121.46751
+    },
+    {
+     "name": "People's Square & Shanghai Museum",
+     "category": "sight",
+     "how": "Line 1 from Shanghai Railway Station, 3 stops",
+     "lat": 31.23389,
+     "lng": 121.47099
+    },
+    {
+     "name": "Huanghe Road food street (xiaolongbao)",
+     "category": "food",
+     "how": "Line 1 to People's Square, then 5 min walk",
+     "lat": 31.2381,
+     "lng": 121.4697
+    },
+    {
+     "name": "Nanjing Road Pedestrian Street",
+     "category": "shop",
+     "how": "Line 1 to People's Square, then walk",
+     "lat": 31.23768,
+     "lng": 121.4753
+    },
+    {
+     "name": "The Bund promenade",
+     "category": "sight",
+     "how": "metro to East Nanjing Road, then walk",
+     "lat": 31.239,
+     "lng": 121.4904
+    }
+   ],
+   "good": [
+    "Two quiet, clean rooms with real windows for about NZ$200 a night",
+    "Staff are friendly and help with language and local tips; check-in is quick",
+    "Short walk to Shanghai Railway Station and Lines 1/3/4, handy for the Suzhou train"
+   ],
+   "watch": [
+    "North of the centre: People's Square and the Bund need the metro",
+    "Some rooms have no fridge",
+    "The cheapest NZ$566 rooms are windowless; book the queen or deluxe twin rooms"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "yes (high-rise)",
+    "wifi": "free",
+    "laundry": "not stated",
+    "kitchen": "no",
+    "breakfast": "buffet 07:00-10:00, CNY 68 (about NZ$19) per person",
+    "luggage_storage": "yes, free",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "none"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 18:00 on 27 Dec (arrival day); pay nothing until 24 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (2 rooms, 3 adults)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=2895314&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&crn=2&curr=NZD"
+    }
+   ],
+   "rating": "9.4/10 Trip.com",
+   "reviews": 5410,
+   "rating_source": "Trip.com",
+   "checked_at": "2026-11-29 16:30-18:15 NZDT",
+   "notes": "Opened 2016, renovated 2019, 180 rooms. Trip.com showed the same NZ$606 for the queen and the windowed deluxe twin rooms.",
+   "round": "privacy",
+   "city_key": "shanghai"
+  },
+  {
+   "id": "sh-citadines-xujiahui",
+   "city": "Shanghai",
+   "dates": "27-30 Dec 2026 (3 nights)",
+   "name": "Citadines Xujiahui Shanghai",
+   "name_local": "上海馨乐庭徐家汇公寓酒店",
+   "address": "No. 501 Longhua West Road, Xuhui District, Shanghai 200232",
+   "address_local": "上海市徐汇区龙华西路501号",
+   "type": "serviced_apartment",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two separate studio apartments (33 m2, queen bed, kitchen, washer-dryer), each behind its own door with its own bathroom.",
+   "band": "match",
+   "per_night_nzd": 198,
+   "total_nzd": 593,
+   "recommended": false,
+   "lat": 31.17781,
+   "lng": 121.43863,
+   "lat_gcj02": 31.175912,
+   "lng_gcj02": 121.443228,
+   "coord_source": "Trip.com detail page map pin (GCJ-02) converted with geo.py gcj",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/200p1e000001fq4m8FF02_R_960_660_R5_D.jpg",
+     "caption": "The Citadines tower at night among the Xuhui high-rises"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/20061b000001a2j1a3CBA_R_960_660_R5_D.jpg",
+     "caption": "Street entrance with the Citadines sign"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200j1e000001ft14aB4F9_R_960_660_R5_D.jpg",
+     "caption": "Studio: kitchenette counter with stool, sofa and window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0222b120008adsdjd69FC_R_960_660_R5_D.jpg",
+     "caption": "Studio: sofa and table in front of the bed"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200i1e000001fscjg27B9_R_960_660_R5_D.jpg",
+     "caption": "Studio: queen bed with lounge corner behind"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4m12000cyrvori7C95_R_960_660_R5_D.jpg",
+     "caption": "Studio entry with washing machine and basin"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6k12000cyry2ab442B_R_960_660_R5_D.jpg",
+     "caption": "Bathroom with green tiles and toilet"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200w1e000001fzjlpA7F1_R_960_660_R5_D.jpg",
+     "caption": "Bright breakfast restaurant"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Studio Deluxe (book this)",
+     "beds": "1 queen bed (1.8 m) per studio",
+     "size_m2": "33",
+     "window": "yes (city view)",
+     "bathroom": "private, each studio",
+     "extras": "kitchen with stove, oven, microwave and fridge; washing machine and dryer; sofa and dining table",
+     "total_nzd": 593,
+     "shares_nzd": {
+      "couple": 297,
+      "casper": 296
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "2 x Deluxe Executive Studio Apartment",
+     "beds": "1 queen bed per studio",
+     "size_m2": "42",
+     "window": "yes (city view)",
+     "bathroom": "private, each studio",
+     "extras": "small kitchen, fridge, washer-dryer",
+     "total_nzd": 652,
+     "shares_nzd": {
+      "couple": 326,
+      "casper": 326
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Shanghai Swimming Center",
+      "lines": [
+       "Line 11"
+      ],
+      "walk_min": 7,
+      "lat": 31.18128,
+      "lng": 121.43675
+     },
+     {
+      "name": "Shanghai Indoor Stadium",
+      "lines": [
+       "Line 1",
+       "Line 4"
+      ],
+      "walk_min": 15,
+      "lat": 31.18467,
+      "lng": 121.43264
+     },
+     {
+      "name": "Shanghai Stadium",
+      "lines": [
+       "Line 4"
+      ],
+      "walk_min": 17,
+      "lat": 31.18742,
+      "lng": 121.43916
+     }
+    ],
+    "from_arrival": "Hongqiao Railway Station: Line 10 to Jiaotong University, then Line 11 two stops to Shanghai Swimming Center, about 40 min plus 7 min walk. Taxi about 25-35 min.",
+    "to_departure": "30 Dec: Line 4 from Shanghai Stadium runs direct to Shanghai Railway Station (about 30 min), or Line 11 + Line 10 back to Hongqiao."
+   },
+   "nearby": [
+    {
+     "name": "Shanghai Stadium",
+     "category": "sight",
+     "how": "10 min walk",
+     "lat": 31.18334,
+     "lng": 121.43737
+    },
+    {
+     "name": "Longhua Temple & pagoda",
+     "category": "sight",
+     "how": "13 min walk",
+     "lat": 31.17679,
+     "lng": 121.44725
+    },
+    {
+     "name": "Xujiahui Cathedral",
+     "category": "sight",
+     "how": "Line 11, 1 stop to Xujiahui, or 30 min walk",
+     "lat": 31.19298,
+     "lng": 121.4315
+    },
+    {
+     "name": "West Bund Art Museum & riverside",
+     "category": "sight",
+     "how": "about 2 km: taxi or 32 min walk",
+     "lat": 31.16932,
+     "lng": 121.457
+    },
+    {
+     "name": "Wukang Road & Anfu Road (Former French Concession)",
+     "category": "sight",
+     "how": "Line 11 + Line 10 to Jiaotong University, or taxi",
+     "lat": 31.2127,
+     "lng": 121.4387
+    },
+    {
+     "name": "Tianzifang lanes (shops, cafes, food)",
+     "category": "shop",
+     "how": "about 4 km: taxi or Line 4 + Line 9",
+     "lat": 31.21034,
+     "lng": 121.4641
+    },
+    {
+     "name": "The Bund promenade",
+     "category": "sight",
+     "how": "Line 4 + Line 2, or taxi about 25 min",
+     "lat": 31.239,
+     "lng": 121.4904
+    }
+   ],
+   "good": [
+    "Proper studio apartments with full kitchens and washer-dryers for under NZ$200 a night for both",
+    "Rated 9.5 by 1,438 guests: clean rooms, efficient front desk, fresh breakfast",
+    "7 min to Line 11; Line 4 goes direct to Shanghai Railway Station for Suzhou"
+   ],
+   "watch": [
+    "South-west Xuhui, about 6-7 km from People's Square and the Bund: plan on metro or taxi for sights",
+    "Studios are one open room (bed, sofa and kitchen together); fine as each party has its own",
+    "A few reviews mention noise and patchy front-desk service"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "yes (high-rise)",
+    "wifi": "free",
+    "laundry": "washer-dryer in each studio",
+    "kitchen": "yes, in each studio",
+    "breakfast": "buffet 07:00-11:00, CNY 79 (about NZ$22) per person",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "none"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 12:00 on 27 Dec; pay nothing until 24 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (2 rooms, 3 adults)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=760893&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&crn=2&curr=NZD"
+    }
+   ],
+   "rating": "9.5/10 Trip.com",
+   "reviews": 1438,
+   "rating_source": "Trip.com",
+   "checked_at": "2026-11-29 16:30-18:15 NZDT",
+   "notes": "Opened 2019, 152 units. Despite the name, the building is by Shanghai Stadium, about 2 km south of Xujiahui.",
+   "round": "privacy",
+   "city_key": "shanghai"
+  },
+  {
+   "id": "sh-yuju-jiashan",
+   "city": "Shanghai",
+   "dates": "27-30 Dec 2026 (3 nights)",
+   "name": "Yuju Hotel Apartment (Shanghai Zhongshan Hospital, Jiashan Road Metro Station)",
+   "name_local": "寓居酒店公寓(上海中山医院嘉善地铁站店)",
+   "address": "18 Hebao Road, Xuhui District, Shanghai 200032",
+   "address_local": "上海市徐汇区荷包路18号",
+   "type": "serviced_apartment",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two separate 55 m2 apartments, each with queen bed, sofa area, kitchen, washing machine and its own bathroom. Trip.com lists a connecting door for this room type.",
+   "band": "stretch",
+   "per_night_nzd": 234,
+   "total_nzd": 703,
+   "recommended": false,
+   "lat": 31.2026,
+   "lng": 121.46011,
+   "lat_gcj02": 31.200671,
+   "lng_gcj02": 121.464657,
+   "coord_source": "Trip.com detail page map pin (GCJ-02) converted with geo.py gcj",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3212000uf093y8632F_R_960_660_R5_D.jpg",
+     "caption": "Exterior: the apartment tower on a wide street"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6k12000uh8wp343E17_R_960_660_R5_D.jpg",
+     "caption": "Reception desk with gold feature wall"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5712000to0n4itF981_R_960_660_R5_D.jpg",
+     "caption": "Apartment: long living space with TV desk, sofa and bed at the far end"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1c12000to0mewq3F6B_R_960_660_R5_D.jpg",
+     "caption": "Apartment: queen bed facing a long desk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4112000t0eg4x2EA34_R_960_660_R5_D.jpg",
+     "caption": "Apartment: bed, sofa and coffee table by the window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4312000t0eg85cAEDC_R_960_660_R5_D.jpg",
+     "caption": "Apartment: bed with lounge and dining area behind"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5k12000ue65b5n44B6_R_960_660_R5_D.jpg",
+     "caption": "Kitchen with hob, sink and oven"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3l12000t0bvz1b5B92_R_960_660_R5_D.jpg",
+     "caption": "Kitchen with washing machine and microwave"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Boutique Queen Room (55 m2 apartment, book this)",
+     "beds": "1 queen bed (1.51 m) per apartment",
+     "size_m2": "55",
+     "window": "yes (garden view)",
+     "bathroom": "private, each apartment",
+     "extras": "kitchen (stove, rice cooker, microwave, fridge), washing machine, sofa, dining table; floors 3-7; connecting door listed",
+     "total_nzd": 703,
+     "shares_nzd": {
+      "couple": 352,
+      "casper": 351
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "2 x Elegant Queen Room",
+     "beds": "1 queen bed per apartment",
+     "size_m2": "58",
+     "window": "yes (city view)",
+     "bathroom": "private, each apartment",
+     "extras": "floors 3-17",
+     "total_nzd": 755,
+     "shares_nzd": {
+      "couple": 378,
+      "casper": 377
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Jiashan Road",
+      "lines": [
+       "Line 9",
+       "Line 12"
+      ],
+      "walk_min": 6,
+      "lat": 31.20427,
+      "lng": 121.4564
+     },
+     {
+      "name": "Dapuqiao",
+      "lines": [
+       "Line 9"
+      ],
+      "walk_min": 12,
+      "lat": 31.20823,
+      "lng": 121.46401
+     },
+     {
+      "name": "Zhaojiabang Road",
+      "lines": [
+       "Line 7",
+       "Line 9"
+      ],
+      "walk_min": 22,
+      "lat": 31.20132,
+      "lng": 121.44592
+     }
+    ],
+    "from_arrival": "Hongqiao Railway Station: Line 10 to South Shaanxi Road, then Line 12 one stop to Jiashan Road, about 45 min plus 6 min walk. Taxi about 30-40 min.",
+    "to_departure": "30 Dec: Line 12 from Jiashan Road to Hanzhong Road, then Line 1 one stop to Shanghai Railway Station (about 30 min); or the arrival route back to Hongqiao."
+   },
+   "nearby": [
+    {
+     "name": "Jiashan Market (food stalls, cafes)",
+     "category": "food",
+     "how": "13 min walk",
+     "lat": 31.20912,
+     "lng": 121.45624
+    },
+    {
+     "name": "Tianzifang lanes (shops, cafes, food)",
+     "category": "shop",
+     "how": "15 min walk",
+     "lat": 31.21034,
+     "lng": 121.4641
+    },
+    {
+     "name": "Yongkang Road bars",
+     "category": "nightlife",
+     "how": "22 min walk",
+     "lat": 31.21195,
+     "lng": 121.45136
+    },
+    {
+     "name": "Fuxing Park",
+     "category": "park",
+     "how": "30 min walk or Line 9 + Line 13",
+     "lat": 31.21866,
+     "lng": 121.46465
+    },
+    {
+     "name": "Wukang Road & Anfu Road (Former French Concession)",
+     "category": "sight",
+     "how": "Line 12/Line 10, or taxi about 10 min",
+     "lat": 31.2127,
+     "lng": 121.4387
+    },
+    {
+     "name": "Yu Garden & old town bazaar",
+     "category": "sight",
+     "how": "Line 9 to Xiaonanmen, then walk",
+     "lat": 31.2272,
+     "lng": 121.492
+    },
+    {
+     "name": "The Bund promenade",
+     "category": "sight",
+     "how": "Line 9 + Line 10, or taxi about 20 min",
+     "lat": 31.239,
+     "lng": 121.4904
+    }
+   ],
+   "good": [
+    "Two genuine 55 m2 flats with kitchens and washing machines: the most space per person in this list",
+    "Clean, spacious rooms and quick, helpful staff (9.3 from 293 reviews)",
+    "6 min to Jiashan Road (Lines 9/12); Tianzifang and Jiashan Market are walkable"
+   ],
+   "watch": [
+    "NZ$234 a night is in the stretch band",
+    "Each flat is one long open-plan room (bed, lounge and kitchen together), not a separate bedroom",
+    "Fewer reviews than the hotels (293); a few mention smoke smell and few restaurants right outside"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "yes (high-rise)",
+    "wifi": "free",
+    "laundry": "washing machine in each apartment",
+    "kitchen": "yes, in each apartment",
+    "breakfast": "not provided",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "none"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 12:00 on 27 Dec; pay nothing until 24 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (2 rooms, 3 adults)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=2541666&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&crn=2&curr=NZD"
+    }
+   ],
+   "rating": "9.3/10 Trip.com",
+   "reviews": 293,
+   "rating_source": "Trip.com",
+   "checked_at": "2026-11-29 16:30-18:15 NZDT",
+   "notes": "Opened 2015, renovated 2017, 60 units. Trip.com showed the rate as a 56% 'Special Property Rate'.",
+   "round": "privacy",
+   "city_key": "shanghai"
+  },
+  {
+   "id": "sh-wanhe-zhizhen-dapuqiao",
+   "city": "Shanghai",
+   "dates": "27-30 Dec 2026 (3 nights)",
+   "name": "Wanhe Zhizhen Hotel (Shanghai Sun Moonlight Dapuqiao Subway Station)",
+   "name_local": "万和至臻酒店(上海日月光打浦桥地铁站店)",
+   "address": "No. 679-1 Xujiahui Road, Huangpu District, Shanghai",
+   "address_local": "上海市黄浦区徐家汇路679-1号",
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two windowed Superior rooms, each with its own bathroom; all rooms are on floors 2-3, so they should be close together.",
+   "band": "stretch",
+   "per_night_nzd": 237,
+   "total_nzd": 710,
+   "recommended": false,
+   "lat": 31.20698,
+   "lng": 121.46439,
+   "lat_gcj02": 31.205039,
+   "lng_gcj02": 121.468931,
+   "coord_source": "Trip.com detail page map pin (GCJ-02) converted with geo.py gcj",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1j12000uafepc13F8A_R_960_660_R5_D.jpg",
+     "caption": "Exterior at dusk: low glass-fronted hotel with lit sign"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc7412000u6ms8133964_R_960_660_R5_D.jpg",
+     "caption": "Entrance with the hotel's Chinese sign"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc2g12000dtlondj7B25_R_960_660_R5_D.jpg",
+     "caption": "Front desk and lobby"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0s12000dtldue0E2F2_R_960_660_R5_D.jpg",
+     "caption": "Queen room with window, desk and yellow armchair"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6912000dtlf93d54DA_R_960_660_R5_D.jpg",
+     "caption": "Queen room with a window onto greenery"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6u12000dtlmpy47371_R_960_660_R5_D.jpg",
+     "caption": "Queen room with glass-walled bathroom beside a planted window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5s12000dtlnmas89A0_R_960_660_R5_D.jpg",
+     "caption": "Bathroom: basin with lit mirror and separate shower"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0i12000dtlnbxx71E9_R_960_660_R5_D.jpg",
+     "caption": "Twin room with two beds and desk"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Superior Double Room (book this)",
+     "beds": "1 queen bed per room",
+     "size_m2": "25-35",
+     "window": "yes (city view)",
+     "bathroom": "private, each room",
+     "extras": "floors 2-3; or 2 x Superior 2-bed Room (2 singles, window, 20-25 m2) at the same NZ$710",
+     "total_nzd": 710,
+     "shares_nzd": {
+      "couple": 355,
+      "casper": 355
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Superior Double (couple) + Cozy Queen Room (Casper), booked separately",
+     "beds": "1 queen + 1 double",
+     "size_m2": "25-35 / 15-18",
+     "window": "couple yes; Casper's Cozy Queen has no window (flag)",
+     "bathroom": "private, each room",
+     "extras": "brings it into the match band at about NZ$210 a night (prices worked out from the two-room totals)",
+     "total_nzd": 630,
+     "shares_nzd": {
+      "couple": 355,
+      "casper": 275
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "2 x Cozy Queen Room (cheapest)",
+     "beds": "1 double bed per room",
+     "size_m2": "15-18",
+     "window": "no windows (flag)",
+     "bathroom": "private, each room",
+     "extras": "",
+     "total_nzd": 549,
+     "shares_nzd": {
+      "couple": 275,
+      "casper": 274
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Dapuqiao",
+      "lines": [
+       "Line 9"
+      ],
+      "walk_min": 2,
+      "lat": 31.20823,
+      "lng": 121.46401
+     },
+     {
+      "name": "Jiashan Road",
+      "lines": [
+       "Line 9",
+       "Line 12"
+      ],
+      "walk_min": 13,
+      "lat": 31.20427,
+      "lng": 121.4564
+     }
+    ],
+    "from_arrival": "Hongqiao Railway Station: Line 10 to South Shaanxi Road, Line 12 one stop to Jiashan Road, then Line 9 one stop to Dapuqiao, about 50 min. Taxi about 30-40 min.",
+    "to_departure": "30 Dec: Line 9 to Jiashan Road, Line 12 to Hanzhong Road, Line 1 one stop to Shanghai Railway Station (about 35 min); or taxi."
+   },
+   "nearby": [
+    {
+     "name": "Tianzifang lanes (shops, cafes, food)",
+     "category": "shop",
+     "how": "6 min walk",
+     "lat": 31.21034,
+     "lng": 121.4641
+    },
+    {
+     "name": "Jiashan Market (food stalls, cafes)",
+     "category": "food",
+     "how": "13 min walk",
+     "lat": 31.20912,
+     "lng": 121.45624
+    },
+    {
+     "name": "Sinan Mansions",
+     "category": "sight",
+     "how": "16 min walk",
+     "lat": 31.21606,
+     "lng": 121.46443
+    },
+    {
+     "name": "Fuxing Park",
+     "category": "park",
+     "how": "21 min walk",
+     "lat": 31.21866,
+     "lng": 121.46465
+    },
+    {
+     "name": "Xintiandi",
+     "category": "nightlife",
+     "how": "29 min walk or Line 9 + Line 13",
+     "lat": 31.22193,
+     "lng": 121.47044
+    },
+    {
+     "name": "Yu Garden & old town bazaar",
+     "category": "sight",
+     "how": "Line 9 to Xiaonanmen, then walk",
+     "lat": 31.2272,
+     "lng": 121.492
+    },
+    {
+     "name": "The Bund promenade",
+     "category": "sight",
+     "how": "Line 9 + Line 10, or taxi about 15 min",
+     "lat": 31.239,
+     "lng": 121.4904
+    }
+   ],
+   "good": [
+    "Best location here: by Dapuqiao station, 6 min from Tianzifang, walkable to Xintiandi",
+    "Clean, modern rooms with smart curtains and a microwave; free laundry; ASE mall next door",
+    "Rated 9.4 by 7,637 guests"
+   ],
+   "watch": [
+    "The windowed rooms push it to NZ$237 a night (stretch); cheaper rooms have no window",
+    "No breakfast served",
+    "Some reviews mention thin walls"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "not stated (rooms on floors 2-3)",
+    "wifi": "free",
+    "laundry": "free laundry",
+    "kitchen": "no (microwave in room)",
+    "breakfast": "not provided",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "none"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 18:00 on 26 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (2 rooms, 3 adults)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=12782071&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&crn=2&curr=NZD"
+    }
+   ],
+   "rating": "9.4/10 Trip.com",
+   "reviews": 7637,
+   "rating_source": "Trip.com",
+   "checked_at": "2026-11-29 16:30-18:15 NZDT",
+   "notes": "Opened 2018, 100 rooms. ASE Center mall is 160 m away per Trip.com.",
+   "round": "privacy",
+   "city_key": "shanghai"
+  },
+  {
+   "id": "sh-mike-apartment-changshou",
+   "city": "Shanghai",
+   "dates": "27-30 Dec 2026 (3 nights)",
+   "name": "Mike Apartment (Changshou Road Subway Station)",
+   "name_local": "米可酒店公寓(长寿路地铁站店)",
+   "address": "No. 588 Anyuan Road, Jing'an District, Shanghai",
+   "address_local": "上海市静安区安远路588号",
+   "type": "serviced_apartment",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two Cozy Queen apartment rooms (25-30 m2, own bathroom, washer-dryer, microwave and fridge) in the same building.",
+   "band": "stretch",
+   "per_night_nzd": 231,
+   "total_nzd": 694,
+   "recommended": false,
+   "lat": 31.23832,
+   "lng": 121.43195,
+   "lat_gcj02": 31.236458,
+   "lng_gcj02": 121.436571,
+   "coord_source": "Trip.com detail page map pin (GCJ-02) converted with geo.py gcj",
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1612000dzdj2bv107E_R_960_660_R5_D.jpg",
+     "caption": "Courtyard between the glass apartment blocks at dusk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0r12000es42wyx943B_R_960_660_R5_D.jpg",
+     "caption": "Entrance with the MK Hotel Apartments sign"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4212000es43gt95A04_R_960_660_R5_D.jpg",
+     "caption": "Lobby and reception"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5o12000fh3mmeh1BF5_R_960_660_R5_D.jpg",
+     "caption": "Apartment room: washing machine, round bar table and bed by the window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1a12000fh3kk5a8C2F_R_960_660_R5_D.jpg",
+     "caption": "Apartment room: queen bed, sofa and wall TV"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1x12000fh3nljo7461_R_960_660_R5_D.jpg",
+     "caption": "Queen bed in front of a large window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3q12000fh0nr9l52FA_R_960_660_R5_D.jpg",
+     "caption": "Bar table with stools and the bed beyond"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6p12000io728bbAA42_R_960_660_R5_D.jpg",
+     "caption": "Kitchenette with kettle, hob and washing machine"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "2 x Cozy Queen Room (book this)",
+     "beds": "1 queen bed (1.51 m) per room",
+     "size_m2": "25-30",
+     "window": "yes (city view)",
+     "bathroom": "private, each room",
+     "extras": "washing machine and dryer, microwave, fridge, sofa, dining table",
+     "total_nzd": 694,
+     "shares_nzd": {
+      "couple": 347,
+      "casper": 347
+     }
+    },
+    {
+     "mode": "one_unit",
+     "room": "Deluxe 2-bedroom And 1-living Room Suite",
+     "beds": "bedroom 1: queen (1.8 m); bedroom 2: double (1.5 m)",
+     "size_m2": "70-80",
+     "window": "yes (city view)",
+     "bathroom": "1 bathroom shared by the three (two_bed, not two_bed_two_bath)",
+     "extras": "NZ$253 a night, just over the NZ$250 ceiling",
+     "total_nzd": 760,
+     "shares_nzd": {
+      "couple": 507,
+      "casper": 253
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Changshou Road",
+      "lines": [
+       "Line 7",
+       "Line 13"
+      ],
+      "walk_min": 7,
+      "lat": 31.24174,
+      "lng": 121.43377
+     },
+     {
+      "name": "Changping Road",
+      "lines": [
+       "Line 7"
+      ],
+      "walk_min": 11,
+      "lat": 31.23546,
+      "lng": 121.43815
+     }
+    ],
+    "from_arrival": "Hongqiao Railway Station: Line 2 to Jing'an Temple, then Line 7 two stops to Changshou Road, about 40 min plus 7 min walk. Taxi about 30 min.",
+    "to_departure": "30 Dec: taxi about 10-15 min to Shanghai Railway Station (2.8 km), or Line 13 to Hanzhong Road then Line 1 one stop."
+   },
+   "nearby": [
+    {
+     "name": "M50 art district (galleries)",
+     "category": "sight",
+     "how": "about 1.8 km: taxi or 29 min walk",
+     "lat": 31.24987,
+     "lng": 121.44466
+    },
+    {
+     "name": "Jing'an Temple",
+     "category": "sight",
+     "how": "Line 7, 2 stops",
+     "lat": 31.2235,
+     "lng": 121.4453
+    },
+    {
+     "name": "Shanghai Natural History Museum & Jing'an Sculpture Park",
+     "category": "park",
+     "how": "Line 13, 2 stops",
+     "lat": 31.23687,
+     "lng": 121.4577
+    },
+    {
+     "name": "HKRI Taikoo Hui mall",
+     "category": "shop",
+     "how": "Line 7 to Jing'an Temple, then walk",
+     "lat": 31.23098,
+     "lng": 121.45852
+    },
+    {
+     "name": "Wujiang Road food street",
+     "category": "food",
+     "how": "Line 13 to West Nanjing Road, then walk",
+     "lat": 31.23171,
+     "lng": 121.45577
+    },
+    {
+     "name": "People's Square & Shanghai Museum",
+     "category": "sight",
+     "how": "Line 13 to Natural History Museum, then Line 2 or taxi",
+     "lat": 31.23389,
+     "lng": 121.47099
+    },
+    {
+     "name": "The Bund promenade",
+     "category": "sight",
+     "how": "Line 7 + Line 2, or taxi about 20 min",
+     "lat": 31.239,
+     "lng": 121.4904
+    }
+   ],
+   "good": [
+    "Apartment-style rooms with washer-dryers, rated 9.3 by 3,360 guests",
+    "Clean rooms and two metro lines within 11 min",
+    "Free underground parking and a 14:00 checkout"
+   ],
+   "watch": [
+    "NZ$231 a night is stretch band, and Changshou Road is about 3.5 km from People's Square",
+    "Deposit CNY 200 per room at check-in",
+    "Some reviews complain about slow service, noise or cleaning"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 14:00",
+    "front_desk": "24/7",
+    "lift": "yes",
+    "wifi": "free",
+    "laundry": "washer-dryer in each room",
+    "kitchen": "kitchenette (microwave, fridge, kettle)",
+    "breakfast": "not provided",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "CNY 200 (about NZ$55) per room, refunded at check-out"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 18:00 on 27 Dec; pay nothing until 24 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (2 rooms, 3 adults)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=104929949&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&crn=2&curr=NZD"
+    }
+   ],
+   "rating": "9.3/10 Trip.com",
+   "reviews": 3360,
+   "rating_source": "Trip.com",
+   "checked_at": "2026-11-29 16:30-18:15 NZDT",
+   "notes": "Opened 2022, 102 units. The 2-bedroom suite has only one bathroom.",
+   "round": "privacy",
    "city_key": "shanghai"
   },
   {
@@ -3825,6 +5916,10 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: Guestroom (Double) x2 (about $496 total)",
+   "privacy_total_nzd": 496,
    "city_key": "suzhou"
   },
   {
@@ -4013,6 +6108,9 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "two_bed_two_bath",
+   "privacy_note": "Only with the Deluxe Two-Bedroom Suite (2 bathrooms); the listed price is the Family Suite, where Casper sleeps in the living room",
    "city_key": "suzhou"
   },
   {
@@ -4222,6 +6320,10 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "separate_rooms",
+   "privacy_note": "Book as two rooms: Yunman King + Hibiscus King (about $519 total)",
+   "privacy_total_nzd": 519,
    "city_key": "suzhou"
   },
   {
@@ -4419,6 +6521,9 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "suzhou"
   },
   {
@@ -4600,6 +6705,9 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "two_bed_two_bath",
+   "privacy_note": "Family Suite: three bedrooms and two bathrooms",
    "city_key": "suzhou"
   },
   {
@@ -4790,6 +6898,9 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "two_bed",
+   "privacy_note": "Two king bedrooms, one shared bathroom",
    "city_key": "suzhou"
   },
   {
@@ -4990,6 +7101,9 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "two_bed",
+   "privacy_note": "Two bedrooms, one shared bathroom",
    "city_key": "suzhou"
   },
   {
@@ -5184,6 +7298,9 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "two_bed",
+   "privacy_note": "Only with the Qianxin Two-Bedroom Suite; one shared bathroom",
    "city_key": "suzhou"
   },
   {
@@ -5381,6 +7498,9 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
    "city_key": "suzhou"
   },
   {
@@ -5588,6 +7708,1474 @@
    "city": "Suzhou",
    "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
    "checked_at": "2026-11-28 23:30-00:30 NZDT",
+   "round": "first",
+   "privacy": "shared",
+   "privacy_note": "All three share one room or suite",
+   "city_key": "suzhou"
+  },
+  {
+   "id": "sz-citigo-downtown-2br",
+   "city": "Suzhou",
+   "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
+   "name": "CitiGO Hotel Downtown Suzhou",
+   "name_local": "苏州观前街平江路CitiGO欢阁酒店",
+   "address": "No. 535 Ganjiang East Road, Gusu District, Suzhou",
+   "address_local": null,
+   "type": "hotel",
+   "privacy": "two_bed_two_bath",
+   "privacy_note": "2-bedroom suite: two queen bedrooms joined by a connecting door, each with its own bathroom (5th-6th floor)",
+   "band": "match",
+   "per_night_nzd": 176,
+   "total_nzd": 528,
+   "recommended": true,
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/0202p1200082q64tl5594_R_960_660_R5_D.jpg",
+     "caption": "Hotel building on Ganjiang East Road at dusk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0202p1200082q8gre5007_R_960_660_R5_D.jpg",
+     "caption": "Street entrance with CitiGO sign"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0200x1200082qwo255712_R_960_660_R5_D.jpg",
+     "caption": "Queen guestroom with sketch-art wall and armchair"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/020011200082q7zdm57A0_R_960_660_R5_D.jpg",
+     "caption": "Glass-walled bathroom with walk-in shower and lit mirror"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0223012000a5spgwr9630_R_960_660_R5_D.jpg",
+     "caption": "Lobby lounge and bar"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0203l1200082q6vndFB7E_R_960_660_R5_D.jpg",
+     "caption": "Rooftop terrace with lounge seating at night"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0200x1200082q9ghr63B8_R_960_660_R5_D.jpg",
+     "caption": "Breakfast and bar area"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "one_unit",
+     "room": "2-bedroom Suite",
+     "beds": "Bedroom 1: 1 queen (1.8 m); Bedroom 2: 1 queen (1.8 m)",
+     "size_m2": "40",
+     "window": "yes (city view)",
+     "bathroom": "2 private bathrooms",
+     "extras": "Connecting door between the bedrooms; early-bird prepaid rate; room only (breakfast CNY 59 pp, or NZ$577 with 1 breakfast)",
+     "total_nzd": 528,
+     "shares_nzd": {
+      "couple": 352,
+      "casper": 176
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Guestroom x2",
+     "beds": "1 queen each",
+     "size_m2": "15-20 each",
+     "window": "yes (city view)",
+     "bathroom": "private each",
+     "extras": "Ground floor, small rooms; NZ$263 per room",
+     "total_nzd": 526,
+     "shares_nzd": {
+      "couple": 263,
+      "casper": 263
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Xiangmen",
+      "lines": [
+       "Line 1"
+      ],
+      "walk_min": 5,
+      "lat": 31.31185,
+      "lng": 120.63431
+     },
+     {
+      "name": "Lindun Lu",
+      "lines": [
+       "Line 1"
+      ],
+      "walk_min": 8,
+      "lat": 31.31094,
+      "lng": 120.6263
+     },
+     {
+      "name": "Xuanqiaoxiang",
+      "lines": [
+       "Line 6"
+      ],
+      "walk_min": 14,
+      "lat": 31.31644,
+      "lng": 120.62494
+     }
+    ],
+    "from_arrival": "Suzhou Railway Station (~11:00): Line 4 to Leqiao, change to Line 1 two stops east to Xiangmen, 5 min walk; taxi ~15 min (Trip.com: station 4.8 km). Leave bags at the desk before 14:00.",
+    "to_departure": "09:00 train on 2 Jan: leave by ~08:00; Line 1 west to Leqiao, Line 4 north to Suzhou Railway Station, or taxi ~15 min."
+   },
+   "nearby": [
+    {
+     "name": "Pingjiang Road (canal lane, teahouses, pingtan)",
+     "category": "sight",
+     "how": "8 min walk",
+     "lat": 31.31493,
+     "lng": 120.62969
+    },
+    {
+     "name": "Couple's Garden (Ou Yuan)",
+     "category": "sight",
+     "how": "14 min walk",
+     "lat": 31.31836,
+     "lng": 120.6341
+    },
+    {
+     "name": "Twin Pagodas and Shuangta Market (food market)",
+     "category": "food",
+     "how": "5 min walk",
+     "lat": 31.30889,
+     "lng": 120.62956
+    },
+    {
+     "name": "Guanqian Street (pedestrian food and shopping street)",
+     "category": "food",
+     "how": "17 min walk",
+     "lat": 31.3132,
+     "lng": 120.62036
+    },
+    {
+     "name": "Shiquan Street (cafes, Master-of-Nets Garden end)",
+     "category": "food",
+     "how": "18 min walk",
+     "lat": 31.30135,
+     "lng": 120.63345
+    },
+    {
+     "name": "FamilyMart (convenience store) off Guanqian St",
+     "category": "shop",
+     "how": "17 min walk",
+     "lat": 31.30925,
+     "lng": 120.62033
+    },
+    {
+     "name": "Hanshan Temple (New Year's Eve bell ringing: ticketed event, check closer to the date)",
+     "category": "nightlife",
+     "how": "taxi ~26 min (8.6 km)",
+     "lat": 31.31252,
+     "lng": 120.56428
+    },
+    {
+     "name": "Jinji Lake / Gate of the Orient (New Year's Eve countdown and lake light show area)",
+     "category": "nightlife",
+     "how": "taxi ~19 min (5.7 km)",
+     "lat": 31.31918,
+     "lng": 120.67472
+    }
+   ],
+   "good": [
+    "Across the road from the south end of Pingjiang Road, with Line 1 a 5 min walk away",
+    "Free late-night wonton soup, free laundry, no deposit",
+    "Clean, modern rooms and quick, friendly service (7.5k reviews)"
+   ],
+   "watch": [
+    "The suite is only 40 m2 in total, so both bedrooms are compact",
+    "Cheapest suite rate is prepaid; free cancellation ends 23:00 on 27 Dec",
+    "Some reviewers mention road noise and thin walls"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7 (plus self check-in kiosk)",
+    "lift": "not stated",
+    "wifi": "free",
+    "laundry": "free guest laundry (reviews)",
+    "kitchen": "no",
+    "breakfast": "buffet CNY 59 pp, 07:00-12:00",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "none"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 23:00, 27 Dec (prepaid early-bird rate). No non-refundable rate shown.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 1 suite)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=64024434&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=1&curr=NZD&locale=en-XX"
+    },
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=64024434&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=2&curr=NZD&locale=en-XX"
+    }
+   ],
+   "rating": "9.2/10 Trip.com",
+   "reviews": 7540,
+   "rating_source": "Trip.com",
+   "trip_hotel_id": 64024434,
+   "lat": 31.31092,
+   "lng": 120.6313,
+   "lat_gcj02": 31.30876,
+   "lng_gcj02": 120.6355,
+   "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py; station positions from OpenStreetMap.",
+   "checked_at": "2026-11-29 NZDT (Trip.com live, logged out)",
+   "notes": "172-room Ascott hotel brand. Rating 9.2 is above the 9.0 bar. Suite listed as '2 bedrooms, 2 bathrooms' in Room Details. Logged-out prices incl. taxes; no members-only rate used.",
+   "round": "privacy",
+   "city_key": "suzhou"
+  },
+  {
+   "id": "sz-whisper-terrace-taohuawu",
+   "city": "Suzhou",
+   "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
+   "name": "Whisper Suzhou Whispers · Terrace Elegant House",
+   "name_local": "Whisper姑苏私语·露台雅舍(苏州火车站山塘街地铁站店)",
+   "address": "No. 2-1, Taohua Bridge 4th Lane, Gusu District, Suzhou",
+   "address_local": null,
+   "type": "homestay",
+   "privacy": "two_bed_two_bath",
+   "privacy_note": "Two-bedroom, two-bathroom family suite on the 2nd floor: queen bedroom for the couple, single-bed bedroom for Casper",
+   "band": "cheaper",
+   "per_night_nzd": 123,
+   "total_nzd": 370,
+   "recommended": false,
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5312000lalmuho5F2D_R_960_660_R5_D.jpg",
+     "caption": "Courtyard from above with tea table and stone paving"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0201w12000lakqh6tD735_R_960_660_R5_D.jpg",
+     "caption": "White-walled courtyard with carved timber windows"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc2u12000rsczzwg0129_R_960_660_R5_D.jpg",
+     "caption": "Queen bedroom with lounge corner and herringbone floor"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc2h12000rsd3pml2091_R_960_660_R5_D.jpg",
+     "caption": "Bedroom with low bed and lattice window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0r12000rsd00eb890E_R_960_660_R5_D.jpg",
+     "caption": "Bedroom with projector screen wall"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4512000rsd42kgB1D0_R_960_660_R5_D.jpg",
+     "caption": "Tatami tea area under a window"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0y12000rsd5dvk1EDF_R_960_660_R5_D.jpg",
+     "caption": "Ground-floor lounge opening onto the courtyard"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc7312000lxwy0bwAABC_R_960_660_R5_D.jpg",
+     "caption": "Terrace tea corner with rattan lanterns"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "one_unit",
+     "room": "Lin Yin Two-Bedroom Two-Bathroom Family Suite",
+     "beds": "Bedroom 1: 1 queen; Bedroom 2: 1 single",
+     "size_m2": "40-45",
+     "window": "yes (city view)",
+     "bathroom": "2 private bathrooms",
+     "extras": "Floor 2, terrace, projector; Our last 1",
+     "total_nzd": 370,
+     "shares_nzd": {
+      "couple": 247,
+      "casper": 123
+     }
+    },
+    {
+     "mode": "one_unit",
+     "room": "Yue Qi Two-Bedroom Terrace Suite",
+     "beds": "Bedroom 1: 1 queen; Bedroom 2: 1 queen",
+     "size_m2": "50-60",
+     "window": "yes",
+     "bathroom": "1 private bathroom (shared by both bedrooms)",
+     "extras": "Scenic terrace; Our last 1; two_bed fallback with a full bed for Casper",
+     "total_nzd": 508,
+     "shares_nzd": {
+      "couple": 339,
+      "casper": 169
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Shantang Jie",
+      "lines": [
+       "Line 2"
+      ],
+      "walk_min": 11,
+      "lat": 31.3218,
+      "lng": 120.59778
+     },
+     {
+      "name": "Beisita",
+      "lines": [
+       "Line 4"
+      ],
+      "walk_min": 16,
+      "lat": 31.32312,
+      "lng": 120.61546
+     }
+    ],
+    "from_arrival": "Suzhou Railway Station (~11:00): taxi ~8 min (Trip.com: 1.8 km), or Line 2 to Shantang Jie then ~11 min walk. Self check-in from 14:00; ask the host by message about leaving bags earlier.",
+    "to_departure": "09:00 train on 2 Jan: taxi ~8 min, leave by ~08:20."
+   },
+   "nearby": [
+    {
+     "name": "Shantang Street (canal street, east end by Shantang Jie metro)",
+     "category": "sight",
+     "how": "11 min walk",
+     "lat": 31.3218,
+     "lng": 120.59778
+    },
+    {
+     "name": "Beisi Pagoda (North Temple Pagoda)",
+     "category": "sight",
+     "how": "16 min walk",
+     "lat": 31.32312,
+     "lng": 120.61546
+    },
+    {
+     "name": "Shi Lu shopping area / MixC mall (supermarket, food court)",
+     "category": "shop",
+     "how": "23 min walk",
+     "lat": 31.31352,
+     "lng": 120.59598
+    },
+    {
+     "name": "Suzhou Museum",
+     "category": "sight",
+     "how": "taxi ~10 min (2.4 km)",
+     "lat": 31.32525,
+     "lng": 120.62357
+    },
+    {
+     "name": "Humble Administrator's Garden",
+     "category": "sight",
+     "how": "taxi ~11 min (2.6 km)",
+     "lat": 31.32635,
+     "lng": 120.62471
+    },
+    {
+     "name": "Guanqian Street (pedestrian food and shopping street)",
+     "category": "food",
+     "how": "taxi ~11 min (2.5 km)",
+     "lat": 31.3132,
+     "lng": 120.62036
+    },
+    {
+     "name": "Hanshan Temple (New Year's Eve bell ringing: ticketed event, check closer to the date)",
+     "category": "nightlife",
+     "how": "taxi ~18 min (5.5 km)",
+     "lat": 31.31252,
+     "lng": 120.56428
+    },
+    {
+     "name": "Jinji Lake / Gate of the Orient (New Year's Eve countdown and lake light show area)",
+     "category": "nightlife",
+     "how": "taxi ~27 min (9.0 km)",
+     "lat": 31.31918,
+     "lng": 120.67472
+    }
+   ],
+   "good": [
+    "Pretty Su-style courtyard house with a terrace; reviewers say it looks better than the photos",
+    "Host replies fast on WeChat and sends local tips; washer-dryer downstairs",
+    "Close to the railway station and Shantang Street; cheap taxis to Hanshan Temple"
+   ],
+   "watch": [
+    "About 11 min walk to the nearest metro (Shantang Jie), just over the 10 min bar",
+    "Self check-in only, no front desk; Casper's room has a single bed",
+    "A few reviews mention damp bathrooms and chilly rooms (many windows) in late autumn"
+   ],
+   "facts": {
+    "check_in": "14:00-00:30",
+    "check_out": "before 12:00",
+    "front_desk": "no (self check-in, code sent after booking)",
+    "lift": "no (2nd floor, handrails on stairs)",
+    "wifi": "free",
+    "laundry": "free laundry room",
+    "kitchen": "shared kitchen (charge); microwave downstairs",
+    "breakfast": "not provided",
+    "luggage_storage": "free",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "not stated"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 12:00, 30 Dec; pay nothing until 27 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 1 unit)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=129257944&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=1&curr=NZD&locale=en-XX"
+    }
+   ],
+   "rating": "9.5/10 Trip.com",
+   "reviews": 349,
+   "rating_source": "Trip.com",
+   "trip_hotel_id": 129257944,
+   "lat": 31.3234,
+   "lng": 120.60488,
+   "lat_gcj02": 31.321227,
+   "lng_gcj02": 120.609052,
+   "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py; station positions from OpenStreetMap.",
+   "checked_at": "2026-11-29 NZDT (Trip.com live, logged out)",
+   "notes": "6-room guesthouse opened 2025 in the Taohuawu lanes, 440 m from the Taohuawu historic area. Only one unit of the 2-bath suite left. Logged-out prices incl. taxes.",
+   "round": "privacy",
+   "city_key": "suzhou"
+  },
+  {
+   "id": "sz-zizai-jiasu-inn",
+   "city": "Suzhou",
+   "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
+   "name": "Zizai Jiasu Inn (Guanqian Street Humble Administrator's Garden)",
+   "name_local": "苏州自在佳宿客栈(观前街拙政园店)",
+   "address": "No. 1681 Renmin Road, Gusu District, Suzhou",
+   "address_local": null,
+   "type": "homestay",
+   "privacy": "two_bed_two_bath",
+   "privacy_note": "Ground-floor 2-bedroom courtyard suite with 2 bathrooms: king room for the couple, queen + single room for Casper",
+   "band": "cheaper",
+   "per_night_nzd": 129,
+   "total_nzd": 388,
+   "recommended": false,
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1m12000ua210ee58E4_R_960_660_R5_D.jpg",
+     "caption": "Tea terrace beside carved wooden doors"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6d12000ub2m0dr0DEF_R_960_660_R5_D.jpg",
+     "caption": "View over old-town roofs to Beisi Pagoda"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5m12000ua2106s5EE5_R_960_660_R5_D.jpg",
+     "caption": "Garden pergola with flowers"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200q0b0000005qznb7D67_R_960_660_R5_D.jpg",
+     "caption": "Courtyard dining room with long wooden tables"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200p0b0000005r0rb7590_R_960_660_R5_D.jpg",
+     "caption": "Guest bedroom with white bedding and pendant lamps"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0585o12000sqj26ty7BFE_R_960_660_R5_D.jpg",
+     "caption": "Room behind a carved timber screen"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200p0b0000005r0qlCDE0_R_960_660_R5_D.jpg",
+     "caption": "Tea table in the lounge"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "one_unit",
+     "room": "Family Room Suite - 2-Bedroom, Courtyard-View (2 Bathrooms)",
+     "beds": "Bedroom 1: 1 king; Bedroom 2: 1 queen + 1 single",
+     "size_m2": "40",
+     "window": "yes (courtyard view)",
+     "bathroom": "2 bathrooms",
+     "extras": "Floor 1; listed as smoking permitted; Our last 2",
+     "total_nzd": 388,
+     "shares_nzd": {
+      "couple": 259,
+      "casper": 129
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Beautiful Life Twin Room + Lotus Twin Room",
+     "beds": "1 double + 1 single each",
+     "size_m2": "32 + 30",
+     "window": "yes",
+     "bathroom": "private each",
+     "extras": "Our last 1 / last 2",
+     "total_nzd": 593,
+     "shares_nzd": {
+      "couple": 306,
+      "casper": 287
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Beisita",
+      "lines": [
+       "Line 4"
+      ],
+      "walk_min": 7,
+      "lat": 31.32312,
+      "lng": 120.61546
+     },
+     {
+      "name": "Chayuanchang",
+      "lines": [
+       "Line 4"
+      ],
+      "walk_min": 12,
+      "lat": 31.31309,
+      "lng": 120.61719
+     }
+    ],
+    "from_arrival": "Suzhou Railway Station (~11:00): Line 4 two stops to Beisita, ~7 min walk; taxi ~10 min (Trip.com: 1.9 km).",
+    "to_departure": "09:00 train on 2 Jan: Line 4 from Beisita direct to the station (2 stops), leave by ~08:20."
+   },
+   "nearby": [
+    {
+     "name": "Beisi Pagoda (North Temple Pagoda)",
+     "category": "sight",
+     "how": "7 min walk",
+     "lat": 31.32312,
+     "lng": 120.61546
+    },
+    {
+     "name": "Suzhou Museum",
+     "category": "sight",
+     "how": "16 min walk",
+     "lat": 31.32525,
+     "lng": 120.62357
+    },
+    {
+     "name": "Humble Administrator's Garden",
+     "category": "sight",
+     "how": "19 min walk",
+     "lat": 31.32635,
+     "lng": 120.62471
+    },
+    {
+     "name": "Guanqian Street (pedestrian food and shopping street)",
+     "category": "food",
+     "how": "13 min walk",
+     "lat": 31.3132,
+     "lng": 120.62036
+    },
+    {
+     "name": "7-Eleven (convenience store)",
+     "category": "shop",
+     "how": "9 min walk",
+     "lat": 31.31464,
+     "lng": 120.6171
+    },
+    {
+     "name": "Pingjiang Road (canal lane, teahouses, pingtan)",
+     "category": "sight",
+     "how": "23 min walk",
+     "lat": 31.31493,
+     "lng": 120.62969
+    },
+    {
+     "name": "Hanshan Temple (New Year's Eve bell ringing: ticketed event, check closer to the date)",
+     "category": "nightlife",
+     "how": "taxi ~21 min (6.7 km)",
+     "lat": 31.31252,
+     "lng": 120.56428
+    },
+    {
+     "name": "Jinji Lake / Gate of the Orient (New Year's Eve countdown and lake light show area)",
+     "category": "nightlife",
+     "how": "taxi ~24 min (7.6 km)",
+     "lat": 31.31918,
+     "lng": 120.67472
+    }
+   ],
+   "good": [
+    "Cheapest real two-bathroom option, right on Renmin Road near Beisi Pagoda and Line 4",
+    "Friendly owner and staff, quiet courtyard and roof terrace",
+    "Short walk to Suzhou Museum and Humble Administrator's Garden"
+   ],
+   "watch": [
+    "Rating 9.0 is only at the bar; some reviews mention mould, damp, dated fittings and noisy air-con",
+    "It is an inn with dorm beds too, and this suite is listed as smoking permitted",
+    "No photos of the 2-bedroom suite itself on Trip.com"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "no (ground-floor suite)",
+    "wifi": "free",
+    "laundry": "self-service laundry",
+    "kitchen": "no",
+    "breakfast": "not provided",
+    "luggage_storage": "free",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "not stated"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 23:59, 30 Dec (suite); twin rooms before 12:00, 29 Dec. Pay nothing until 27 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 1 unit)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=6312584&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=1&curr=NZD&locale=en-XX"
+    }
+   ],
+   "rating": "9.0/10 Trip.com",
+   "reviews": 733,
+   "rating_source": "Trip.com",
+   "trip_hotel_id": 6312584,
+   "lat": 31.31944,
+   "lng": 120.61576,
+   "lat_gcj02": 31.317269,
+   "lng_gcj02": 120.619938,
+   "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py; station positions from OpenStreetMap.",
+   "checked_at": "2026-11-29 NZDT (Trip.com live, logged out)",
+   "notes": "18-room inn. Budget fallback only: keep behind CitiGO and Whisper. Logged-out prices incl. taxes.",
+   "round": "privacy",
+   "city_key": "suzhou"
+  },
+  {
+   "id": "sz-suisse-place-jinji-lake",
+   "city": "Suzhou",
+   "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
+   "name": "Suisse Place Serviced Apartment Suzhou Jinji Lake Expo Center",
+   "name_local": "苏州金鸡湖博览中心瑞贝庭公寓酒店",
+   "address": "No. 8 Jiarui Lane, Lejia Building (Xiandai Ave x Xinghu St), Suzhou Industrial Park",
+   "address_local": null,
+   "type": "serviced_apartment",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two Deluxe Double rooms (30 m2, queen, own bathroom) in the same tower; same floor on request. A 2-bedroom, 1-bathroom apartment with kitchen is NZ$458",
+   "band": "match",
+   "per_night_nzd": 205,
+   "total_nzd": 616,
+   "recommended": false,
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc2112000srguff0EF9E_R_960_660_R5_D.jpg",
+     "caption": "Apartment tower lit up at night"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0224412000akslujjD97D_R_960_660_R5_D.jpg",
+     "caption": "Marble lobby"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0206c120008qod9iw525E_R_960_660_R5_D.jpg",
+     "caption": "Bedroom with floor-to-ceiling windows and timber floor"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0584n12000srn7loh5120_R_960_660_R5_D.jpg",
+     "caption": "Open kitchen and dining counter"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0205z120008qodwf0564F_R_960_660_R5_D.jpg",
+     "caption": "Bedroom with window daybed and green outlook"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0581q12000srn7soyC1E0_R_960_660_R5_D.jpg",
+     "caption": "Living room with L-shaped sofa and TV wall"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0225h12000akslzms8CFD_R_960_660_R5_D.jpg",
+     "caption": "Breakfast buffet"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "Deluxe Double Room x2",
+     "beds": "1 queen each",
+     "size_m2": "30 each",
+     "window": "yes",
+     "bathroom": "private each",
+     "extras": "Floors 10-24; NZ$308 per room; breakfast CNY 48 pp optional",
+     "total_nzd": 616,
+     "shares_nzd": {
+      "couple": 308,
+      "casper": 308
+     }
+    },
+    {
+     "mode": "one_unit",
+     "room": "Suite (two-bedroom)",
+     "beds": "Bedroom 1: 1 queen (1.8 m); Bedroom 2: 1 queen (1.51 m)",
+     "size_m2": "55-65",
+     "window": "yes",
+     "bathroom": "1 bathroom (shared)",
+     "extras": "Living room, full kitchen with stove and microwave, dining table; two_bed option at NZ$153/night (cheaper band)",
+     "total_nzd": 458,
+     "shares_nzd": {
+      "couple": 305,
+      "casper": 153
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Xinghu Jie",
+      "lines": [
+       "Line 1",
+       "Line 5"
+      ],
+      "walk_min": 3,
+      "lat": 31.32519,
+      "lng": 120.71629
+     },
+     {
+      "name": "Shidaiguangchang",
+      "lines": [
+       "Line 1"
+      ],
+      "walk_min": 11,
+      "lat": 31.32461,
+      "lng": 120.70868
+     }
+    ],
+    "from_arrival": "Suzhou Railway Station (~11:00): Line 4 to Leqiao, Line 1 east to Xinghu Jie (~45 min in total), 3 min walk; taxi ~30 min (Trip.com: 11.9 km). Suzhou Industrial Park station is 4.2 km if you can route the Shanghai train there instead.",
+    "to_departure": "09:00 train from Suzhou station on 2 Jan: leave by ~07:50 (taxi ~30 min or Line 1 + Line 4)."
+   },
+   "nearby": [
+    {
+     "name": "Yuanrong Times Square mall (shops, food, supermarket)",
+     "category": "shop",
+     "how": "11 min walk",
+     "lat": 31.3232,
+     "lng": 120.70951
+    },
+    {
+     "name": "Suzhou Ferris Wheel (Jinji Lake east shore)",
+     "category": "park",
+     "how": "21 min walk",
+     "lat": 31.31654,
+     "lng": 120.70839
+    },
+    {
+     "name": "Jinji Lake / Gate of the Orient (New Year's Eve countdown and lake light show area)",
+     "category": "nightlife",
+     "how": "taxi ~18 min (5.3 km)",
+     "lat": 31.31918,
+     "lng": 120.67472
+    },
+    {
+     "name": "Li Gong Di (lakeside restaurant and bar strip, Jinji Lake)",
+     "category": "nightlife",
+     "how": "taxi ~17 min (5.1 km)",
+     "lat": 31.30471,
+     "lng": 120.68475
+    },
+    {
+     "name": "Pingjiang Road (canal lane, teahouses, pingtan)",
+     "category": "sight",
+     "how": "taxi ~33 min (11.1 km)",
+     "lat": 31.31493,
+     "lng": 120.62969
+    },
+    {
+     "name": "Guanqian Street (pedestrian food and shopping street)",
+     "category": "food",
+     "how": "taxi ~36 min (12.3 km)",
+     "lat": 31.3132,
+     "lng": 120.62036
+    },
+    {
+     "name": "Hanshan Temple (New Year's Eve bell ringing: ticketed event, check closer to the date)",
+     "category": "nightlife",
+     "how": "taxi ~55 min (19.5 km)",
+     "lat": 31.31252,
+     "lng": 120.56428
+    }
+   ],
+   "good": [
+    "Real apartments: big rooms, fridge, washing facilities, free fruit at check-in",
+    "Line 1 at the door and a short walk to the Jinji Lake east shore for New Year's Eve",
+    "Attentive front desk; frequent free upgrades mentioned in reviews"
+   ],
+   "watch": [
+    "In the Industrial Park, about 25 min by metro from the canal old town",
+    "Long trip to Suzhou station for the 09:00 train on 2 Jan",
+    "The 2-bedroom apartment has only one bathroom; two rooms cost NZ$158 more"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7 (plus kiosk)",
+    "lift": "yes (tower)",
+    "wifi": "free",
+    "laundry": "in-room washing facilities (reviews)",
+    "kitchen": "yes in the 2-bedroom suite",
+    "breakfast": "buffet CNY 48 pp, 07:00-10:00",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "none"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Two Deluxe Doubles: free cancellation before 23:59, 30 Dec. 2-bedroom suite: before 18:00, 30 Dec. Pay nothing until 27 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 1 unit / pick 2 rooms on the page)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=375502&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=1&curr=NZD&locale=en-XX"
+    },
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=375502&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=2&curr=NZD&locale=en-XX"
+    }
+   ],
+   "rating": "9.4/10 Trip.com",
+   "reviews": 2946,
+   "rating_source": "Trip.com",
+   "trip_hotel_id": 375502,
+   "lat": 31.32665,
+   "lng": 120.71518,
+   "lat_gcj02": 31.324641,
+   "lng_gcj02": 120.71953,
+   "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py; station positions from OpenStreetMap.",
+   "checked_at": "2026-11-29 NZDT (Trip.com live, logged out)",
+   "notes": "104-unit serviced apartment. Deluxe Double price is the 2-adult rate per room (page shows 'We recommend 2 rooms for your group'). Logged-out prices incl. taxes.",
+   "round": "privacy",
+   "city_key": "suzhou"
+  },
+  {
+   "id": "sz-liuxiang-lindun",
+   "city": "Suzhou",
+   "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
+   "name": "Suzhou Liuxiang Hotel (Guanqian Street Pingjiang Road)",
+   "name_local": "苏州留香酒店(观前街平江路店)",
+   "address": "No. 5-1, Niujia Lane, Lindun Road, Gusu District, Suzhou",
+   "address_local": null,
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two Refreshing Double rooms (30-35 m2, queen, own bathroom) on the 3rd floor; same floor likely as both are the same room type",
+   "band": "match",
+   "per_night_nzd": 187,
+   "total_nzd": 562,
+   "recommended": false,
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc1112000cj94c0sE9B8_R_960_660_R5_D.jpg",
+     "caption": "Hotel entrance at night"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200i1a00000193oz88B7C_R_960_660_R5_D.jpg",
+     "caption": "Queen room with big window and desk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0200u120008cmel2j1C36_R_960_660_R5_D.jpg",
+     "caption": "Top-floor queen room under timber roof beams"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0AD1u120009ez0k3z11B6_R_960_660_R5_D.jpg",
+     "caption": "Room with desk and wall TV"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200l190000015qrmm04B4_R_960_660_R5_D.jpg",
+     "caption": "Roof terrace with tables at dusk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200j190000015q46y815C_R_960_660_R5_D.jpg",
+     "caption": "Terrace outside glass doors"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200m160000010o3n84D20_R_960_660_R5_D.jpg",
+     "caption": "Dining room"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "Refreshing Double Bed Room x2",
+     "beds": "1 queen each",
+     "size_m2": "30-35 each",
+     "window": "yes",
+     "bathroom": "private each",
+     "extras": "Floor 3; Our last 3",
+     "total_nzd": 562,
+     "shares_nzd": {
+      "couple": 281,
+      "casper": 281
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Queen Room x2",
+     "beds": "1 queen each",
+     "size_m2": "18-22 each",
+     "window": "yes",
+     "bathroom": "private each",
+     "extras": "Floor 1; cheapest pair",
+     "total_nzd": 516,
+     "shares_nzd": {
+      "couple": 258,
+      "casper": 258
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Liuxiang Double Bed Room with Tub x2",
+     "beds": "1 queen each",
+     "size_m2": "30-35 each",
+     "window": "yes",
+     "bathroom": "private each, bathtub",
+     "extras": "Floor 2; Our last 3",
+     "total_nzd": 597,
+     "shares_nzd": {
+      "couple": 299,
+      "casper": 298
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Lindun Lu",
+      "lines": [
+       "Line 1"
+      ],
+      "walk_min": 3,
+      "lat": 31.31094,
+      "lng": 120.6263
+     },
+     {
+      "name": "Xuanqiaoxiang",
+      "lines": [
+       "Line 6"
+      ],
+      "walk_min": 8,
+      "lat": 31.31644,
+      "lng": 120.62494
+     }
+    ],
+    "from_arrival": "Suzhou Railway Station (~11:00): Line 4 to Leqiao, Line 1 one stop to Lindun Lu, 3 min walk; taxi ~12 min (Trip.com: 3.5 km).",
+    "to_departure": "09:00 train on 2 Jan: leave by ~08:10; Line 1 to Leqiao then Line 4, or taxi."
+   },
+   "nearby": [
+    {
+     "name": "Pingjiang Road (canal lane, teahouses, pingtan)",
+     "category": "sight",
+     "how": "6 min walk",
+     "lat": 31.31493,
+     "lng": 120.62969
+    },
+    {
+     "name": "Guanqian Street (pedestrian food and shopping street)",
+     "category": "food",
+     "how": "10 min walk",
+     "lat": 31.3132,
+     "lng": 120.62036
+    },
+    {
+     "name": "Xuanmiao Temple",
+     "category": "sight",
+     "how": "8 min walk",
+     "lat": 31.31431,
+     "lng": 120.62203
+    },
+    {
+     "name": "Twin Pagodas and Shuangta Market (food market)",
+     "category": "food",
+     "how": "7 min walk",
+     "lat": 31.30889,
+     "lng": 120.62956
+    },
+    {
+     "name": "Couple's Garden (Ou Yuan)",
+     "category": "sight",
+     "how": "16 min walk",
+     "lat": 31.31836,
+     "lng": 120.6341
+    },
+    {
+     "name": "FamilyMart (convenience store) off Guanqian St",
+     "category": "shop",
+     "how": "12 min walk",
+     "lat": 31.30925,
+     "lng": 120.62033
+    },
+    {
+     "name": "Hanshan Temple (New Year's Eve bell ringing: ticketed event, check closer to the date)",
+     "category": "nightlife",
+     "how": "taxi ~25 min (8.0 km)",
+     "lat": 31.31252,
+     "lng": 120.56428
+    },
+    {
+     "name": "Jinji Lake / Gate of the Orient (New Year's Eve countdown and lake light show area)",
+     "category": "nightlife",
+     "how": "taxi ~20 min (6.2 km)",
+     "lat": 31.31918,
+     "lng": 120.67472
+    }
+   ],
+   "good": [
+    "Lane location between Guanqian Street and Pingjiang Road, metro 3 min away",
+    "Staff carry luggage and are friendly (6.8k reviews, 9.6)",
+    "Good value for the area; quiet rooms and a roof terrace"
+   ],
+   "watch": [
+    "Some reviews mention road-works dust and traffic nearby",
+    "Check-out time is strict (12:00)",
+    "Breakfast is extra and pricey (about NZ$55 for the pair)"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "not stated",
+    "wifi": "free",
+    "laundry": "laundry room",
+    "kitchen": "no",
+    "breakfast": "optional, about NZ$55 for the booking",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "none"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 18:00, 27 Dec; pay nothing until 24 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=1687292&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=2&curr=NZD&locale=en-XX"
+    }
+   ],
+   "rating": "9.6/10 Trip.com",
+   "reviews": 6819,
+   "rating_source": "Trip.com",
+   "trip_hotel_id": 1687292,
+   "lat": 31.31227,
+   "lng": 120.62697,
+   "lat_gcj02": 31.310111,
+   "lng_gcj02": 120.63116,
+   "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py; station positions from OpenStreetMap. Trip.com lists Xuanqiaoxiang as <100 m; OSM station node gives ~500 m.",
+   "checked_at": "2026-11-29 NZDT (Trip.com live, logged out)",
+   "notes": "55 rooms. In the 28 Nov index it was cut only for being one shared room. Logged-out prices incl. taxes.",
+   "round": "privacy",
+   "city_key": "suzhou"
+  },
+  {
+   "id": "sz-one-hotel-yinguo",
+   "city": "Suzhou",
+   "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
+   "name": "Suzhou ONE Hotel (Guanqian Street Pingjiang Road)",
+   "name_local": "壹ONE·One Hotel·酒店(苏州观前街平江路店)",
+   "address": "No. 65 Yinguo Lane, Gusu District, Suzhou",
+   "address_local": null,
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two Leisure Double rooms (queen, own bathroom), floors 1-4; ask for the same floor",
+   "band": "match",
+   "per_night_nzd": 194,
+   "total_nzd": 581,
+   "recommended": false,
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc0w12000bwt01uvC220_R_960_660_R5_D.jpg",
+     "caption": "Hotel facade at dusk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6a12000bwt0zjy93A6_R_960_660_R5_D.jpg",
+     "caption": "Queen room with large window and lounge chair"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc4i12000bwt128w5170_R_960_660_R5_D.jpg",
+     "caption": "Room with desk and wall TV"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5l12000bwt2wxlC578_R_960_660_R5_D.jpg",
+     "caption": "Twin room with two single beds"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6r12000bwt0q7e1E9A_R_960_660_R5_D.jpg",
+     "caption": "Lobby reception"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3v12000ssojcxlB726_R_960_660_R5_D.jpg",
+     "caption": "Dining area"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc5o12000cn81jb9FA51_R_960_660_R5_D.jpg",
+     "caption": "Guest laundry room"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc3f12000bwt0d100837_R_960_660_R5_D.jpg",
+     "caption": "View over the old town rooftops"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "Leisure Enjoyment Double Bed Room x2",
+     "beds": "1 queen each",
+     "size_m2": "16-18 each",
+     "window": "yes (city view)",
+     "bathroom": "private each",
+     "extras": "Projector TV, mini fridge",
+     "total_nzd": 581,
+     "shares_nzd": {
+      "couple": 291,
+      "casper": 290
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Joyful Audio-Visual Room x2",
+     "beds": "1 queen each",
+     "size_m2": "18-20 each",
+     "window": "yes",
+     "bathroom": "private each",
+     "extras": "",
+     "total_nzd": 632,
+     "shares_nzd": {
+      "couple": 316,
+      "casper": 316
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Comfort Tub Room x2",
+     "beds": "1 queen each",
+     "size_m2": "25-30 each",
+     "window": "yes",
+     "bathroom": "private each, bathtub",
+     "extras": "Our last 1; stretch (NZ$238/night)",
+     "total_nzd": 714,
+     "shares_nzd": {
+      "couple": 357,
+      "casper": 357
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Chayuanchang",
+      "lines": [
+       "Line 4"
+      ],
+      "walk_min": 4,
+      "lat": 31.31309,
+      "lng": 120.61719
+     },
+     {
+      "name": "Xuanqiaoxiang",
+      "lines": [
+       "Line 6"
+      ],
+      "walk_min": 11,
+      "lat": 31.31644,
+      "lng": 120.62494
+     }
+    ],
+    "from_arrival": "Suzhou Railway Station (~11:00): Line 4 four stops to Chayuanchang, 4 min walk; taxi ~12 min (Trip.com: 2.8 km).",
+    "to_departure": "09:00 train on 2 Jan: Line 4 from Chayuanchang direct to the station, leave by ~08:15."
+   },
+   "nearby": [
+    {
+     "name": "Guanqian Street (pedestrian food and shopping street)",
+     "category": "food",
+     "how": "5 min walk",
+     "lat": 31.3132,
+     "lng": 120.62036
+    },
+    {
+     "name": "Xuanmiao Temple",
+     "category": "sight",
+     "how": "6 min walk",
+     "lat": 31.31431,
+     "lng": 120.62203
+    },
+    {
+     "name": "7-Eleven (convenience store)",
+     "category": "shop",
+     "how": "2 min walk",
+     "lat": 31.31464,
+     "lng": 120.6171
+    },
+    {
+     "name": "Lion Grove Garden",
+     "category": "sight",
+     "how": "18 min walk",
+     "lat": 31.32313,
+     "lng": 120.62488
+    },
+    {
+     "name": "Pingjiang Road (canal lane, teahouses, pingtan)",
+     "category": "sight",
+     "how": "18 min walk",
+     "lat": 31.31493,
+     "lng": 120.62969
+    },
+    {
+     "name": "Humble Administrator's Garden",
+     "category": "sight",
+     "how": "22 min walk",
+     "lat": 31.32635,
+     "lng": 120.62471
+    },
+    {
+     "name": "Hanshan Temple (New Year's Eve bell ringing: ticketed event, check closer to the date)",
+     "category": "nightlife",
+     "how": "taxi ~22 min (6.9 km)",
+     "lat": 31.31252,
+     "lng": 120.56428
+    },
+    {
+     "name": "Jinji Lake / Gate of the Orient (New Year's Eve countdown and lake light show area)",
+     "category": "nightlife",
+     "how": "taxi ~23 min (7.3 km)",
+     "lat": 31.31918,
+     "lng": 120.67472
+    }
+   ],
+   "good": [
+    "Top-rated (9.8 from 6.2k reviews) for cleanliness and service",
+    "Quiet lane 2 min from Guanqian Street; Line 4 direct to the station",
+    "Free snacks and coffee in the lobby, guest laundry, food-delivery robots"
+   ],
+   "watch": [
+    "The cheapest rooms are small (16-18 m2)",
+    "Same lane as the Unknown Hotel already in the app, so not a new area",
+    "Floors 1-4 assigned by the hotel; same floor not guaranteed"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7",
+    "lift": "not stated",
+    "wifi": "free",
+    "laundry": "laundry room",
+    "kitchen": "no",
+    "breakfast": "available 08:00-10:00 (price not shown)",
+    "luggage_storage": "not stated",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "not stated"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 18:00, 27 Dec; pay nothing until 24 Dec.",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=110706069&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=2&curr=NZD&locale=en-XX"
+    }
+   ],
+   "rating": "9.8/10 Trip.com",
+   "reviews": 6151,
+   "rating_source": "Trip.com",
+   "trip_hotel_id": 110706069,
+   "lat": 31.31525,
+   "lng": 120.61815,
+   "lat_gcj02": 31.31308,
+   "lng_gcj02": 120.622332,
+   "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py; station positions from OpenStreetMap.",
+   "checked_at": "2026-11-29 NZDT (Trip.com live, logged out)",
+   "notes": "65 rooms. In the 28 Nov index it was cut for showing only a king room for 3. Logged-out prices incl. taxes.",
+   "round": "privacy",
+   "city_key": "suzhou"
+  },
+  {
+   "id": "sz-manxin-mansion-pingjiang",
+   "city": "Suzhou",
+   "dates": "30 Dec 2026 - 2 Jan 2027 (3 nights, incl. New Year's Eve)",
+   "name": "Manxin Mansion Humble Administrator's Garden",
+   "name_local": "苏州平江路拙政园漫心府",
+   "address": "No. 306 Pingjiang Road, Gusu District, Suzhou",
+   "address_local": null,
+   "type": "hotel",
+   "privacy": "separate_rooms",
+   "privacy_note": "Two Superior Double rooms (25-26 m2, queen, own bathroom) around a Su-style courtyard, floors 2-4",
+   "band": "stretch",
+   "per_night_nzd": 223,
+   "total_nzd": 669,
+   "recommended": false,
+   "photos": [
+    {
+     "url": "https://ak-d.tripcdn.com/images/02026120008p0cqkg533B_R_960_660_R5_D.jpg",
+     "caption": "White-walled wings around the inner courtyard"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/1mc6112000q5yy9ue1D81_R_960_660_R5_D.jpg",
+     "caption": "Entrance sign at night"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200r1f000001fuy5k7578_R_960_660_R5_D.jpg",
+     "caption": "Queen room with herringbone floor and calligraphy"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200b1c000001d0r17573A_R_960_660_R5_D.jpg",
+     "caption": "Queen room with window and desk"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200g1c000001cz1t1D7C4_R_960_660_R5_D.jpg",
+     "caption": "Room with wide bed and TV"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/20051c000001cpkff0A08_R_960_660_R5_D.jpg",
+     "caption": "Courtyard garden with trees"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/200u1e000001fhx8rAC06_R_960_660_R5_D.jpg",
+     "caption": "Canal houses on Pingjiang Road"
+    },
+    {
+     "url": "https://ak-d.tripcdn.com/images/0203t120008c0geak72A4_R_960_660_R5_D.jpg",
+     "caption": "Roof terrace at dusk"
+    }
+   ],
+   "rooms": [
+    {
+     "mode": "two_rooms",
+     "room": "Superior Room (Double bed) x2",
+     "beds": "1 queen each",
+     "size_m2": "25-26 each",
+     "window": "yes",
+     "bathroom": "private each",
+     "extras": "Early-bird rate; breakfast CNY 38 pp optional; 'some non-smoking rooms'",
+     "total_nzd": 669,
+     "shares_nzd": {
+      "couple": 335,
+      "casper": 334
+     }
+    },
+    {
+     "mode": "two_rooms",
+     "room": "Xinxiang Deluxe Double Bed Room x2",
+     "beds": "1 queen each",
+     "size_m2": "30 each",
+     "window": "yes",
+     "bathroom": "private each",
+     "extras": "Over band (NZ$252/night)",
+     "total_nzd": 755,
+     "shares_nzd": {
+      "couple": 378,
+      "casper": 377
+     }
+    }
+   ],
+   "transit": {
+    "stations": [
+     {
+      "name": "Humble Administrator's Garden / Suzhou Museum",
+      "lines": [
+       "Line 6"
+      ],
+      "walk_min": 8,
+      "lat": 31.32462,
+      "lng": 120.62298
+     },
+     {
+      "name": "Xuanqiaoxiang",
+      "lines": [
+       "Line 6"
+      ],
+      "walk_min": 13,
+      "lat": 31.31644,
+      "lng": 120.62494
+     }
+    ],
+    "from_arrival": "Suzhou Railway Station (~11:00): taxi ~12 min (Trip.com: 2.9 km), or Line 4 to Beisita / Chayuanchang and a short taxi; Line 6 Humble Administrator's Garden station is 8 min on foot.",
+    "to_departure": "09:00 train on 2 Jan: taxi ~12 min, leave by ~08:15."
+   },
+   "nearby": [
+    {
+     "name": "Pingjiang Road (canal lane, teahouses, pingtan)",
+     "category": "sight",
+     "how": "15 min walk",
+     "lat": 31.31493,
+     "lng": 120.62969
+    },
+    {
+     "name": "Humble Administrator's Garden",
+     "category": "sight",
+     "how": "8 min walk",
+     "lat": 31.32635,
+     "lng": 120.62471
+    },
+    {
+     "name": "Suzhou Museum",
+     "category": "sight",
+     "how": "8 min walk",
+     "lat": 31.32525,
+     "lng": 120.62357
+    },
+    {
+     "name": "Lion Grove Garden",
+     "category": "sight",
+     "how": "5 min walk",
+     "lat": 31.32313,
+     "lng": 120.62488
+    },
+    {
+     "name": "Couple's Garden (Ou Yuan)",
+     "category": "sight",
+     "how": "12 min walk",
+     "lat": 31.31836,
+     "lng": 120.6341
+    },
+    {
+     "name": "Guanqian Street (pedestrian food and shopping street)",
+     "category": "food",
+     "how": "21 min walk",
+     "lat": 31.3132,
+     "lng": 120.62036
+    },
+    {
+     "name": "Hanshan Temple (New Year's Eve bell ringing: ticketed event, check closer to the date)",
+     "category": "nightlife",
+     "how": "taxi ~26 min (8.3 km)",
+     "lat": 31.31252,
+     "lng": 120.56428
+    },
+    {
+     "name": "Jinji Lake / Gate of the Orient (New Year's Eve countdown and lake light show area)",
+     "category": "nightlife",
+     "how": "taxi ~20 min (6.0 km)",
+     "lat": 31.31918,
+     "lng": 120.67472
+    }
+   ],
+   "good": [
+    "On Pingjiang Road itself, walking distance to the Humble Administrator's Garden, Lion Grove and Suzhou Museum",
+    "Courtyard hotel in Su style; rooms clean, quiet, good water pressure",
+    "Staff help with luggage and give local tips; 68 positive reviews in a row"
+   ],
+   "watch": [
+    "Stretch band: NZ$223/night for two fairly standard rooms",
+    "Metro is 8 min away; the station transfer is easier by taxi",
+    "Hotel says only some rooms are non-smoking"
+   ],
+   "facts": {
+    "check_in": "after 14:00",
+    "check_out": "before 12:00",
+    "front_desk": "24/7 (plus kiosk)",
+    "lift": "not stated",
+    "wifi": "free",
+    "laundry": "not stated",
+    "kitchen": "no",
+    "breakfast": "Chinese set menu CNY 38 pp, 07:00-10:00",
+    "luggage_storage": "yes (reviews)",
+    "foreigners": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\"",
+    "deposit": "not stated"
+   },
+   "foreigners_ok": "yes",
+   "cancel": "Free cancellation before 23:00, 27 Dec; pay nothing until 25 Dec (early-bird rate).",
+   "book": [
+    {
+     "site": "Trip.com (3 adults, 2 rooms)",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=1958657&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&crn=2&curr=NZD&locale=en-XX"
+    }
+   ],
+   "rating": "9.6/10 Trip.com",
+   "reviews": 1186,
+   "rating_source": "Trip.com",
+   "trip_hotel_id": 1958657,
+   "lat": 31.32302,
+   "lng": 120.62812,
+   "lat_gcj02": 31.320861,
+   "lng_gcj02": 120.632312,
+   "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py; station positions from OpenStreetMap.",
+   "checked_at": "2026-11-29 NZDT (Trip.com live, logged out)",
+   "notes": "67 rooms. Not the same property as the Booking.com 'Manxin Hotel Suzhou Humble Administrator's' in the 28 Nov index (3 reviews). Logged-out prices incl. taxes.",
+   "round": "privacy",
    "city_key": "suzhou"
   }
  ],

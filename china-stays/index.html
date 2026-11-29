@@ -132,6 +132,13 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .chip.stretch{background:var(--amber-soft);color:var(--amber);border-color:transparent}
 .chip.rec{background:var(--ink);color:var(--bg);border-color:transparent}
 .chip.warn{background:var(--cinnabar-soft);color:var(--cinnabar);border-color:transparent}
+.chip.priv{display:inline-flex;align-items:center;gap:4px;color:var(--fg);background:var(--surface)}
+.chip.priv svg{width:11px;height:11px}
+.chip.priv.p3{border-color:var(--jade);color:var(--jade)} .chip.priv.p2{border-color:var(--indigo);color:var(--indigo)}
+.chip.new{background:var(--amber-soft);color:var(--amber);border-color:transparent}
+.privline{margin:10px 16px 0;display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--raised);font-size:13.5px}
+.privline svg{width:18px;height:18px;flex:none;margin-top:1px}
+.privline b{display:block;font-weight:600}
 .cmeta{font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 10px}
 .price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 .price .pn{font-size:18px}
@@ -290,6 +297,7 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
           <div class="filters">
             <div class="seg" id="f-band" aria-label="Price band"></div>
             <div class="seg" id="f-type" aria-label="Type"></div>
+            <div class="seg" id="f-priv" aria-label="Privacy"></div>
             <div class="seg" id="f-sort" aria-label="Sort"></div>
           </div>
           <div class="count" id="count"></div>
@@ -342,19 +350,32 @@ function lineChip(city, l){
 }
 
 let D, map, layers = {}, state = {
-  city: store.get('city','beijing'), band: store.get('band','all'), type: store.get('type','all'), sort: store.get('sort','price'),
+  city: store.get('city','beijing'), band: store.get('band','all'), type: store.get('type','all'), priv: store.get('priv','all'), sort: store.get('sort','price'),
   sel: null, show: store.get('show', {stations:true, nearby:true, hubs:true})
 };
 
 const TYPE_GROUP = t => (t === 'hotel') ? 'hotel' : 'flat';
 const TYPE_LABEL = {hotel:'Hotel', serviced_apartment:'Serviced apt', apartment:'Apartment', homestay:'Homestay'};
 const BAND_LABEL = {cheaper:'A bit cheaper', match:'Like Seoul', stretch:'Stretch'};
+const PRIV = {separate_rooms:{l:'Two separate rooms', s:'Own rooms + baths', r:3}, two_bed_two_bath:{l:'Two bedrooms, two bathrooms', s:'2 bed · 2 bath', r:3},
+  two_bed:{l:'Two bedrooms, shared bathroom', s:'2 bedrooms', r:2}, shared:{l:'All three share', s:'Shared room', r:1}};
+const DOOR = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 14.5h10M4.5 14.5V2.5h7v12"/><circle cx="9.3" cy="8.7" r=".8" fill="currentColor" stroke="none"/></svg>';
+const privRank = p => PRIV[p.privacy]?.r || 1;
+function privPrice(p){
+  const c = D.cities.find(c => c.key === p.city_key), pt = p.privacy_total_nzd;
+  if (state.priv !== 'all' && pt && Math.abs(pt - (p.total_nzd||0)) > 5)
+    return `<div class="price"><span class="pn num">${nz(pt / c.nights)}</span><span class="sm">/night · ${nz(pt)} total as two rooms</span></div>`;
+  return `<div class="price"><span class="pn num">${nz(p.per_night_nzd)}</span><span class="sm">/night · ${nz(p.total_nzd)} total</span></div>`;
+}
+function privChip(p){ const v = PRIV[p.privacy]; return v && v.r > 1 ? `<span class="chip priv p${v.r}">${DOOR}${esc(v.s)}</span>` : ''; }
 
 function cityProps(){ return D.properties.filter(p => p.city_key === state.city); }
 function visible(){
   let ps = cityProps();
   if (state.band !== 'all') ps = ps.filter(p => p.band === state.band);
   if (state.type !== 'all') ps = ps.filter(p => TYPE_GROUP(p.type) === state.type);
+  if (state.priv === 'bed') ps = ps.filter(p => privRank(p) >= 2);
+  if (state.priv === 'bath') ps = ps.filter(p => privRank(p) >= 3);
   const rnum = p => parseFloat(String(p.rating||'').match(/[\d.]+/)?.[0] || 0) / (/\/\s*5\b/.test(String(p.rating)) ? 5 : 10);
   ps.sort(state.sort === 'rating' ? (a,b)=> rnum(b)-rnum(a) : (a,b)=> (a.per_night_nzd??1e9)-(b.per_night_nzd??1e9));
   return ps;
@@ -390,6 +411,7 @@ function renderList(){
   const [cl,ch] = D.bands.cheaper, [ml,mh] = D.bands.match;
   seg($('#f-band'), 'band', [['all','All'],['cheaper',`Cheaper`],['match','Like Seoul']]);
   seg($('#f-type'), 'type', [['all','Any'],['flat','Apartments'],['hotel','Hotels']]);
+  seg($('#f-priv'), 'priv', [['all','Any privacy'],['bed','Own bedrooms'],['bath','Own bathrooms too']]);
   seg($('#f-sort'), 'sort', [['price','Price'],['rating','Rating']]);
   const ps = visible();
   $('#count').textContent = `${ps.length} of ${cityProps().length} stays · prices per night for all three, taxes in`;
@@ -415,13 +437,15 @@ function card(p){
     <img src="${photo(p)}" alt="" loading="lazy" referrerpolicy="no-referrer">
     <div class="cbody">
       <div class="chips">
-        ${p.recommended ? '<span class="chip rec">Top pick</span>' : ''}
+        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : 'Top pick'}</span>` : ''}
+        ${p.round === 'privacy' ? '<span class="chip new">New</span>' : ''}
         <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>
+        ${privChip(p)}
         ${warn ? '<span class="chip warn">Foreigners unconfirmed</span>' : ''}
       </div>
       <div class="cname">${esc(p.name)}</div>
       <div class="cmeta">${p.rating ? `<span>★ ${esc(ratingText(p))}</span>` : ''}${nearestStation(p) ? `<span>${esc(nearestStation(p))}</span>` : ''}</div>
-      <div class="price"><span class="pn num">${nz(p.per_night_nzd)}</span><span class="sm">/night · ${nz(p.total_nzd)} total</span></div>
+      ${privPrice(p)}
       ${meter(p)}
     </div></button>`;
 }
@@ -456,9 +480,10 @@ function renderDetail(){
     </div></div>
     <div class="dhead">
       <div class="chips">
-        ${p.recommended ? '<span class="chip rec">Top pick</span>' : ''}
+        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : 'Top pick'}</span>` : ''}
         <span class="chip ${esc(p.band)}">${esc(BAND_LABEL[p.band] || p.band)}</span>
         <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>
+        ${privChip(p)}
         ${p.foreigners_ok === 'yes' ? '<span class="chip cheaper">Foreign passports OK</span>' : '<span class="chip warn">Foreign passports unconfirmed</span>'}
       </div>
       <h2>${esc(p.name)}</h2>
@@ -470,6 +495,7 @@ function renderDetail(){
       <div><span class="v num">${nz(p.total_nzd)}</span><span class="k">${esc(D.cities.find(c=>c.key===cityK).nights)} nights total</span></div>
       <div><span class="v num" style="font-size:15px">${shares.couple!=null ? nz(shares.couple)+' · '+nz(shares.casper) : '–'}</span><span class="k">Oscar &amp; Ina / Casper</span></div>
     </div>
+    ${p.privacy ? `<div class="privline">${DOOR}<div><b>${esc(PRIV[p.privacy]?.l || p.privacy)}</b>${esc(p.privacy_note || '')}</div></div>` : ''}
     <p class="vs">${diff <= 0 ? `<b>${nz(-diff)} a night less</b> than the Seoul Airbnb.` : `<b>${nz(diff)} a night more</b> than the Seoul Airbnb.`} ${p.cancel ? 'Cancellation: ' + esc(typeof p.cancel === 'string' ? p.cancel : (p.cancel.free_until || p.cancel.summary || '')) : ''}</p>
     <div class="sections">
       <details open><summary>Rooms and beds <span class="hint">${esc(rooms.map(r => r.beds).filter(Boolean).join(' · '))}</span></summary>
