@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stay Triage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3f4f2; --surface:#ffffff; --raised:#eef0ed; --fg:#14202b; --muted:#5d6872; --line:#dde1dc; --ink:#14202b;
+  --jade:#0f7a68; --jade-soft:#dcf1ec; --indigo:#3446c9; --indigo-soft:#e3e7fb;
+  --cinnabar:#c23a22; --cinnabar-soft:#f8e3de; --amber:#8a5a00; --amber-soft:#fbefd6; --plum:#7b3f8c; --plum-soft:#f1e4f4;
+  --shadow:0 2px 6px rgba(20,32,43,.08),0 18px 40px rgba(20,32,43,.14);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a0e12; --surface:#131a21; --raised:#1a232c; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --plum:#d79be6; --plum-soft:#2f1d36;
+  --shadow:0 2px 6px rgba(0,0,0,.35),0 18px 40px rgba(0,0,0,.5); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a0e12; --surface:#131a21; --raised:#1a232c; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --plum:#d79be6; --plum-soft:#2f1d36;
+  --shadow:0 2px 6px rgba(0,0,0,.35),0 18px 40px rgba(0,0,0,.5); color-scheme:dark}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 var(--body);overflow:hidden;overscroll-behavior:none}
+button{font:inherit;color:inherit}
+a{color:var(--indigo);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
+.muted{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.app{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;
+  padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px))}
+
+/* header */
+.top{display:grid;gap:8px;padding:10px 0 8px;max-width:560px;width:100%;margin:0 auto}
+.toprow{display:flex;align-items:center;gap:10px}
+.toprow h1{font-size:20px;font-weight:750;letter-spacing:-.01em}
+.toprow a{margin-left:auto;font-size:13px;color:var(--muted);text-decoration:none}
+.toprow a:hover{color:var(--fg);text-decoration:underline}
+.cities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.city{all:unset;cursor:pointer;display:grid;gap:4px;padding:7px 10px 8px;border-radius:12px;border:1px solid var(--line);background:var(--surface);min-width:0}
+.city[aria-selected="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.city:focus-visible{outline:2px solid var(--indigo)}
+.city .n{font-family:var(--display);font-weight:650;font-size:15px;display:flex;gap:6px;align-items:baseline}
+.city .n small{font:500 12px var(--mono);color:var(--muted);margin-left:auto}
+.bar{height:4px;border-radius:99px;background:var(--raised);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.bar .k{background:var(--jade)} .bar .x{background:var(--cinnabar);opacity:.6} .bar .m{background:var(--amber)}
+
+/* stage */
+.stage{position:relative;max-width:440px;width:100%;margin:0 auto;min-height:0}
+.card{position:absolute;inset:4px 0 8px;display:grid;grid-template-rows:minmax(0,1.15fr) auto;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;
+  touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;will-change:transform;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s}
+.card.dragging{cursor:grabbing;transition:none}
+.card.back{transform:scale(.95) translateY(10px);filter:brightness(.92);pointer-events:none}
+.card.back2{transform:scale(.9) translateY(20px);filter:brightness(.85);pointer-events:none;opacity:.7}
+.photo{position:relative;background:var(--raised);min-height:0;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.dots{position:absolute;top:8px;left:10px;right:10px;display:flex;gap:4px;z-index:2}
+.dots i{flex:1;height:3px;border-radius:99px;background:rgba(255,255,255,.4)}
+.dots i.on{background:#fff}
+.pcap{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;z-index:2;display:grid;gap:4px}
+.pcap .cap{font-size:12px;opacity:.85}
+.pcap h2{font-size:22px;font-weight:700;color:#fff;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.stamp{position:absolute;top:28px;z-index:3;font:800 30px/1 var(--display);letter-spacing:.06em;padding:6px 12px;border:4px solid;border-radius:10px;opacity:0;pointer-events:none}
+.stamp.keep{left:18px;color:#3ddc97;border-color:#3ddc97;transform:rotate(-12deg)}
+.stamp.nope{right:18px;color:#ff5a5f;border-color:#ff5a5f;transform:rotate(12deg)}
+.stamp.maybe{left:50%;top:auto;bottom:40%;transform:translateX(-50%);color:#ffc24b;border-color:#ffc24b}
+.state{position:absolute;top:20px;right:12px;z-index:3;font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:99px;background:rgba(0,0,0,.6);color:#fff}
+.info{padding:12px 16px 14px;display:grid;gap:8px;min-height:0}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--raised);color:var(--muted);border:1px solid var(--line);white-space:nowrap}
+.chip.cheaper{background:var(--jade-soft);color:var(--jade);border-color:transparent}
+.chip.match{background:var(--indigo-soft);color:var(--indigo);border-color:transparent}
+.chip.stretch{background:var(--amber-soft);color:var(--amber);border-color:transparent}
+.chip.premium{background:var(--plum-soft);color:var(--plum);border-color:transparent}
+.chip.p3{color:var(--jade);border-color:var(--jade);background:transparent}
+.chip.p2{color:var(--indigo);border-color:var(--indigo);background:transparent}
+.chip.new{background:var(--amber-soft);color:var(--amber);border-color:transparent}
+.chip.pick{background:var(--ink);color:var(--bg);border-color:transparent}
+.chip.warn{background:var(--cinnabar-soft);color:var(--cinnabar);border-color:transparent}
+.pricerow{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.pricerow .pn{font-size:26px;letter-spacing:-.02em}
+.pricerow .sm{font-size:13px;color:var(--muted)}
+.vs{font-size:12.5px;font-weight:600;margin-left:auto}
+.vs.less{color:var(--jade)} .vs.more{color:var(--cinnabar)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted)}
+.facts b{color:var(--fg);font-weight:600}
+.facts .far{color:var(--cinnabar)}
+.pts{margin:0;padding:0;list-style:none;display:grid;gap:3px;font-size:13.5px}
+.pts li{display:grid;grid-template-columns:16px 1fr;gap:6px;line-height:1.35}
+.pts li::before{content:"+";font-weight:700;color:var(--jade)}
+.pts li.w::before{content:"!";color:var(--cinnabar)}
+.morebtn{all:unset;cursor:pointer;font-size:13px;font-weight:600;color:var(--indigo);justify-self:start}
+.morebtn:focus-visible{outline:2px solid var(--indigo)}
+
+/* controls */
+.controls{display:flex;justify-content:center;align-items:center;gap:14px;padding:6px 0 4px}
+.cbtn{all:unset;cursor:pointer;display:grid;place-items:center;border-radius:50%;background:var(--surface);box-shadow:var(--shadow);transition:transform .12s}
+.cbtn:hover{transform:scale(1.07)} .cbtn:active{transform:scale(.95)}
+.cbtn:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+.cbtn svg{width:46%;height:46%}
+.cbtn.nope{width:62px;height:62px;color:#ff5a5f}
+.cbtn.keep{width:62px;height:62px;color:#2fbf85}
+.cbtn.maybe{width:48px;height:48px;color:#e6a400}
+.cbtn.undo{width:44px;height:44px;color:var(--muted)}
+.cbtn[disabled]{opacity:.35;cursor:default;transform:none}
+.keys{text-align:center;font-size:11.5px;color:var(--muted);padding-bottom:2px}
+.keys kbd{font:500 10.5px var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;background:var(--surface)}
+
+/* kept strip */
+.kept{max-width:560px;width:100%;margin:0 auto;display:flex;align-items:center;gap:8px;padding:6px 0 10px;min-height:52px}
+.kept .lbl{font-size:12px;color:var(--muted);white-space:nowrap}
+.kept .lbl b{color:var(--jade);font-family:var(--mono);font-weight:500}
+.kthumbs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
+.kthumbs button{all:unset;cursor:pointer;flex:none;width:40px;height:40px;border-radius:10px;overflow:hidden;outline:2px solid var(--jade);outline-offset:-2px;position:relative}
+.kthumbs button img{width:100%;height:100%;object-fit:cover;display:block}
+.kthumbs button:focus-visible{outline:3px solid var(--indigo)}
+.kept .open{font-size:13px;white-space:nowrap}
+
+/* done panel */
+.done{position:absolute;inset:4px 0 8px;background:var(--surface);border-radius:22px;box-shadow:var(--shadow);padding:22px 20px;display:grid;align-content:start;gap:14px;overflow:auto}
+.done h2{font-size:24px;font-weight:750}
+.dlist{display:grid;gap:8px}
+.drow{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13.5px}
+.drow img{width:48px;height:40px;object-fit:cover;border-radius:8px;display:block}
+.drow b{display:block;font-weight:600;line-height:1.25}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:13.5px;background:var(--surface);white-space:nowrap}
+.btn:hover{background:var(--raised)}
+.btn:focus-visible{outline:2px solid var(--indigo)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* detail sheet */
+.sheet{position:fixed;inset:0;z-index:50;display:grid;align-items:end;justify-items:center;background:rgba(5,8,12,.55);animation:fade .15s}
+@keyframes fade{from{opacity:0}}
+.sheet .panel{width:min(600px,100%);max-height:86vh;overflow:auto;background:var(--surface);border-radius:20px 20px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px));display:grid;gap:14px;animation:up .2s ease}
+@keyframes up{from{transform:translateY(30px);opacity:.4}}
+.sheet h3{font-size:20px}
+.sheet h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.sheet .sec{display:grid;gap:6px;font-size:14px}
+.sheet .room{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--raised)}
+.sheet .gal{display:grid;grid-auto-flow:column;grid-auto-columns:46%;gap:6px;overflow-x:auto}
+.sheet .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.sheet .x{position:sticky;top:0;justify-self:end;margin-bottom:-36px}
+
+.toast{position:fixed;left:50%;bottom:calc(120px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:99px;font-size:13px;z-index:60;box-shadow:var(--shadow);animation:fade .15s}
+
+@media (max-height:700px){ .pts li:nth-child(n+3){display:none} .keys{display:none} }
+@media (max-width:420px){ .pricerow .pn{font-size:23px} .pcap h2{font-size:20px} .keys{display:none} }
+@media (hover:none){ .keys{display:none} }
+@media (prefers-reduced-motion:reduce){ .card{transition:none} }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="toprow"><h1>Triage the stays</h1><a href="../">← All stays</a></div>
+    <div class="cities" id="cities" role="tablist" aria-label="City"></div>
+  </header>
+  <main class="stage" id="stage" aria-live="polite"></main>
+  <div>
+    <div class="controls">
+      <button class="cbtn undo" id="b-undo" aria-label="Undo last swipe" title="Undo (Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></button>
+      <button class="cbtn nope" id="b-nope" aria-label="Leave out" title="Leave out (←)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <button class="cbtn maybe" id="b-maybe" aria-label="Maybe, ask again later" title="Maybe (↑)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg></button>
+      <button class="cbtn keep" id="b-keep" aria-label="Keep in the shortlist" title="Keep (→)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.1 5.3 3 1.7-1.9 3.2-3 5.3-3 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>
+    </div>
+    <div class="keys"><kbd>←</kbd> leave out · <kbd>→</kbd> keep · <kbd>↑</kbd> maybe · <kbd>Space</kbd> next photo · <kbd>Enter</kbd> details · <kbd>Z</kbd> undo</div>
+  </div>
+  <footer class="kept" id="kept"></footer>
+</div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sh-title"></div>
+
+<script>
+/* Decisions feed the same shortlist as the stays app (localStorage "cs.cur", keep mode):
+   right = kept, left = removed, up = maybe (asked again after the rest). */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(String(u||'')) ? String(u) : '';
+const nz = v => v == null || isNaN(v) ? '–' : '$' + Math.round(v).toLocaleString('en-NZ');
+const store = { get(k,d){ try{ const v = localStorage.getItem('cs.'+k); return v == null ? d : JSON.parse(v); }catch{ return d; } },
+                set(k,v){ try{ localStorage.setItem('cs.'+k, JSON.stringify(v)); }catch{} } };
+const TYPE = {hotel:'Hotel', serviced_apartment:'Serviced apt', apartment:'Apartment', homestay:'Homestay'};
+const BAND = {cheaper:'A bit cheaper', match:'Like Seoul', stretch:'Stretch', premium:'4–5 star'};
+const PRIV = {separate_rooms:['Own rooms + baths',3], two_bed_two_bath:['2 bed · 2 bath',3], two_bed:['2 bedrooms',2], shared:['Shared room',1]};
+const BAND_ORDER = ['cheaper','match','stretch','premium'];
+
+let D, city = store.get('swipeCity', 'beijing'), deck = [], hist = [], photoIdx = 0, busy = false;
+let cur = Object.assign({mode:'keep', removed:[], kept:[]}, store.get('cur', {}));
+let maybe = store.get('maybe', []);
+const saveAll = () => { store.set('cur', cur); store.set('maybe', maybe); };
+const stateOf = id => cur.kept.includes(id) ? 'keep' : cur.removed.includes(id) ? 'nope' : maybe.includes(id) ? 'maybe' : null;
+function setState(id, s){
+  cur.kept = cur.kept.filter(x => x !== id); cur.removed = cur.removed.filter(x => x !== id); maybe = maybe.filter(x => x !== id);
+  if (s === 'keep') cur.kept.push(id); if (s === 'nope') cur.removed.push(id); if (s === 'maybe') maybe.push(id);
+  cur.mode = 'keep'; saveAll();
+}
+const cityProps = k => D.properties.filter(p => p.city_key === k);
+const ratingNum = p => parseFloat(String(p.rating||'').match(/[\d.]+/)?.[0] || 0) * (/\/\s*5\b/.test(String(p.rating)) ? 2 : 1);
+const nights = p => D.cities.find(c => c.key === p.city_key).nights;
+
+function buildDeck(){
+  const ps = cityProps(city).sort((a, b) => BAND_ORDER.indexOf(a.band) - BAND_ORDER.indexOf(b.band) || a.per_night_nzd - b.per_night_nzd);
+  deck = [...ps.filter(p => !stateOf(p.id)), ...ps.filter(p => stateOf(p.id) === 'maybe')].map(p => p.id);
+  photoIdx = 0;
+}
+
+/* ---------- rendering ---------- */
+function renderCities(){
+  $('#cities').innerHTML = D.cities.map(c => {
+    const ps = cityProps(c.key), n = ps.length, k = ps.filter(p => stateOf(p.id) === 'keep').length,
+      x = ps.filter(p => stateOf(p.id) === 'nope').length, m = ps.filter(p => stateOf(p.id) === 'maybe').length;
+    return `<button class="city" role="tab" data-c="${c.key}" aria-selected="${c.key === city}" aria-label="${esc(c.name)}: ${k + x} of ${n} decided, ${k} kept">
+      <span class="n">${esc(c.name)}<small>${k + x}/${n}</small></span>
+      <span class="bar" aria-hidden="true"><i class="k" style="width:${k / n * 100}%"></i><i class="m" style="width:${m / n * 100}%"></i><i class="x" style="width:${x / n * 100}%"></i></span></button>`;
+  }).join('');
+}
+function cardHtml(p, cls){
+  const ph = p.photos || [], i = cls ? 0 : Math.min(photoIdx, ph.length - 1);
+  const pr = PRIV[p.privacy] || PRIV.shared, st = p.transit?.stations?.[0], diff = (p.per_night_nzd || 0) - D.bench.per_night;
+  const s = stateOf(p.id), rv = Number(String(p.reviews||'').replace(/[^\d]/g,'')) || 0;
+  const pts = [...(p.good || []).slice(0, 2).map(t => `<li>${esc(t)}</li>`), ...(p.watch || []).slice(0, 1).map(t => `<li class="w">${esc(t)}</li>`)];
+  return `<article class="card ${cls || ''}" data-id="${esc(p.id)}" aria-label="${esc(p.name)}">
+    <div class="photo">
+      ${ph.length > 1 ? `<div class="dots" aria-hidden="true">${ph.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>` : ''}
+      ${ph[i] ? `<img src="${esc(safeUrl(ph[i].url))}" alt="${esc(ph[i].caption || '')}" referrerpolicy="no-referrer" draggable="false">` : ''}
+      ${s === 'maybe' ? '<span class="state">Maybe · second look</span>' : ''}
+      <div class="stamp keep">KEEP</div><div class="stamp nope">NOPE</div><div class="stamp maybe">MAYBE</div>
+      <div class="pcap"><span class="cap">${esc(ph[i]?.caption || '')}</span><h2>${esc(p.name)}</h2></div>
+    </div>
+    <div class="info">
+      <div class="chips">
+        ${p.recommended ? '<span class="chip pick">Pick</span>' : ''}${p.round === 'more' ? '<span class="chip new">New</span>' : ''}
+        <span class="chip ${esc(p.band)}">${esc(BAND[p.band] || p.band)}</span>
+        <span class="chip">${esc(TYPE[p.type] || p.type || 'Stay')}${p.stars ? ` · ${esc(p.stars)}★` : ''}</span>
+        <span class="chip ${pr[1] > 1 ? 'p' + pr[1] : ''}">${esc(pr[0])}</span>
+        ${p.foreigners_ok && p.foreigners_ok !== 'yes' ? '<span class="chip warn">Foreigners unconfirmed</span>' : ''}
+      </div>
+      <div class="pricerow"><span class="pn num">${nz(p.per_night_nzd)}</span><span class="sm">/night · ${nz(p.total_nzd)} for ${nights(p)} nights</span>
+        <span class="vs ${diff <= 0 ? 'less' : 'more'}">${diff <= 0 ? nz(-diff) + ' under' : nz(diff) + ' over'} Seoul</span></div>
+      <div class="facts">${ratingNum(p) ? `<span>★ <b>${ratingNum(p).toFixed(1)}</b>${rv ? ` · ${rv.toLocaleString('en-NZ')} reviews` : ''}</span>` : ''}
+        ${st ? `<span class="${st.walk_min > 12 ? 'far' : ''}">Metro <b>${esc(st.walk_min)} min</b> · ${esc(st.name)}</span>` : ''}</div>
+      ${pts.length ? `<ul class="pts">${pts.join('')}</ul>` : ''}
+      <button class="morebtn" data-more>More details ↑</button>
+    </div>
+  </article>`;
+}
+function render(){
+  renderCities();
+  const st = $('#stage'), c = D.cities.find(c => c.key === city);
+  const top = deck.map(id => D.properties.find(p => p.id === id)).filter(Boolean);
+  if (!top.length){ st.innerHTML = doneHtml(c); bindDone(); }
+  else {
+    st.innerHTML = [top[2] && cardHtml(top[2], 'back2'), top[1] && cardHtml(top[1], 'back'), cardHtml(top[0])].filter(Boolean).join('');
+    bindCard(st.querySelector('.card:not(.back):not(.back2)'));
+    const nx = top[1]?.photos?.[0]; if (nx) { const im = new Image(); im.referrerPolicy = 'no-referrer'; im.src = safeUrl(nx.url); }
+  }
+  ['#b-nope','#b-keep','#b-maybe'].forEach(s => $(s).disabled = !top.length);
+  $('#b-undo').disabled = !hist.length;
+  renderKept();
+}
+function renderKept(){
+  const ks = cityProps(city).filter(p => stateOf(p.id) === 'keep');
+  $('#kept').innerHTML = `<span class="lbl">Kept <b>${ks.length}</b></span>
+    <div class="kthumbs">${ks.map(p => `<button data-again="${esc(p.id)}" title="${esc(p.name)} · ${nz(p.per_night_nzd)}/night" aria-label="Look again at ${esc(p.name)}"><img src="${esc(safeUrl(p.photos?.[0]?.url))}" alt="" referrerpolicy="no-referrer"></button>`).join('')}</div>
+    <a class="open" href="${esc(shortlistUrl())}" target="_blank" rel="noopener">Shortlist ↗</a>`;
+  $('#kept').querySelectorAll('[data-again]').forEach(b => b.onclick = () => { deck = [b.dataset.again, ...deck.filter(x => x !== b.dataset.again)]; photoIdx = 0; render(); });
+}
+function shortlistUrl(){
+  const ids = D.properties.filter(p => cur.kept.length ? cur.kept.includes(p.id) : !cur.removed.includes(p.id)).map(p => p.id);
+  const u = new URL('../', location.href); u.search = '?ids=' + ids.join(','); u.hash = city; return u.href;
+}
+function doneHtml(c){
+  const ps = cityProps(c.key), ks = ps.filter(p => stateOf(p.id) === 'keep'), x = ps.filter(p => stateOf(p.id) === 'nope').length;
+  const next = D.cities.find(d => d.key !== c.key && cityProps(d.key).some(p => !stateOf(p.id)));
+  return `<section class="done">
+    <h2>${esc(c.name)} done</h2>
+    <p class="muted">You kept <b>${ks.length}</b> and left out ${x} of ${ps.length} stays.</p>
+    ${ks.length ? `<div class="dlist">${ks.sort((a, b) => a.per_night_nzd - b.per_night_nzd).map(p => `<div class="drow"><img src="${esc(safeUrl(p.photos?.[0]?.url))}" alt="" referrerpolicy="no-referrer"><div><b>${esc(p.name)}</b><span class="muted">${esc((PRIV[p.privacy] || PRIV.shared)[0])}</span></div><span class="num">${nz(p.per_night_nzd)}</span></div>`).join('')}</div>` : ''}
+    <div class="btns">
+      ${next ? `<button class="btn primary" data-go="${next.key}">Next: ${esc(next.name)} →</button>` : `<a class="btn primary" href="${esc(shortlistUrl())}" target="_blank" rel="noopener">Open the shortlist ↗</a>`}
+      <button class="btn" data-redo>Go through ${esc(c.name)} again</button>
+      <button class="btn" data-copy>Copy shortlist link</button>
+    </div></section>`;
+}
+function bindDone(){
+  $('#stage [data-go]')?.addEventListener('click', e => switchCity(e.currentTarget.dataset.go));
+  $('#stage [data-redo]').onclick = () => { deck = cityProps(city).sort((a, b) => BAND_ORDER.indexOf(a.band) - BAND_ORDER.indexOf(b.band) || a.per_night_nzd - b.per_night_nzd).map(p => p.id); photoIdx = 0; render(); };
+  $('#stage [data-copy]').onclick = () => navigator.clipboard.writeText(shortlistUrl()).then(() => toast('Link copied'), () => toast(shortlistUrl()));
+}
+
+/* ---------- gestures ---------- */
+function bindCard(el){
+  if (!el) return;
+  let sx, sy, dx = 0, dy = 0, t0, moving = false;
+  const stamps = {keep:el.querySelector('.stamp.keep'), nope:el.querySelector('.stamp.nope'), maybe:el.querySelector('.stamp.maybe')};
+  el.querySelector('[data-more]').onclick = e => { e.stopPropagation(); openSheet(el.dataset.id); };
+  el.onpointerdown = e => {
+    if (busy || e.button > 0 || e.target.closest('[data-more]')) return;
+    sx = e.clientX; sy = e.clientY; dx = dy = 0; t0 = performance.now(); moving = true;
+    el.setPointerCapture(e.pointerId); el.classList.add('dragging');
+  };
+  el.onpointermove = e => {
+    if (!moving) return;
+    dx = e.clientX - sx; dy = e.clientY - sy;
+    el.style.transform = `translate(${dx}px, ${dy}px) rotate(${dx / 16}deg)`;
+    stamps.keep.style.opacity = Math.max(0, Math.min(1, dx / 100));
+    stamps.nope.style.opacity = Math.max(0, Math.min(1, -dx / 100));
+    stamps.maybe.style.opacity = Math.abs(dx) < 60 ? Math.max(0, Math.min(1, -dy / 100)) : 0;
+  };
+  const end = e => {
+    if (!moving) return; moving = false; el.classList.remove('dragging');
+    const dt = performance.now() - t0, vx = dx / dt;
+    if (dx > 110 || (dx > 40 && vx > .6)) return decide('keep');
+    if (dx < -110 || (dx < -40 && vx < -.6)) return decide('nope');
+    if (dy < -120 && Math.abs(dx) < 80) return decide('maybe');
+    el.style.transform = ''; Object.values(stamps).forEach(s => s.style.opacity = 0);
+    if (Math.abs(dx) < 6 && Math.abs(dy) < 6 && e.type === 'pointerup'){
+      const r = el.getBoundingClientRect(), onPhoto = e.clientY < el.querySelector('.photo').getBoundingClientRect().bottom;
+      if (onPhoto) stepPhoto(e.clientX - r.left < r.width * .35 ? -1 : 1); else openSheet(el.dataset.id);
+    }
+  };
+  el.onpointerup = end; el.onpointercancel = end;
+}
+function stepPhoto(d){
+  const p = D.properties.find(x => x.id === deck[0]); if (!p?.photos?.length) return;
+  photoIdx = (photoIdx + d + p.photos.length) % p.photos.length;
+  const el = $('#stage .card:not(.back):not(.back2)'), ph = p.photos[photoIdx];
+  el.querySelector('.photo img').src = safeUrl(ph.url); el.querySelector('.photo img').alt = ph.caption || '';
+  el.querySelector('.pcap .cap').textContent = ph.caption || '';
+  el.querySelectorAll('.dots i').forEach((x, k) => x.classList.toggle('on', k === photoIdx));
+}
+function decide(s){
+  if (busy || !deck.length) return;
+  const id = deck[0], el = $('#stage .card:not(.back):not(.back2)');
+  hist.push({id, prev:stateOf(id), city, deck:[...deck]});
+  setState(id, s);
+  deck.shift(); if (s === 'maybe' && !deck.includes(id)) deck.push(id);
+  busy = true;
+  const w = innerWidth;
+  el.style.transform = s === 'keep' ? `translate(${w}px, -40px) rotate(28deg)` : s === 'nope' ? `translate(${-w}px, -40px) rotate(-28deg)` : `translate(0, ${-innerHeight}px)`;
+  el.style.opacity = '0';
+  el.querySelector('.stamp.' + s).style.opacity = 1;
+  photoIdx = 0;
+  setTimeout(() => { busy = false; render(); }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 260);
+}
+function undo(){
+  const h = hist.pop(); if (!h) return;
+  setState(h.id, h.prev); if (h.prev == null){ maybe = maybe.filter(x => x !== h.id); saveAll(); }
+  if (h.city !== city){ city = h.city; store.set('swipeCity', city); }
+  deck = h.deck; photoIdx = 0; render(); toast('Undone');
+}
+function switchCity(k){ city = k; store.set('swipeCity', city); hist = []; buildDeck(); render(); }
+
+/* ---------- details sheet ---------- */
+function openSheet(id){
+  const p = D.properties.find(x => x.id === id); if (!p) return;
+  const sh = $('#sheet');
+  sh.innerHTML = `<div class="panel">
+    <button class="btn x" data-close aria-label="Close details">Close</button>
+    <h3 id="sh-title">${esc(p.name)}</h3>
+    ${p.name_local ? `<div class="muted" lang="zh">${esc(p.name_local)}</div>` : ''}
+    <div class="gal">${(p.photos || []).map(ph => `<img src="${esc(safeUrl(ph.url))}" alt="${esc(ph.caption || '')}" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div>
+    ${p.privacy_note ? `<div class="sec"><h4>Privacy</h4><div>${esc(p.privacy_note)}</div></div>` : ''}
+    ${(p.rooms || []).length ? `<div class="sec"><h4>Rooms</h4>${p.rooms.map(r => `<div class="room"><b>${esc(r.room)}</b> · <span class="num">${nz(r.total_nzd)}</span><div class="muted">${esc([r.beds, r.size_m2 ? r.size_m2 + ' m²' : '', r.bathroom].filter(Boolean).join(' · '))}</div></div>`).join('')}</div>` : ''}
+    ${(p.good || []).length ? `<div class="sec"><h4>Guests like</h4><ul class="pts">${p.good.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>` : ''}
+    ${(p.watch || []).length ? `<div class="sec"><h4>Watch for</h4><ul class="pts">${p.watch.map(t => `<li class="w">${esc(t)}</li>`).join('')}</ul></div>` : ''}
+    ${(p.transit?.stations || []).length ? `<div class="sec"><h4>Metro</h4>${p.transit.stations.map(s => `<div>${esc(s.name)} · ${esc((s.lines || []).join(', '))}${s.walk_min != null ? ` · ${esc(s.walk_min)} min walk` : ''}</div>`).join('')}</div>` : ''}
+    ${(p.nearby || []).length ? `<div class="sec"><h4>Nearby</h4>${p.nearby.map(n => `<div>${esc(n.name)} <span class="muted">· ${esc(n.how || '')}</span></div>`).join('')}</div>` : ''}
+    ${p.notes ? `<div class="sec"><h4>Notes</h4><div class="muted">${esc(p.notes)}</div></div>` : ''}
+    <div class="btns"><a class="btn" href="../#${esc(p.city_key)}--${esc(p.id)}" target="_blank" rel="noopener">Open in the stays app ↗</a>
+      <button class="btn" data-s="nope">Leave out</button><button class="btn primary" data-s="keep">Keep</button></div>
+  </div>`;
+  sh.hidden = false; sh.querySelector('[data-close]').focus();
+  const close = () => { sh.hidden = true; };
+  sh.onclick = e => { if (e.target === sh || e.target.closest('[data-close]')) close(); const b = e.target.closest('[data-s]'); if (b){ close(); if (deck[0] === id) decide(b.dataset.s); else { setState(id, b.dataset.s); render(); } } };
+}
+function toast(t){ const el = document.createElement('div'); el.className = 'toast'; el.textContent = t; document.body.append(el); setTimeout(() => el.remove(), 1400); }
+
+/* ---------- wiring ---------- */
+$('#b-keep').onclick = () => decide('keep');
+$('#b-nope').onclick = () => decide('nope');
+$('#b-maybe').onclick = () => decide('maybe');
+$('#b-undo').onclick = undo;
+$('#cities').onclick = e => { const b = e.target.closest('.city'); if (b && b.dataset.c !== city) switchCity(b.dataset.c); };
+document.addEventListener('keydown', e => {
+  if (!$('#sheet').hidden){ if (e.key === 'Escape') $('#sheet').hidden = true; return; }
+  if (e.target.closest?.('input,textarea')) return;
+  const k = e.key;
+  if (k === 'ArrowRight'){ e.preventDefault(); decide('keep'); }
+  else if (k === 'ArrowLeft'){ e.preventDefault(); decide('nope'); }
+  else if (k === 'ArrowUp'){ e.preventDefault(); decide('maybe'); }
+  else if (k === ' ' && !e.target.closest?.('button,a')){ e.preventDefault(); stepPhoto(e.shiftKey ? -1 : 1); }
+  else if (k === 'Enter' && !e.target.closest?.('button,a') && deck[0]){ openSheet(deck[0]); }
+  else if (k === 'z' || k === 'Z' || k === 'Backspace'){ e.preventDefault(); undo(); }
+});
+fetch('../data.json').then(r => r.json()).then(d => {
+  D = d; if (!D.cities.some(c => c.key === city)) city = D.cities[0].key;
+  buildDeck(); render();
+}).catch(err => { $('#stage').innerHTML = `<section class="done"><h2>Couldn't load the stays</h2><p class="muted">${esc(err.message)}</p></section>`; });
+</script>
+</body>
+</html>

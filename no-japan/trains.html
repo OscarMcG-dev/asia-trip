@@ -193,7 +193,8 @@ ul.tips{margin:0;padding-left:18px;display:grid;gap:5px}
       <p class="note">Alternative: Trip.com's Trains tab is easier to use and can queue a booking before sales open, but it may add a service fee; check at checkout.</p>
     </div></details>
     <details><summary>When tickets go on sale</summary><div class="gbody">
-      <p>China sells train tickets <b>15 days ahead, counting the travel day</b>. The exact release time depends on the departure station and is shown in the app. China is 5 hours behind New Zealand in December, so a morning release in China is the afternoon in NZ.</p>
+      <p>China sells train tickets <b>15 days ahead, counting the travel day</b>, at a set time for each departure station. China is 5 hours behind New Zealand in December.</p>
+      <ul class="tips"><li>Beijing South: 12:30 China, 5:30pm NZ</li><li>Shanghai Hongqiao: 13:30 China, 6:30pm NZ</li><li>Shanghai station: 14:30 China, 7:30pm NZ</li><li>Suzhou and Suzhou North: 16:00 China, 9pm NZ</li><li>Shenzhen North: 09:00 China, 2pm NZ (Futian isn't listed)</li></ul>
       <p>Each leg above shows its opening date and a countdown. Use <b>Add reminder</b> to put the opening date in your calendar.</p>
     </div></details>
     <details><summary>On the day</summary><div class="gbody">
@@ -214,10 +215,10 @@ ul.tips{margin:0;padding-left:18px;display:grid;gap:5px}
 </main>
 
 <script>
-const FX = 3.6867; // CNY per NZD, open.er-api.com, 15 Nov 2026
+const FX = 3.6328; // CNY per NZD, open.er-api.com, 29 Nov 2026
 const R12306 = 'https://www.12306.cn/en/index.html';
 const LEGS = [
-  {id:'bj-sh', date:'2026-12-27', opens:'2026-12-13', who:'three',
+  {id:'bj-sh', date:'2026-12-27', opens:'2026-12-13', release:'12:30', releaseAt:'Beijing South', who:'three',
    from:['Beijing South','北京南'], to:['Shanghai Hongqiao','上海虹桥'], pick:'G7', cls:'2nd',
    why:'The busiest train of the trip, on a holiday-season Sunday, so book it the morning sales open. G7 arrives at Hongqiao about 13:40, which the Shanghai stays are planned around.',
    tips:['Beijing South is on Metro Lines 4 and 14. Allow about an hour from the old city on a Sunday morning.','Trains to "Shanghai" (not Hongqiao) arrive at Shanghai station, closer to the Jing\'an and railway-station stays.'],
@@ -230,34 +231,34 @@ const LEGS = [
      ['G7','Beijing South','09:00','Shanghai Hongqiao','13:37',{'2nd':692,'1st':1107,'business':2420},'The plan'],
      ['G9','Beijing South','10:00','Shanghai Hongqiao','14:35',{'2nd':692,'1st':1107,'business':2420}],
      ['G11','Beijing South','10:03','Shanghai Hongqiao','14:39',{'2nd':661,'1st':1058,'business':2315}]]},
-  {id:'sh-sz', date:'2026-12-30', opens:'2026-12-16', who:'three',
+  {id:'sh-sz', date:'2026-12-30', opens:'2026-12-16', release:'14:30', releaseAt:'Shanghai station (Hongqiao opens earlier, at 13:30)', who:'three',
    from:['Shanghai','上海'], to:['Suzhou','苏州'], pick:'G7088', cls:'2nd',
    why:'Trains run every few minutes, so there\'s little risk. Pick a time that suits your hotel checkout; the Suzhou stays expect you about 11:00.',
    tips:['Leave from whichever station is nearer your Shanghai stay: Shanghai station (Lines 1, 3, 4) or Hongqiao (Lines 2, 10, 17).','Suzhou station is just north of the old town; Suzhou North is further out. Prefer trains to "Suzhou".','Business class on these short G trains is about CNY 134–138 each.'],
    trains:[
-     ['G7088','Shanghai','10:05','Suzhou','10:30',{'2nd':39}],
+     ['G7088','Shanghai','10:05','Suzhou','10:30',{'2nd':39,'1st':63,'business':138},'The plan'],
      ['G7136','Shanghai Hongqiao','10:20','Suzhou','10:49',{'2nd':39}],
-     ['G3318','Shanghai Hongqiao','10:20','Suzhou North','10:43',{'2nd':40}],
-     ['D5666','Shanghai Hongqiao','10:25','Suzhou','10:54',{'2nd':37}]]},
-  {id:'sz-hq', date:'2027-01-02', opens:'2026-12-19', who:'three',
+     ['G3318','Shanghai Hongqiao','10:20','Suzhou North','10:43',{'2nd':40},'2nd class sold out on the test date'],
+     ['D5666','Shanghai Hongqiao','10:25','Suzhou','10:54',{'2nd':37},'2nd class sold out on the test date']]},
+  {id:'sz-hq', date:'2027-01-02', opens:'2026-12-19', release:'16:00', releaseAt:'Suzhou', who:'three',
    from:['Suzhou','苏州'], to:['Shanghai Hongqiao','上海虹桥'], pick:'G7389', cls:'2nd',
    why:'Gets all three of you to Hongqiao airport in good time for Casper\'s 13:00 flight to Chengdu and your 13:05 flight to Shenzhen, on a New Year holiday morning.',
    tips:['Hongqiao station is joined to Terminal 2. If Spring Airlines uses Terminal 1, add 15–20 minutes on Metro Line 10.','Aim to arrive by about 10:30.'],
    trains:[
-     ['G7389','Suzhou','09:08','Shanghai Hongqiao','09:43',{'2nd':39},'The plan'],
-     ['D5665','Suzhou','09:29','Shanghai Hongqiao','10:09',{'2nd':33}],
+     ['G7389','Suzhou','09:08','Shanghai Hongqiao','09:43',{'2nd':39,'1st':63,'business':138},'The plan'],
+     ['D5665','Suzhou','09:29','Shanghai Hongqiao','10:09',{'2nd':33},'2nd class sold out on the test date'],
      ['G7507','Suzhou North','09:39','Shanghai Hongqiao','10:09',{'2nd':37}],
      ['G3379','Suzhou','09:59','Shanghai Hongqiao','10:31',{'2nd':41}],
      ['G7147','Suzhou','10:24','Shanghai Hongqiao','10:50',{'2nd':46},'Cutting it fine'],
-     ['G7599','Suzhou North','10:25','Shanghai Hongqiao','10:48',{'2nd':38},'Cutting it fine']]},
-  {id:'ft-wk', date:'2027-01-02', opens:'2026-12-19', who:'two',
+     ['G7599','Suzhou North','10:25','Shanghai Hongqiao','10:48',{'2nd':38},'Cutting it fine; 2nd sold out on the test date']]},
+  {id:'ft-wk', date:'2027-01-02', opens:'2026-12-19', release:'09:00', releaseAt:'Shenzhen North (Futian isn\'t listed; expect a similar morning release)', who:'two',
    from:['Shenzhen Futian','深圳福田'], to:['Hong Kong West Kowloon','香港西九龙'], pick:'Futian', cls:'2nd', freq:true,
    why:'Your onward ticket out of China. Pick a train leaving about 17:30 or later: your flight lands at Shenzhen at 15:50, then it\'s about 40 minutes on Metro Line 11 to Futian.',
    flag:'Book on 19 Dec: you need this ticket before you check in at Gimpo on 23 Dec, and you must be in Hong Kong by midnight on 2 Jan.',
    tips:['Futian station is underground, beneath Futian metro station (Line 11 from the airport).','You clear Chinese exit and Hong Kong entry at West Kowloon when you arrive.','Trains run every 10–20 minutes from about 06:30 and take about 14 minutes.'],
    trains:[
-     ['Every 10–20 min','Shenzhen Futian','~17:30','Hong Kong West Kowloon','~17:44',{'2nd':68,'1st':109},'The plan','Futian'],
-     ['Every 10–20 min','Shenzhen North','~17:30','Hong Kong West Kowloon','~17:55',{'2nd':75,'1st':120},'If you\'re near Shenzhen North instead','North']]}
+     ['Every 10–20 min','Shenzhen Futian','17:45','Hong Kong West Kowloon','17:59',{'2nd':68,'1st':109},'The plan, e.g. G5813','Futian'],
+     ['Every 10–20 min','Shenzhen North','17:54','Hong Kong West Kowloon','18:12',{'2nd':75,'1st':120,'business':226},'E.g. G381, if you\'re near Shenzhen North','North']]}
 ];
 const CLS = {'2nd':'Second','1st':'First','business':'Business'};
 const ZH = {'Beijing South':'北京南','Shanghai Hongqiao':'上海虹桥','Shanghai':'上海站','Suzhou':'苏州站','Suzhou North':'苏州北',
@@ -276,6 +277,8 @@ const daysUntil = iso => Math.round((Date.parse(iso + 'T00:00:00Z') - Date.parse
 const mins = t => { const m = String(t).match(/(\d+):(\d+)/); return m ? +m[1] * 60 + +m[2] : null; };
 const dur = (a, b) => { const x = mins(a), y = mins(b); if (x == null || y == null) return ''; const d = (y - x + 1440) % 1440; return `${Math.floor(d / 60) ? Math.floor(d / 60) + 'h ' : ''}${String(d % 60).padStart(2, '0')}m`; };
 const trainKey = t => t[7] || t[0];
+const nzTime = (iso, hhmm) => new Intl.DateTimeFormat('en-NZ', {timeZone:'Pacific/Auckland', hour:'numeric', minute:'2-digit', hour12:true})
+  .format(new Date(`${iso}T${hhmm}:00+08:00`)).replace(' ', '').toLowerCase();
 
 let party = store.get('party', 'three');
 let S = store.get('legs', {}); // {legId: {pick, cls, booked, ref}}
@@ -290,8 +293,8 @@ function chosen(L){
 function status(L){
   const d = daysUntil(L.opens);
   if (st(L).booked) return ['booked', 'Booked'];
-  if (d > 0) return ['wait', `Opens ${fmt(L.opens)} · in ${d} day${d === 1 ? '' : 's'}`];
-  if (d === 0) return ['now', 'On sale from today'];
+  if (d > 0) return ['wait', `Opens ${fmt(L.opens)} ${L.release ? nzTime(L.opens, L.release) + ' NZ' : ''} · in ${d} day${d === 1 ? '' : 's'}`];
+  if (d === 0) return ['now', L.release ? `On sale today from ${nzTime(L.opens, L.release)} NZ` : 'On sale from today'];
   return ['now', `On sale since ${fmt(L.opens)}`];
 }
 
@@ -299,10 +302,11 @@ function ics(L){
   const c = chosen(L), d = L.opens.replace(/-/g, ''), nx = new Date(Date.parse(L.opens + 'T00:00:00Z') + 864e5).toISOString().slice(0, 10).replace(/-/g, '');
   const txt = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//asia-trip//trains//EN','BEGIN:VEVENT',
     `UID:${L.id}-${d}@asia-trip`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
-    `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${nx}`,
+    ...(L.release ? (() => { const t0 = new Date(`${L.opens}T${L.release}:00+08:00`), z = x => x.toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+        return [`DTSTART:${z(new Date(t0 - 10 * 6e4))}`, `DTEND:${z(new Date(+t0 + 20 * 6e4))}`]; })() : [`DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${nx}`]),
     `SUMMARY:Book train: ${L.from[0]} to ${L.to[0]} (${c.t[0]}\\, ${fmt(L.date)})`,
-    `DESCRIPTION:Tickets for ${fmt(L.date)} go on sale today in the 12306 app. Release time is shown in the app.`,
-    'BEGIN:VALARM','TRIGGER:PT9H','ACTION:DISPLAY','DESCRIPTION:Book the train today','END:VALARM',
+    `DESCRIPTION:Tickets for ${fmt(L.date)} go on sale ${L.release ? 'at ' + L.release + ' China time' : 'today'} in the 12306 app.`,
+    'BEGIN:VALARM', L.release ? 'TRIGGER:-PT30M' : 'TRIGGER:PT9H', 'ACTION:DISPLAY', 'DESCRIPTION:Train tickets go on sale soon', 'END:VALARM',
     'END:VEVENT','END:VCALENDAR'].join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([txt], {type:'text/calendar'}));
@@ -330,6 +334,7 @@ function legHtml(L, i){
       <div class="stn r"><div class="t">${esc(t[4])}</div><div class="n">${esc(t[3])}<small lang="zh">${esc(ZH[t[3]] || '')}</small></div></div>
     </div>
     <p class="why">${esc(L.why)}</p>
+    ${L.release ? `<p class="why"><b>Sales open ${fmt(L.opens)} at ${L.release} China time (${nzTime(L.opens, L.release)} in NZ)</b>, the release time for ${esc(L.releaseAt)}.</p>` : ''}
     ${L.flag ? `<div class="flag">${esc(L.flag)}</div>` : ''}
     <div class="pricerow">
       <div class="price"><span class="v num">≈${nz(pp * n)}</span><span class="k">${CLS[c.cls]} class for ${n === 3 ? 'all three' : 'you two'} · CNY ${c.cny} each (≈${nz(pp)})</span></div>
@@ -389,7 +394,7 @@ function render(){
   document.querySelectorAll('[data-ref]').forEach(inp => inp.onchange = () => save(LEGS.find(L => L.id === inp.dataset.ref), {ref:inp.value.trim()}));
 }
 document.querySelectorAll('#party button').forEach(b => b.onclick = () => { party = b.dataset.v; store.set('party', party); render(); });
-$('#fine').textContent = 'Fares are 12306 prices for the same weekday two to five weeks earlier, checked 15 Nov 2026, because your dates are not on sale yet. China now prices trains by day, so expect small differences, and a timetable change was pending, so train numbers and times may shift: pick the nearest equivalent when sales open. NZD at 1 NZD = CNY 3.6867 (15 Nov), before card fees. Ticks, choices and references are saved in this browser only.';
+$('#fine').textContent = 'Re-checked 29 Nov 2026 on 12306 using the nearest same-weekday dates on sale (13, 9 and 12 Dec), because your dates are not on sale yet: every planned train runs at the same times and fares as on 15 Nov. China prices trains by day, so expect small differences, and train numbers can still change when your dates open: pick the nearest equivalent. "Sold out on the test date" shows how busy a train already was on that test date. NZD at 1 NZD = CNY 3.6328 (29 Nov), before card fees. Ticks, choices and references are saved in this browser only.';
 render();
 </script>
 </body>

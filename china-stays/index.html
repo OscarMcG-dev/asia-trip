@@ -109,7 +109,7 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .cityline{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--muted)}
 .cityline span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--muted);margin-right:6px;vertical-align:middle}
 .toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.toolbar #editbtn{margin-left:auto}
+.toolbar #swipebtn{margin-left:auto;text-decoration:none;color:inherit}
 .btn svg{width:15px;height:15px}
 .badge{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 11px/1 var(--mono)}
 #fbtn[aria-expanded="true"]{background:var(--raised);border-color:color-mix(in srgb,var(--ink) 40%,var(--line))}
@@ -439,6 +439,7 @@ table.ed thead th.c-num{text-align:right}
           <div class="toolbar">
             <button class="btn" id="fbtn" aria-expanded="false" aria-controls="fpanel"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>Filters <span class="badge" id="fcount" hidden></span></button>
             <div class="seg" id="f-sort" aria-label="Sort by"></div>
+            <a class="btn" id="swipebtn" href="swipe/">Swipe to triage</a>
             <button class="btn" id="editbtn" aria-pressed="false">Edit list</button>
           </div>
           <div class="fpanel" id="fpanel" hidden>
@@ -1104,7 +1105,7 @@ fetch(window.CS_VIEW?.data || 'data.json').then(r => r.json()).then(d => {
   if (!D.cities.some(c => c.key === state.city)) state.city = D.cities[0].key;
   if (VIEW){
     const t = window.CS_VIEW?.title || 'Our China shortlist';
-    $('.brand h1').textContent = t; document.title = t;
+    $('.brand h1').textContent = t; document.title = t; $('#swipebtn').hidden = true;
     if (!D.properties.some(p => p.city_key === state.city && inList(p))) state.city = (D.properties.find(inList) || D.properties[0]).city_key;
   }
   $('#editbtn').onclick = () => openEditor(true);
