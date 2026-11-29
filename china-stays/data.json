@@ -28,7 +28,7 @@
    ],
    "zoom": 12,
    "arrive": "Fly into Capital T3 about 16:30 on 23 Dec",
-   "leave": "Train from Beijing South about 08:30 on 27 Dec",
+   "leave": "Train G7 from Beijing South at 09:00 on 27 Dec",
    "hubs": [
     {
      "name": "Capital Airport T3",
@@ -44,7 +44,7 @@
     },
     {
      "name": "Beijing South station",
-     "note": "Leave ~08:30, 27 Dec",
+     "note": "G7 leaves 09:00, 27 Dec",
      "lat": 39.8652,
      "lng": 116.3786
     }
@@ -61,8 +61,8 @@
     121.46
    ],
    "zoom": 12,
-   "arrive": "Train into Hongqiao about 13:40 on 27 Dec",
-   "leave": "Train to Suzhou on 30 Dec",
+   "arrive": "Train G7 into Hongqiao at 13:37 on 27 Dec",
+   "leave": "Train G7088 from Shanghai station at 10:05 on 30 Dec",
    "hubs": [
     {
      "name": "Hongqiao station",
@@ -89,8 +89,8 @@
     120.62
    ],
    "zoom": 13,
-   "arrive": "Train into Suzhou station about 11:00 on 30 Dec",
-   "leave": "Train to Hongqiao about 09:00 on 2 Jan",
+   "arrive": "Train G7088 into Suzhou at 10:30 on 30 Dec",
+   "leave": "Train G7389 from Suzhou at 09:08 on 2 Jan",
    "hubs": [
     {
      "name": "Suzhou station",
