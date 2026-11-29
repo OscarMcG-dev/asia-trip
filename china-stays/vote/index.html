@@ -233,6 +233,8 @@ const nz = v => v == null || isNaN(v) ? '–' : '$' + Math.round(v).toLocaleStri
 const PEOPLE = {casper:'Casper', ina:'Ina'};
 const FOR_KEY = (new URLSearchParams(location.search).get('for') || '').toLowerCase();
 const FOR = PEOPLE[FOR_KEY] || '';
+try{ if (FOR) localStorage.setItem('vote.device', FOR_KEY); }catch{}
+const DEVICE = (() => { try{ return localStorage.getItem('vote.device') || ''; }catch{ return ''; } })();
 const pk = k => 'vote.' + (FOR && k !== 'inbox' ? FOR_KEY + '.' : '') + k;
 const store = { get(k,d){ try{ const v = localStorage.getItem(pk(k)); return v == null ? d : JSON.parse(v); }catch{ return d; } },
                 set(k,v){ try{ localStorage.setItem(pk(k), JSON.stringify(v)); }catch{} } };
@@ -280,6 +282,11 @@ if (FOR) me.name = FOR;
 const saveMe = () => store.set('me', me);
 const nightsOf = p => D.cities.find(c => c.key === p.city_key).nights;
 const cityList = k => IDS.filter(id => P[id].city_key === k);
+/* inbox is shared on this device (not per person): name -> {d, v, t} from opened links */
+let inbox = (() => { try{ return JSON.parse(localStorage.getItem('vote.inbox')) || {}; }catch{ return {}; } })();
+const removedBy = id => Object.keys(inbox).filter(n => n !== me.name && inbox[n].v?.[id] === 'x');
+const pool = k => cityList(k).filter(id => !removedBy(id).length);
+const gone = k => cityList(k).filter(id => removedBy(id).length);
 const ratingNum = p => parseFloat(String(p.rating||'').match(/[\d.]+/)?.[0] || 0) * (/\/\s*5\b/.test(String(p.rating)) ? 2 : 1);
 const yesText = s => s && !/^(no|not|none)\b/i.test(String(s).trim());
 
@@ -334,13 +341,12 @@ function renderWelcome(){
 }
 
 function buildDeck(k){
-  city = k || store.get('city', null) || D.cities.find(c => cityList(c.key).some(id => !me.v[id]))?.key || D.cities[0].key;
+  city = k || store.get('city', null) || D.cities.find(c => pool(c.key).some(id => !me.v[id]))?.key || D.cities[0].key;
   store.set('city', city);
-  deck = cityList(city).filter(id => !me.v[id]);
-  if (!deck.length) deck = [...cityList(city)];
+  deck = pool(city).filter(id => !me.v[id]);
   photoIdx = 0;
 }
-function cityProgress(k){ const ids = cityList(k), c = {l:0, y:0, x:0}; ids.forEach(id => me.v[id] && c[me.v[id]]++); return {n:ids.length, ...c, done:c.l + c.y + c.x}; }
+function cityProgress(k){ const ids = pool(k), c = {l:0, y:0, x:0}; ids.forEach(id => me.v[id] && c[me.v[id]]++); return {n:ids.length, ...c, done:c.l + c.y + c.x}; }
 
 function renderSwipe(){
   $('#app').innerHTML = `<div class="swipe">
@@ -383,13 +389,13 @@ function renderStage(){
   const st = $('#stage'), ps = deck.map(id => P[id]);
   const g = cityProgress(city); $('#left').textContent = deck.length ? `${deck.length} left in ${D.cities.find(c => c.key === city).name}` : '';
   if (!ps.length){
-    const next = D.cities.find(c => cityList(c.key).some(id => !me.v[id]));
+    const next = D.cities.find(c => pool(c.key).some(id => !me.v[id]));
     st.innerHTML = `<section class="panel" style="position:absolute;inset:4px 0 8px;border-radius:22px;box-shadow:var(--shadow);align-content:start;animation:none">
       <h3>${esc(D.cities.find(c => c.key === city).name)} done</h3>
-      ${next ? `<button class="btn primary big" id="nx">Next: ${esc(next.name)} →</button>` : `<button class="btn primary big" id="nx">Send to Oscar →</button>`}
+      ${next ? `<button class="btn primary big" id="nx">Next: ${esc(next.name)} →</button>` : `<button class="btn primary big" id="nx">Send to the group →</button>`}
       <button class="btn" id="again">Go through ${esc(D.cities.find(c => c.key === city).name)} again</button></section>`;
     $('#nx').onclick = () => { if (next){ buildDeck(next.key); hist = []; renderSwipe(); } else show('summary'); };
-    $('#again').onclick = () => { deck = [...cityList(city)]; photoIdx = 0; renderStage(); };
+    $('#again').onclick = () => { deck = [...pool(city)]; photoIdx = 0; renderStage(); };
   } else {
     st.innerHTML = (ps[1] ? cardHtml(ps[1], true) : '') + cardHtml(ps[0]);
     bindCard(st.querySelector('.card:not(.back)'));
@@ -524,7 +530,7 @@ async function resultsLink(){
 function summaryText(){
   const lines = [`${me.name}'s picks for the China stays`];
   D.cities.forEach(c => {
-    const ids = cityList(c.key); if (!ids.length) return;
+    const ids = pool(c.key); if (!ids.length) return;
     lines.push('', c.name.toUpperCase());
     const order = {l:0, y:1, x:2, undefined:3};
     [...ids].sort((a, b) => order[me.v[a]] - order[me.v[b]]).forEach(id => {
@@ -536,19 +542,20 @@ function summaryText(){
 }
 
 function renderSummary(){
-  const done = IDS.filter(id => me.v[id]).length;
+  const all = D.cities.flatMap(c => pool(c.key)), done = all.filter(id => me.v[id]).length;
   $('#app').innerHTML = `<div class="page sum">
     <a href="#" id="back">← Swipe</a>
     <h1>${esc(me.name)}</h1>
-    <p class="lead">${done} of ${IDS.length} answered</p>
+    <p class="lead">${done} of ${all.length} answered</p>
     <div class="sendbox">
       <div class="row">
-        <button class="btn primary big" id="send">${I.share} Send to Oscar</button>
+        <button class="btn primary big" id="send">${I.share} Send to the group</button>
         <button class="btn" id="copy">${I.copy} Copy instead</button>
       </div>
       <pre id="preview">${esc(summaryText())}</pre>
     </div>
-    ${D.cities.map(c => { const ids = cityList(c.key); return ids.length ? `<section class="cityblock"><h2>${esc(c.name)} <small>${esc(c.dates)}</small></h2>
+    ${D.cities.map(c => { const ids = pool(c.key), out = gone(c.key); return ids.length || out.length ? `<section class="cityblock"><h2>${esc(c.name)} <small>${esc(c.dates)}</small></h2>
+      ${out.map(id => `<div class="srow" style="opacity:.55"><img src="${esc(safeUrl(P[id].photos?.[0]?.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><div><div class="nm" style="text-decoration:line-through">${esc(P[id].name)}</div><div class="sub"><span class="vtag x">${I.no}${esc(removedBy(id).join(' & '))}</span></div></div><span></span></div>`).join('')}
       ${ids.map(id => { const p = P[id], pr = PRIV[p.privacy] || PRIV.shared; return `<div class="srow">
         <img src="${esc(safeUrl(p.photos?.[0]?.url))}" alt="" loading="lazy" referrerpolicy="no-referrer">
         <div><div class="nm">${esc(p.name)}</div><div class="sub">${vtag(me.v[id])}<span class="mini">${I[pr.icon]}${esc(pr.short)}</span><span class="num">${nz(p.per_night_nzd)}/night</span></div></div>
@@ -567,43 +574,43 @@ function renderSummary(){
   $('#copy').onclick = async () => copyOut(summaryText() + '\n\n' + await resultsLink());
 }
 function copyOut(txt){
-  navigator.clipboard.writeText(txt).then(() => toast('Copied. Paste it into a message to Oscar.'), () => {
+  navigator.clipboard.writeText(txt).then(() => toast('Copied'), () => {
     $('#preview').textContent = txt; const r = document.createRange(); r.selectNodeContents($('#preview')); getSelection().removeAllRanges(); getSelection().addRange(r);
     toast('Select all and copy the text above');
   });
 }
 
 /* ---------- Oscar's combined results ---------- */
-let inbox = store.get('inbox', {}); // name -> {d, v, t}
 async function addResult(s){
   const o = await unpack(s); if (!o?.n) throw new Error('No name in that link');
-  inbox[o.n] = {d:o.d, v:o.v || {}, t:o.t || {}}; store.set('inbox', inbox); return o.n;
+  inbox[o.n] = {d:o.d, v:o.v || {}, t:o.t || {}}; try{ localStorage.setItem('vote.inbox', JSON.stringify(inbox)); }catch{} return o.n;
 }
 function renderResults(){
   const people = Object.keys(inbox);
   const SC = {l:2, y:1, x:-1};
   const score = id => people.reduce((a, n) => a + (SC[inbox[n].v[id]] || 0), 0);
+  const outAny = id => people.some(n => inbox[n].v[id] === 'x') ? 1 : 0;
   $('#app').innerHTML = `<div class="page sum">
     <span class="muted">Combined answers</span>
     <h1>What everyone thinks</h1>
-    <div class="people">${people.length ? people.map(n => `<span class="person">${esc(n)} <span class="muted" style="font-weight:400;font-size:12px">${esc(inbox[n].d || '')}</span><button data-rm="${esc(n)}" aria-label="Remove ${esc(n)}'s answers">×</button></span>`).join('') : '<span class="muted">No answers yet. Open a link someone sent you, or paste it below.</span>'}</div>
-    <div class="pastebox"><input id="paste" placeholder="Paste a link Casper or Ina sent" aria-label="Paste a results link"><button class="btn" id="add">Add</button></div>
-    <p class="muted" style="font-size:12.5px">Saved in this browser. Score: love 2, happy 1, not for me −1.</p>
+    <div class="people">${people.length ? people.map(n => `<span class="person">${esc(n)} <span class="muted" style="font-weight:400;font-size:12px">${esc(inbox[n].d || '')}</span><button data-rm="${esc(n)}" aria-label="Remove ${esc(n)}'s answers">×</button></span>`).join('') : ''}</div>
+    <div class="pastebox"><input id="paste" placeholder="Paste a link" aria-label="Paste a results link"><button class="btn" id="add">Add</button></div>
+
     ${people.length ? D.cities.map(c => { const ids = cityList(c.key); return ids.length ? `<section class="cityblock"><h2>${esc(c.name)} <small>${esc(c.dates)}</small></h2>
-      ${[...ids].sort((a, b) => score(b) - score(a)).map(id => { const p = P[id], pr = PRIV[p.privacy] || PRIV.shared; return `<div class="rrow">
+      ${[...ids].sort((a, b) => (outAny(a) - outAny(b)) || (score(b) - score(a))).map(id => { const p = P[id], pr = PRIV[p.privacy] || PRIV.shared; return `<div class="rrow" ${outAny(id) ? 'style="opacity:.5"' : ''}>
         <img src="${esc(safeUrl(p.photos?.[0]?.url))}" alt="" loading="lazy" referrerpolicy="no-referrer">
         <div><span class="nm">${esc(p.name)}</span><span class="score" title="Score">${score(id) > 0 ? '+' : ''}${score(id)}</span>
           <div class="sub muted" style="font-size:12.5px;display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="mini" style="display:inline-flex;gap:4px;align-items:center">${I[pr.icon].replace('<svg', '<svg width="13" height="13"')}${esc(pr.short)}</span><span class="num">${nz(p.per_night_nzd)}/night</span><a href="../#${esc(p.city_key)}--${esc(id)}" target="_blank" rel="noopener">Open ↗</a></div></div>
         <div class="votes">${people.map(n => `<div class="v"><span class="who">${esc(n)}</span>${vtag(inbox[n].v[id])}${inbox[n].t[id] ? `<span class="nt">“${esc(inbox[n].t[id])}”</span>` : ''}</div>`).join('')}</div></div>`; }).join('')}</section>` : ''; }).join('') : ''}
-    <p style="margin-top:24px"><a href="#" id="me">Swipe through them yourself →</a></p>
+
   </div>`;
-  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { delete inbox[b.dataset.rm]; store.set('inbox', inbox); renderResults(); });
+  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { delete inbox[b.dataset.rm]; try{ localStorage.setItem('vote.inbox', JSON.stringify(inbox)); }catch{} renderResults(); });
   $('#add').onclick = async () => {
     const m = $('#paste').value.match(/#r=([A-Za-z0-9_-]+)/);
     if (!m){ toast('That doesn’t look like a results link'); return; }
     try{ const n = await addResult(m[1]); toast(`Added ${n}'s answers`); renderResults(); }catch(e){ toast('Couldn’t read that link'); }
   };
-  $('#me').onclick = e => { e.preventDefault(); show(me.name ? 'summary' : 'welcome'); };
+
 }
 
 /* ---------- keys ---------- */
@@ -629,10 +636,14 @@ fetch('../data.json').then(r => r.json()).then(async d => {
   IDS.sort((a, b) => cityOrder.indexOf(P[a].city_key) - cityOrder.indexOf(P[b].city_key));
   const m = location.hash.match(/^#r=([A-Za-z0-9_-]+)/);
   if (m){
-    try{ const n = await addResult(m[1]); history.replaceState(null, '', location.pathname + location.search + '#results'); toast(`Added ${n}'s answers`); }
-    catch{ toast('Couldn’t read that results link'); }
+    let n = null;
+    try{ n = await addResult(m[1]); }catch{ toast('Couldn’t read that link'); }
+    if (n && DEVICE && !FOR && PEOPLE[DEVICE] !== n){ location.replace(`${location.pathname}?for=${DEVICE}&synced=${encodeURIComponent(n)}`); return; }
+    history.replaceState(null, '', location.pathname + location.search + '#results'); if (n) toast(`Added ${n}'s answers`);
     return show('results');
   }
+  const synced = new URLSearchParams(location.search).get('synced');
+  if (synced){ history.replaceState(null, '', `${location.pathname}?for=${FOR_KEY}`); setTimeout(() => toast(`Synced with ${synced}`), 300); }
   addEventListener('hashchange', async () => {
     const r = location.hash.match(/^#r=([A-Za-z0-9_-]+)/);
     if (r){ try{ const n = await addResult(r[1]); toast(`Added ${n}'s answers`); }catch{ toast('Couldn’t read that results link'); }
