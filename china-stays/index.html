@@ -124,6 +124,23 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .card:hover,.card.hover{border-color:color-mix(in srgb,var(--ink) 35%,var(--line));box-shadow:var(--shadow)}
 .card:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
 .card img{width:118px;height:100%;min-height:128px;object-fit:cover;display:block;background:var(--raised)}
+.cardwrap{position:relative;display:grid}
+.cardwrap.out .card{opacity:.42;filter:grayscale(.85)}
+.cardwrap.out .card:hover{opacity:.7}
+.tagbtn{all:unset;cursor:pointer;position:absolute;top:8px;left:8px;z-index:2;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;
+  background:rgba(12,17,22,.72);color:#fff;backdrop-filter:blur(4px);white-space:nowrap}
+.tagbtn:hover{background:rgba(12,17,22,.9)}
+.tagbtn:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.tagbtn.t-out{background:var(--cinnabar);color:#fff}
+.tagbtn.t-in{background:var(--jade);color:#fff}
+.dtop .tagbtn{position:static}
+.listtools{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.editbar{display:grid;gap:9px;padding:11px 12px;border:1px dashed color-mix(in srgb,var(--ink) 30%,var(--line));border-radius:12px;background:var(--raised);font-size:13px}
+.editbar .row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.editbar .note{color:var(--muted)}
+.editbar .chk{display:inline-flex;gap:6px;align-items:center;cursor:pointer;color:var(--muted)}
+.btn[disabled]{opacity:.45;cursor:default}
+.btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .cbody{padding:11px 12px 11px 13px;display:grid;gap:5px;min-width:0;align-content:start}
 .cname{font-weight:600;font-size:15px;line-height:1.25}
 .chips{display:flex;flex-wrap:wrap;gap:4px}
@@ -302,7 +319,8 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
             <div class="seg" id="f-priv" aria-label="Privacy"></div>
             <div class="seg" id="f-sort" aria-label="Sort"></div>
           </div>
-          <div class="count" id="count"></div>
+          <div class="listtools"><div class="count" id="count"></div><button class="btn" id="editbtn" aria-pressed="false">Edit list</button></div>
+          <div class="editbar" id="editbar" hidden></div>
         </div>
         <div class="list" id="list"></div>
       </div>
@@ -371,9 +389,66 @@ function privPrice(p){
 }
 function privChip(p){ const v = PRIV[p.privacy]; return v && v.r > 1 ? `<span class="chip priv p${v.r}">${DOOR}${esc(v.s)}</span>` : ''; }
 
+/* ---------- curation: tag stays out (remove mode) or in (keep mode); both lists are kept ---------- */
+const VIEW_IDS = (() => { const w = window.CS_VIEW?.ids; if (w) return w;
+  const q = new URLSearchParams(location.search).get('ids'); return q ? q.split(',').filter(Boolean) : null; })();
+const VIEW = !!VIEW_IDS;
+let cur = Object.assign({mode:'remove', removed:[], kept:[]}, store.get('cur', {}));
+let editing = false, hideOut = false;
+const saveCur = () => store.set('cur', cur);
+function inList(p){
+  if (VIEW) return VIEW_IDS.includes(p.id);
+  if (cur.mode === 'remove') return !cur.removed.includes(p.id);
+  return cur.kept.length ? cur.kept.includes(p.id) : true;
+}
+const listIds = () => D.properties.filter(inList).map(p => p.id);
+const tagArr = () => cur.mode === 'remove' ? cur.removed : cur.kept;
+function tagBtn(p){
+  const t = tagArr().includes(p.id);
+  const [cls, label] = cur.mode === 'remove' ? (t ? ['t-out','↺ Restore'] : ['','✕ Remove']) : (t ? ['t-in','✓ Kept'] : ['','＋ Keep']);
+  return `<button class="tagbtn ${cls}" data-tag="${esc(p.id)}" aria-pressed="${t}" aria-label="${esc(label.slice(2))}: ${esc(p.name)}">${label}</button>`;
+}
+function shortlistUrl(){ const u = new URL(location.href); u.search = '?ids=' + listIds().join(','); u.hash = state.city; return u.href; }
+function toggleTag(id){
+  const a = tagArr(), i = a.indexOf(id); if (i < 0) a.push(id); else a.splice(i, 1);
+  saveCur(); refresh();
+}
+function refresh(){
+  renderTop(); renderList(); renderMap(false);
+  const p = D.properties.find(x => x.id === state.sel), b = $('#detail .tagbtn');
+  if (p && b){ b.outerHTML = tagBtn(p); $('#detail .tagbtn').onclick = () => toggleTag(p.id); }
+}
+function renderEditbar(vis){
+  const eb = $('#editbar'), btn = $('#editbtn');
+  btn.hidden = VIEW; btn.textContent = editing ? 'Done' : 'Edit list'; btn.setAttribute('aria-pressed', editing); btn.classList.toggle('on', editing);
+  eb.hidden = !editing || VIEW;
+  if (eb.hidden) return;
+  const rm = cur.mode === 'remove', n = tagArr().length, nIn = listIds().length;
+  const toTag = vis.filter(p => !tagArr().includes(p.id));
+  eb.innerHTML = `
+    <div class="row"><div class="seg" id="f-mode"><button data-v="remove" aria-pressed="${rm}">Tag to remove</button><button data-v="keep" aria-pressed="${!rm}">Tag to keep</button></div>
+      <span class="note">${rm ? 'Everything is in unless you remove it.' : (cur.kept.length ? 'Only the stays you keep are in.' : 'Nothing kept yet, so everything is in.')}</span></div>
+    <div class="row">
+      <button class="btn" id="bulk" ${toTag.length ? '' : 'disabled'}>${rm ? 'Remove' : 'Keep'} all ${toTag.length} shown</button>
+      <button class="btn" id="clr" ${n ? '' : 'disabled'}>${rm ? `Restore all ${n} removed` : `Clear ${n} kept`}</button>
+      <label class="chk"><input type="checkbox" id="hideout" ${hideOut ? 'checked' : ''}> Hide what's out</label></div>
+    <div class="row"><span><b>${nIn}</b> of ${D.properties.length} stays in your list${!rm && cur.removed.length ? ` · ${cur.removed.length} removed in the other mode` : ''}${rm && cur.kept.length ? ` · ${cur.kept.length} kept in the other mode` : ''}</span></div>
+    <div class="row">
+      <a class="btn primary" href="${esc(shortlistUrl())}" target="_blank" rel="noopener">Open shortlist page ↗</a>
+      <button class="btn" id="copyurl">Copy shortlist link</button><span class="note" id="copied" aria-live="polite"></span></div>`;
+  $('#f-mode').onclick = e => { const b = e.target.closest('button'); if (b && b.dataset.v !== cur.mode){ cur.mode = b.dataset.v; saveCur(); refresh(); } };
+  $('#bulk').onclick = () => { toTag.forEach(p => tagArr().push(p.id)); saveCur(); refresh(); };
+  $('#clr').onclick = () => { tagArr().length = 0; saveCur(); refresh(); };
+  $('#hideout').onchange = e => { hideOut = e.target.checked; refresh(); };
+  $('#copyurl').onclick = () => {
+    const url = shortlistUrl(), msg = $('#copied');
+    navigator.clipboard.writeText(url).then(() => msg.textContent = 'Copied', () => { msg.textContent = url; });
+  };
+}
 function cityProps(){ return D.properties.filter(p => p.city_key === state.city); }
 function visible(){
   let ps = cityProps();
+  if (!(editing && !hideOut)) ps = ps.filter(inList);
   if (state.band !== 'all') ps = ps.filter(p => p.band === state.band);
   if (state.type !== 'all') ps = ps.filter(p => TYPE_GROUP(p.type) === state.type);
   if (state.priv === 'bed') ps = ps.filter(p => privRank(p) >= 2);
@@ -394,10 +469,10 @@ function photo(p, i=0){ return safeUrl(p.photos?.[i]?.url); }
 function renderTop(){
   $('#bench').innerHTML = `<span class="tick"></span>Seoul Airbnb <b>${nz(D.bench.per_night)}</b>/night for three (${nz(D.bench.total)} for ${D.bench.nights} nights)`;
   $('#tabs').innerHTML = D.cities.map(c => {
-    const n = D.properties.filter(p => p.city_key === c.key).length;
+    const n = D.properties.filter(p => p.city_key === c.key && inList(p)).length;
     return `<button class="tab" role="tab" data-city="${c.key}" aria-selected="${c.key===state.city}">
       <span class="t1">${esc(c.name)} <small lang="zh">${esc(c.local)}</small></span>
-      <span class="t2">${esc(c.dates)} · ${c.nights} nights · ${n} stays</span></button>`;
+      <span class="t2">${esc(c.dates)} · ${c.nights} nights · ${n} stay${n === 1 ? "" : "s"}</span></button>`;
   }).join('');
   $('#tabs').onclick = e => { const b = e.target.closest('.tab'); if (b) go({city:b.dataset.city, sel:null}); };
 }
@@ -416,7 +491,11 @@ function renderList(){
   seg($('#f-priv'), 'priv', [['all','Any privacy'],['bed','Own bedrooms'],['bath','Own bathrooms too']]);
   seg($('#f-sort'), 'sort', [['price','Price'],['rating','Rating']]);
   const ps = visible();
-  $('#count').textContent = `${ps.length} of ${cityProps().length} stays · prices per night for all three, taxes in`;
+  const inCity = cityProps().filter(inList).length, outCity = cityProps().length - inCity;
+  $('#count').textContent = editing
+    ? `${ps.length} shown · ${inCity} of ${cityProps().length} in your list · prices per night for all three`
+    : `${ps.length} of ${inCity} stay${inCity === 1 ? "" : "s"}${outCity && !VIEW ? ` (${outCity} removed)` : ''} · prices per night for all three, taxes in`;
+  renderEditbar(ps);
   if (!ps.length){ $('#list').innerHTML = `<div class="empty">No stays match these filters. Try “All” or “Any”.</div>`; return; }
   const groups = state.sort === 'price' && state.band === 'all'
     ? [['cheaper', `A bit cheaper than Seoul`, `$${cl}–${ch} a night`], ['match', 'About the same as Seoul', `$${ml}–${mh} a night`], ['stretch','Just over', `above $${mh}`], ['premium','4–5 star hotels, good value', 'priced against nearby 4–5 stars']]
@@ -427,6 +506,7 @@ function renderList(){
     return (band ? `<div class="bandhead"><span class="chip ${band}">${esc(BAND_LABEL[band])}</span><h2>${esc(title)}</h2><span class="range">${esc(range)}</span></div>` : '')
       + g.map(card).join('');
   }).join('');
+  $('#list').querySelectorAll('.tagbtn').forEach(b => b.onclick = e => { e.stopPropagation(); toggleTag(b.dataset.tag); });
   $('#list').querySelectorAll('.card').forEach(el => {
     el.onclick = () => go({sel: el.dataset.id});
     el.onmouseenter = () => hi(el.dataset.id, true);
@@ -435,7 +515,7 @@ function renderList(){
 }
 function card(p){
   const warn = p.foreigners_ok && p.foreigners_ok !== 'yes';
-  return `<button class="card" data-id="${esc(p.id)}" aria-label="${esc(p.name)}">
+  return `<div class="cardwrap ${inList(p) ? '' : 'out'}">${editing && !VIEW ? tagBtn(p) : ''}<button class="card" data-id="${esc(p.id)}" aria-label="${esc(p.name)}">
     <img src="${photo(p)}" alt="" loading="lazy" referrerpolicy="no-referrer">
     <div class="cbody">
       <div class="chips">
@@ -449,7 +529,7 @@ function card(p){
       <div class="cmeta">${p.rating ? `<span>★ ${esc(ratingText(p))}</span>` : ''}${nearestStation(p) ? `<span>${esc(nearestStation(p))}</span>` : ''}</div>
       ${privPrice(p)}
       ${meter(p)}
-    </div></button>`;
+    </div></button></div>`;
 }
 
 /* ---------- detail ---------- */
@@ -472,6 +552,7 @@ function renderDetail(){
   el.innerHTML = `
     <div class="dtop">
       <button class="btn" id="back" aria-label="Back to list">← All ${esc(D.cities.find(c=>c.key===cityK).name)} stays</button>
+      ${editing && !VIEW ? tagBtn(p) : ''}
       <div class="nav">
         <button class="btn" id="prev" ${prev?'':'disabled'} aria-label="Previous stay">‹</button>
         <button class="btn" id="next" ${next?'':'disabled'} aria-label="Next stay">›</button>
@@ -538,6 +619,7 @@ function renderDetail(){
   el.hidden = false; el.scrollTop = 0;
   if (matchMedia('(max-width:860px)').matches) window.scrollTo({top:0});
   $('#back').onclick = () => go({sel:null});
+  const dt = el.querySelector('.tagbtn'); if (dt) dt.onclick = () => toggleTag(p.id);
   if (prev) $('#prev').onclick = () => go({sel:prev.id});
   if (next) $('#next').onclick = () => go({sel:next.id});
   const gal = $('#gal');
@@ -645,7 +727,8 @@ function renderMap(fit = true){
   const sel = D.properties.find(p => p.id === state.sel);
   cityProps().forEach(p => {
     if (!p.lat || !p.lng) return;
-    const cls = [p.band, p.id===state.sel?'on':'', (!vis.has(p.id) || (sel && p.id!==sel.id))?'dim':''].join(' ');
+    if (!editing && !inList(p) && p.id !== state.sel) return;
+    const cls = [p.band, p.id===state.sel?'on':'', (!vis.has(p.id) || !inList(p) || (sel && p.id!==sel.id))?'dim':''].join(' ');
     const m = L.marker([p.lat,p.lng], {icon:divIcon(`<div class="pm ${cls}"><i></i>${nz(p.per_night_nzd)}</div>`), zIndexOffset: p.id===state.sel?1000:0, title:p.name, keyboard:true})
       .on('click', () => go({sel:p.id}))
       .on('mouseover', () => hi(p.id, true)).on('mouseout', () => hi(p.id, false))
@@ -669,7 +752,7 @@ function renderMap(fit = true){
   if (sel && pts.length > 1) map.flyToBounds(L.latLngBounds(pts).pad(0.15), {duration:.6, maxZoom:16});
   else if (sel) map.flyTo([sel.lat,sel.lng], 15, {duration:.6});
   else {
-    const all = cityProps().filter(p => p.lat).map(p => [p.lat,p.lng]);
+    const all = cityProps().filter(p => p.lat && (editing || inList(p))).map(p => [p.lat,p.lng]);
     if (all.length) map.fitBounds(L.latLngBounds(all).pad(0.12), {maxZoom:14}); else map.setView(c.center, c.zoom);
   }
 }
@@ -690,7 +773,7 @@ function go(patch){
 function fromHash(){
   const [c, id] = location.hash.slice(1).split('--');
   if (D.cities.some(x => x.key === c)) state.city = c;
-  state.sel = id && D.properties.some(p => p.id === id && p.city_key === state.city) ? id : null;
+  state.sel = id && D.properties.some(p => p.id === id && p.city_key === state.city && (!VIEW || inList(p))) ? id : null;
 }
 let lastCity = null;
 function render(){
@@ -699,9 +782,15 @@ function render(){
   if (lastCity !== state.city){ $('#pane').scrollTop = 0; lastCity = state.city; }
 }
 
-fetch('data.json').then(r => r.json()).then(d => {
+fetch(window.CS_VIEW?.data || 'data.json').then(r => r.json()).then(d => {
   D = d;
   if (!D.cities.some(c => c.key === state.city)) state.city = D.cities[0].key;
+  if (VIEW){
+    const t = window.CS_VIEW?.title || 'Our China shortlist';
+    $('.brand h1').textContent = t; document.title = t;
+    if (!D.properties.some(p => p.city_key === state.city && inList(p))) state.city = (D.properties.find(inList) || D.properties[0]).city_key;
+  }
+  $('#editbtn').onclick = () => { editing = !editing; refresh(); };
   fromHash(); renderTop(); initMap(); renderLegend(); render();
   addEventListener('hashchange', () => { fromHash(); render(); });
 }).catch(err => { $('#list').innerHTML = `<div class="empty">Couldn't load the stays data (${esc(err.message)}). Run build_china.py, then reload.</div>`; });
