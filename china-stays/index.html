@@ -108,7 +108,21 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .listhead{position:sticky;top:0;z-index:3;background:var(--bg);padding:14px 16px 10px;display:grid;gap:10px;border-bottom:1px solid var(--line)}
 .cityline{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--muted)}
 .cityline span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--muted);margin-right:6px;vertical-align:middle}
-.filters{display:flex;flex-wrap:wrap;gap:8px}
+.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.toolbar #editbtn{margin-left:auto}
+.btn svg{width:15px;height:15px}
+.badge{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 11px/1 var(--mono)}
+#fbtn[aria-expanded="true"]{background:var(--raised);border-color:color-mix(in srgb,var(--ink) 40%,var(--line))}
+.fpanel{display:grid;gap:12px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);animation:fadein .15s ease}
+.fgroup{display:grid;gap:6px}
+.fgroup .seg{flex-wrap:wrap;justify-self:start;border-radius:14px}
+.frow{display:flex;gap:8px;justify-content:flex-end;border-top:1px solid var(--line);padding-top:10px}
+.activechips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.achip{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:3px 6px 3px 10px;border-radius:999px;background:var(--raised);border:1px solid var(--line)}
+.achip span{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--line);font-size:12px;line-height:1}
+.achip:hover span{background:var(--cinnabar);color:#fff}
+.achip:focus-visible,.alink:focus-visible{outline:2px solid var(--indigo)}
+.alink{all:unset;cursor:pointer;font-size:12.5px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
 .seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:2px}
 .seg button{all:unset;cursor:pointer;padding:4px 11px;border-radius:999px;font-size:13px;color:var(--muted);white-space:nowrap}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
@@ -135,7 +149,20 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .tagbtn.t-in{background:var(--jade);color:#fff}
 .dtop .tagbtn{position:static}
 .listtools{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.editbar{display:grid;gap:9px;padding:11px 12px;border:1px dashed color-mix(in srgb,var(--ink) 30%,var(--line));border-radius:12px;background:var(--raised);font-size:13px}
+.editbar{position:sticky;bottom:0;z-index:4;display:grid;gap:8px;margin:0 12px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));
+  border:1px solid color-mix(in srgb,var(--ink) 25%,var(--line));border-bottom:0;border-radius:14px 14px 0 0;background:var(--surface);
+  box-shadow:0 -8px 24px rgba(0,0,0,.18);font-size:13px}
+.editbar .eb-n{margin-left:auto;color:var(--muted)} .editbar .eb-n b{color:var(--fg);font-family:var(--mono);font-weight:500}
+details.menu{position:relative}
+details.menu>summary{list-style:none;padding:6px 10px}
+details.menu>summary::-webkit-details-marker{display:none}
+details.menu>summary::after{display:none}
+.menupop{position:absolute;right:0;bottom:calc(100% + 8px);min-width:230px;display:grid;gap:2px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);z-index:10}
+.menupop>*{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:8px;font-size:13px;color:var(--fg)}
+.menupop>*:hover{background:var(--raised)}
+.menupop>*:focus-visible{outline:2px solid var(--indigo)}
+.menupop>[disabled]{opacity:.45;cursor:default}
+.menupop hr{all:unset;display:block;height:1px;background:var(--line);margin:3px 4px;padding:0;cursor:default}
 .editbar .row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
 .editbar .note{color:var(--muted)}
 .editbar .chk{display:inline-flex;gap:6px;align-items:center;cursor:pointer;color:var(--muted)}
@@ -178,6 +205,17 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .btn:focus-visible{outline:2px solid var(--indigo)}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .dtop .nav{margin-left:auto;display:flex;gap:6px}
+.dtop{flex-wrap:wrap}
+.secnav{flex-basis:100%;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:2px -4px -4px;padding:2px 4px 4px}
+.secnav::-webkit-scrollbar{display:none}
+.secnav button{all:unset;cursor:pointer;flex:none;font-size:12.5px;padding:4px 8px;border-radius:999px;color:var(--muted);white-space:nowrap}
+.secnav button:hover{color:var(--fg);background:var(--raised)}
+.secnav button[aria-current="true"]{color:var(--bg);background:var(--ink)}
+.secnav button:focus-visible{outline:2px solid var(--indigo)}
+.secnav .secall{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+details[data-sec]{scroll-margin-top:calc(var(--dtop-h,96px) + 8px)}
+details[open] .sbody{animation:fadein .18s ease}
+summary:hover{background:color-mix(in srgb,var(--raised) 70%,transparent);border-radius:12px}
 .gallery{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px;scrollbar-width:thin}
 .gallery button{all:unset;cursor:zoom-in;scroll-snap-align:start;border-radius:10px;overflow:hidden;position:relative;aspect-ratio:4/3;background:var(--raised);max-width:100%}
 .gallery button:focus-visible{outline:2px solid var(--indigo);outline-offset:-2px}
@@ -238,6 +276,11 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
 .c-sight{background:#b5452c} .c-food{background:#c07a12} .c-shop{background:#4f6475} .c-park{background:#2f8a4f} .c-nightlife{background:#6a46b8} .c-other{background:#4f6475}
 .legend{position:absolute;left:max(10px,env(safe-area-inset-left,0px));bottom:max(10px,env(safe-area-inset-bottom,0px));z-index:500;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 10px;box-shadow:var(--shadow);display:grid;gap:6px;font-size:12px}
 .legend label{display:flex;align-items:center;gap:7px;cursor:pointer}
+.lghead{all:unset;cursor:pointer;display:flex;align-items:center;gap:8px;font-weight:600;font-size:12px}
+.lghead:focus-visible{outline:2px solid var(--indigo)}
+.lghead .car{width:6px;height:6px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(-135deg);margin-left:auto;transition:transform .15s}
+.lghead[aria-expanded="false"] .car{transform:rotate(45deg)}
+.lgbody{display:grid;gap:6px}
 .legend .sw{width:12px;height:12px;display:inline-block}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--fg);box-shadow:var(--shadow)}
 .leaflet-popup-content{margin:9px 12px;font-size:13px}
@@ -313,16 +356,22 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
       <div id="listview">
         <div class="listhead">
           <div class="cityline" id="cityline"></div>
-          <div class="filters">
-            <div class="seg" id="f-band" aria-label="Price band"></div>
-            <div class="seg" id="f-type" aria-label="Type"></div>
-            <div class="seg" id="f-priv" aria-label="Privacy"></div>
-            <div class="seg" id="f-sort" aria-label="Sort"></div>
+          <div class="toolbar">
+            <button class="btn" id="fbtn" aria-expanded="false" aria-controls="fpanel"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 4h12M4.5 8h7M7 12h2"/></svg>Filters <span class="badge" id="fcount" hidden></span></button>
+            <div class="seg" id="f-sort" aria-label="Sort by"></div>
+            <button class="btn" id="editbtn" aria-pressed="false">Edit list</button>
           </div>
-          <div class="listtools"><div class="count" id="count"></div><button class="btn" id="editbtn" aria-pressed="false">Edit list</button></div>
-          <div class="editbar" id="editbar" hidden></div>
+          <div class="fpanel" id="fpanel" hidden>
+            <div class="fgroup"><span class="label">Price a night, all three</span><div class="seg" id="f-band" aria-label="Price band"></div></div>
+            <div class="fgroup"><span class="label">Kind of place</span><div class="seg" id="f-type" aria-label="Kind of place"></div></div>
+            <div class="fgroup"><span class="label">Privacy for Casper</span><div class="seg" id="f-priv" aria-label="Privacy"></div></div>
+            <div class="frow"><button class="btn" id="freset">Reset</button><button class="btn primary" id="fdone">Show stays</button></div>
+          </div>
+          <div class="activechips" id="active" hidden></div>
+          <div class="count" id="count"></div>
         </div>
         <div class="list" id="list"></div>
+        <div class="editbar" id="editbar" hidden></div>
       </div>
       <article class="detail" id="detail" hidden></article>
     </section>
@@ -426,24 +475,47 @@ function renderEditbar(vis){
   const rm = cur.mode === 'remove', n = tagArr().length, nIn = listIds().length;
   const toTag = vis.filter(p => !tagArr().includes(p.id));
   eb.innerHTML = `
-    <div class="row"><div class="seg" id="f-mode"><button data-v="remove" aria-pressed="${rm}">Tag to remove</button><button data-v="keep" aria-pressed="${!rm}">Tag to keep</button></div>
-      <span class="note">${rm ? 'Everything is in unless you remove it.' : (cur.kept.length ? 'Only the stays you keep are in.' : 'Nothing kept yet, so everything is in.')}</span></div>
+    <div class="row"><div class="seg" id="f-mode" aria-label="Tagging mode"><button data-v="remove" aria-pressed="${rm}">Tag to remove</button><button data-v="keep" aria-pressed="${!rm}">Tag to keep</button></div>
+      <span class="eb-n"><b>${nIn}</b> / ${D.properties.length} in your list</span></div>
     <div class="row">
       <button class="btn" id="bulk" ${toTag.length ? '' : 'disabled'}>${rm ? 'Remove' : 'Keep'} all ${toTag.length} shown</button>
-      <button class="btn" id="clr" ${n ? '' : 'disabled'}>${rm ? `Restore all ${n} removed` : `Clear ${n} kept`}</button>
-      <label class="chk"><input type="checkbox" id="hideout" ${hideOut ? 'checked' : ''}> Hide what's out</label></div>
-    <div class="row"><span><b>${nIn}</b> of ${D.properties.length} stays in your list${!rm && cur.removed.length ? ` · ${cur.removed.length} removed in the other mode` : ''}${rm && cur.kept.length ? ` · ${cur.kept.length} kept in the other mode` : ''}</span></div>
-    <div class="row">
-      <a class="btn primary" href="${esc(shortlistUrl())}" target="_blank" rel="noopener">Open shortlist page ↗</a>
-      <button class="btn" id="copyurl">Copy shortlist link</button><span class="note" id="copied" aria-live="polite"></span></div>`;
+      <a class="btn primary" href="${esc(shortlistUrl())}" target="_blank" rel="noopener">Open shortlist ↗</a>
+      <details class="menu"><summary class="btn" aria-label="More list actions">⋯ More</summary><div class="menupop" role="menu">
+        <label role="menuitemcheckbox"><input type="checkbox" id="hideout" ${hideOut ? 'checked' : ''}> Hide what's out</label>
+        <button id="copyurl" role="menuitem">Copy shortlist link</button>
+        <hr>
+        <button id="clr" role="menuitem" ${n ? '' : 'disabled'}>${rm ? `Restore all ${n} removed` : `Clear ${n} kept`}</button>
+      </div></details>
+      <span class="note" id="copied" aria-live="polite"></span></div>
+    <div class="note">${rm ? 'Everything is in unless you remove it.' : (cur.kept.length ? 'Only the stays you keep are in.' : 'Nothing kept yet, so everything is in.')}${!rm && cur.removed.length ? ` ${cur.removed.length} removed in the other mode are saved.` : ''}${rm && cur.kept.length ? ` ${cur.kept.length} kept in the other mode are saved.` : ''}</div>`;
   $('#f-mode').onclick = e => { const b = e.target.closest('button'); if (b && b.dataset.v !== cur.mode){ cur.mode = b.dataset.v; saveCur(); refresh(); } };
   $('#bulk').onclick = () => { toTag.forEach(p => tagArr().push(p.id)); saveCur(); refresh(); };
   $('#clr').onclick = () => { tagArr().length = 0; saveCur(); refresh(); };
   $('#hideout').onchange = e => { hideOut = e.target.checked; refresh(); };
   $('#copyurl').onclick = () => {
     const url = shortlistUrl(), msg = $('#copied');
-    navigator.clipboard.writeText(url).then(() => msg.textContent = 'Copied', () => { msg.textContent = url; });
+    navigator.clipboard.writeText(url).then(() => msg.textContent = 'Link copied', () => { msg.textContent = url; });
+    eb.querySelector('details.menu').open = false;
   };
+}
+const FILTERS = [['band', {cheaper:'Cheaper than Seoul', match:'Like Seoul', premium:'4–5 star'}],
+  ['type', {flat:'Apartments', hotel:'Hotels'}], ['priv', {bed:'Own bedrooms', bath:'Own bathrooms too'}]];
+function renderActive(ps){
+  const act = FILTERS.filter(([k]) => state[k] !== 'all');
+  $('#fcount').hidden = !act.length; $('#fcount').textContent = act.length;
+  const box = $('#active'); box.hidden = !act.length;
+  box.innerHTML = act.map(([k, m]) => `<button class="achip" data-k="${k}" aria-label="Remove filter: ${esc(m[state[k]] || state[k])}">${esc(m[state[k]] || state[k])}<span aria-hidden="true">×</span></button>`).join('')
+    + (act.length > 1 ? '<button class="alink" id="aclear">Clear all</button>' : '');
+  box.querySelectorAll('.achip').forEach(b => b.onclick = () => setFilters({[b.dataset.k]: 'all'}));
+  if ($('#aclear')) $('#aclear').onclick = () => setFilters({band:'all', type:'all', priv:'all'});
+  $('#fdone').textContent = `Show ${ps.length} stay${ps.length === 1 ? '' : 's'}`;
+  $('#freset').disabled = !act.length;
+}
+function setFilters(patch){ Object.entries(patch).forEach(([k, v]) => { state[k] = v; store.set(k, v); }); renderList(); renderMap(); }
+function toggleFilters(open){
+  const p = $('#fpanel'), b = $('#fbtn'); open = open ?? p.hidden;
+  p.hidden = !open; b.setAttribute('aria-expanded', open);
+  if (open) p.querySelector('[aria-pressed="true"]')?.focus(); else b.focus();
 }
 function cityProps(){ return D.properties.filter(p => p.city_key === state.city); }
 function visible(){
@@ -489,13 +561,14 @@ function renderList(){
   seg($('#f-band'), 'band', [['all','All'],['cheaper',`Cheaper`],['match','Like Seoul'],['premium','4–5 star']]);
   seg($('#f-type'), 'type', [['all','Any'],['flat','Apartments'],['hotel','Hotels']]);
   seg($('#f-priv'), 'priv', [['all','Any privacy'],['bed','Own bedrooms'],['bath','Own bathrooms too']]);
-  seg($('#f-sort'), 'sort', [['price','Price'],['rating','Rating']]);
+  seg($('#f-sort'), 'sort', [['price','Cheapest'],['rating','Best rated']]);
   const ps = visible();
   const inCity = cityProps().filter(inList).length, outCity = cityProps().length - inCity;
   $('#count').textContent = editing
     ? `${ps.length} shown · ${inCity} of ${cityProps().length} in your list · prices per night for all three`
     : `${ps.length} of ${inCity} stay${inCity === 1 ? "" : "s"}${outCity && !VIEW ? ` (${outCity} removed)` : ''} · prices per night for all three, taxes in`;
   renderEditbar(ps);
+  renderActive(ps);
   if (!ps.length){ $('#list').innerHTML = `<div class="empty">No stays match these filters. Try “All” or “Any”.</div>`; return; }
   const groups = state.sort === 'price' && state.band === 'all'
     ? [['cheaper', `A bit cheaper than Seoul`, `$${cl}–${ch} a night`], ['match', 'About the same as Seoul', `$${ml}–${mh} a night`], ['stretch','Just over', `above $${mh}`], ['premium','4–5 star hotels, good value', 'priced against nearby 4–5 stars']]
@@ -519,8 +592,8 @@ function card(p){
     <img src="${photo(p)}" alt="" loading="lazy" referrerpolicy="no-referrer">
     <div class="cbody">
       <div class="chips">
-        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : 'Top pick'}</span>` : ''}
-        ${p.round === 'privacy' ? '<span class="chip new">New</span>' : ''}
+        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : p.round === 'more' ? 'Best new find' : 'Top pick'}</span>` : ''}
+        ${p.round === 'more' ? '<span class="chip new">New</span>' : ''}
         <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>${p.stars ? `<span class="chip premium" title="${esc(p.stars_source||'')}">${esc(p.stars)}-star</span>` : ''}
         ${privChip(p)}
         ${warn ? '<span class="chip warn">Foreigners unconfirmed</span>' : ''}
@@ -533,6 +606,32 @@ function card(p){
 }
 
 /* ---------- detail ---------- */
+const SEC_LABEL = {rooms:'Rooms', transit:'Transit', nearby:'Nearby', guests:'Reviews', facts:'Facts', book:'Book'};
+let secs = store.get('secs', {rooms:true, transit:true, book:true}), secTrack = null;
+const secOpen = k => secs[k] ? 'open' : '';
+function wireSections(el){
+  const ds = [...el.querySelectorAll('details[data-sec]')], nav = el.querySelector('#secnav'), top = el.querySelector('.dtop');
+  nav.innerHTML = ds.map(d => `<button data-go="${d.dataset.sec}">${SEC_LABEL[d.dataset.sec]}</button>`).join('') + '<button class="secall" id="secall"></button>';
+  const allBtn = nav.querySelector('#secall');
+  const label = () => allBtn.textContent = ds.every(d => d.open) ? 'Close all' : 'Open all';
+  const setH = () => el.style.setProperty('--dtop-h', top.offsetHeight + 'px');
+  setH(); label();
+  ds.forEach(d => d.addEventListener('toggle', () => { secs[d.dataset.sec] = d.open; store.set('secs', secs); label(); }));
+  allBtn.onclick = () => { const open = !ds.every(d => d.open); ds.forEach(d => d.open = open); };
+  nav.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
+    const d = ds.find(x => x.dataset.sec === b.dataset.go); d.open = true; setH();
+    const dy = d.getBoundingClientRect().top - top.getBoundingClientRect().bottom - 8;
+    const behavior = matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
+    if (isPhone()) window.scrollBy({top: dy, behavior}); else el.scrollBy({top: dy, behavior});
+  });
+  secTrack = () => {
+    const line = top.getBoundingClientRect().bottom + 12; let cur = ds[0];
+    ds.forEach(d => { if (d.getBoundingClientRect().top <= line) cur = d; });
+    nav.querySelectorAll('[data-go]').forEach(b => b.setAttribute('aria-current', b.dataset.go === cur?.dataset.sec));
+  };
+  el.onscroll = () => secTrack?.(); secTrack();
+}
+addEventListener('scroll', () => { if (!$('#detail').hidden) secTrack?.(); }, {passive:true});
 function renderDetail(){
   const el = $('#detail');
   const p = D.properties.find(x => x.id === state.sel);
@@ -557,13 +656,14 @@ function renderDetail(){
         <button class="btn" id="prev" ${prev?'':'disabled'} aria-label="Previous stay">‹</button>
         <button class="btn" id="next" ${next?'':'disabled'} aria-label="Next stay">›</button>
       </div>
+      <nav class="secnav" id="secnav" aria-label="Sections"></nav>
     </div>
     <div class="galwrap"><span class="gcount" id="gcount">1 / ${(p.photos||[]).length}</span><div class="gallery" id="gal">${(p.photos||[]).map((ph,k) => `
       <button data-k="${k}" aria-label="Open photo ${k+1}: ${esc(ph.caption)}"><img src="${safeUrl(ph.url)}" alt="${esc(ph.caption)}" loading="${k<2?'eager':'lazy'}" referrerpolicy="no-referrer"><figcaption>${esc(ph.caption)}</figcaption></button>`).join('')}
     </div></div>
     <div class="dhead">
       <div class="chips">
-        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : 'Top pick'}</span>` : ''}
+        ${p.recommended ? `<span class="chip rec">${p.round === 'privacy' ? 'Top private pick' : p.round === 'premium' ? 'Best-value 4–5 star' : p.round === 'more' ? 'Best new find' : 'Top pick'}</span>` : ''}
         <span class="chip ${esc(p.band)}">${esc(BAND_LABEL[p.band] || p.band)}</span>
         <span class="chip">${esc(TYPE_LABEL[p.type] || p.type || 'Stay')}</span>${p.stars ? `<span class="chip premium" title="${esc(p.stars_source||'')}">${esc(p.stars)}-star</span>` : ''}
         ${privChip(p)}
@@ -581,13 +681,13 @@ function renderDetail(){
     ${p.privacy ? `<div class="privline">${DOOR}<div><b>${esc(PRIV[p.privacy]?.l || p.privacy)}</b>${esc(p.privacy_note || '')}</div></div>` : ''}
     <p class="vs">${diff <= 0 ? `<b>${nz(-diff)} a night less</b> than the Seoul Airbnb.` : `<b>${nz(diff)} a night more</b> than the Seoul Airbnb.`} ${p.cancel ? 'Cancellation: ' + esc(typeof p.cancel === 'string' ? p.cancel : (p.cancel.free_until || p.cancel.summary || '')) : ''}</p>
     <div class="sections">
-      <details open><summary>Rooms and beds <span class="hint">${esc(rooms.map(r => r.beds).filter(Boolean).join(' · '))}</span></summary>
+      <details data-sec="rooms" ${secOpen('rooms')}><summary>Rooms and beds <span class="hint">${esc(rooms.map(r => r.beds).filter(Boolean).join(' · '))}</span></summary>
         <div class="sbody">${rooms.map(r => `<div class="room">
           <div class="rt"><span>${esc(r.room)}</span><span class="num">${nz(r.total_nzd)}</span></div>
           <div class="muted">${esc([r.mode==='two_rooms'?'Two rooms':'One unit for three', r.beds, r.size_m2?r.size_m2+' m²':'', r.window?('Window: '+r.window):'', r.bathroom].filter(Boolean).join(' · '))}</div>
           ${r.extras ? `<div class="note">${esc(r.extras)}</div>` : ''}</div>`).join('') || '<p class="note">No room detail recorded.</p>'}</div>
       </details>
-      <details open><summary>Getting around <span class="hint">${esc(nearestStation(p))}</span></summary>
+      <details data-sec="transit" ${secOpen('transit')}><summary>Getting around <span class="hint">${esc(nearestStation(p))}</span></summary>
         <div class="sbody">
           ${(p.transit?.stations||[]).map(s => `<div class="stn">${(s.lines||[]).map(l => lineChip(cityK,l)).join('')}<b>${esc(s.name)}</b><span class="muted">${s.walk_min!=null?esc(s.walk_min)+' min walk':''}${s.note?' · '+esc(s.note):''}</span></div>`).join('')}
           <dl class="kv">
@@ -596,18 +696,18 @@ function renderDetail(){
           </dl>
         </div>
       </details>
-      <details><summary>What's nearby <span class="hint">${esc(cats.map(c => CAT_LABEL[c]||c).join(', '))}</span></summary>
+      <details data-sec="nearby" ${secOpen('nearby')}><summary>What's nearby <span class="hint">${esc(cats.map(c => CAT_LABEL[c]||c).join(', '))}</span></summary>
         <div class="sbody"><div class="near">${(p.nearby||[]).map((n,k) => `
           <button class="nearrow" data-k="${k}"><span class="ic c-${esc(ICONS[n.category]?n.category:'sight')}">${ICONS[n.category]||ICONS.sight}</span><span>${esc(n.name)}</span><span class="how">${esc(n.how||'')}</span></button>`).join('')}</div>
           <p class="note">Tap a place to find it on the map. Walk times are estimates.</p></div>
       </details>
-      ${(p.good?.length || p.watch?.length) ? `<details><summary>What guests say</summary>
+      ${(p.good?.length || p.watch?.length) ? `<details data-sec="guests" ${secOpen('guests')}><summary>What guests say</summary>
         <div class="sbody gw"><div class="g"><h4>Good</h4><ul>${(p.good||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
         <div class="w"><h4>Watch for</h4><ul>${(p.watch||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div></details>` : ''}
-      <details><summary>House facts</summary>
+      <details data-sec="facts" ${secOpen('facts')}><summary>House facts</summary>
         <div class="sbody"><dl class="kv">${Object.entries(facts).filter(([k,v])=>v!=null&&v!=='').map(([k,v]) => `<dt>${esc(FL[k]||k.replace(/_/g,' '))}</dt><dd>${esc(typeof v==='object'?JSON.stringify(v):v)}</dd>`).join('')}</dl></div>
       </details>
-      <details open><summary>Book <span class="hint">${esc((p.book||[]).map(b=>b.site).join(', '))}</span></summary>
+      <details data-sec="book" ${secOpen('book')}><summary>Book <span class="hint">${esc((p.book||[]).map(b=>b.site).join(', '))}</span></summary>
         <div class="sbody">
           <div class="books">${(p.book||[]).map((b,k) => `<a class="btn ${k===0?'primary':''}" href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener noreferrer">${esc(b.site)} ↗</a>`).join('')}</div>
           ${p.cancel ? `<p class="note">${esc(typeof p.cancel === 'string' ? p.cancel : Object.values(p.cancel).filter(v=>typeof v==='string').join(' · '))}</p>` : ''}
@@ -620,6 +720,7 @@ function renderDetail(){
   if (matchMedia('(max-width:860px)').matches) window.scrollTo({top:0});
   $('#back').onclick = () => go({sel:null});
   const dt = el.querySelector('.tagbtn'); if (dt) dt.onclick = () => toggleTag(p.id);
+  wireSections(el);
   if (prev) $('#prev').onclick = () => go({sel:prev.id});
   if (next) $('#next').onclick = () => go({sel:next.id});
   const gal = $('#gal');
@@ -694,6 +795,10 @@ function closeLb(){ $('#lb').hidden = true; if (stP && lbP === stP && !$('#stage
 document.addEventListener('keydown', e => {
   if (!$('#lb').hidden){ if (e.key==='Escape') closeLb(); if (e.key==='ArrowRight') stepLb(1); if (e.key==='ArrowLeft') stepLb(-1); return; }
   if (!$('#stage').hidden && !e.target.closest?.('input,textarea,select') && (e.key==='ArrowRight' || e.key==='ArrowLeft')){ e.preventDefault(); stepStage(e.key==='ArrowRight' ? 1 : -1); return; }
+  if (e.key === 'Escape'){
+    const m = document.querySelector('details.menu[open]'); if (m){ m.open = false; m.querySelector('summary').focus(); return; }
+    if (!$('#fpanel').hidden){ toggleFilters(false); return; }
+  }
   if (e.key === 'Escape' && state.sel) go({sel:null});
 });
 
@@ -712,10 +817,13 @@ function initMap(){
 }
 function renderLegend(){
   const s = state.show;
-  $('#legend').innerHTML = `
+  const open = store.get('lgOpen', !isPhone());
+  $('#legend').innerHTML = `<button class="lghead" id="lgbtn" aria-expanded="${open}">Map layers <span class="car" aria-hidden="true"></span></button>
+    <div class="lgbody" ${open ? '' : 'hidden'}>
     <label><input type="checkbox" id="lg-hubs" ${s.hubs?'checked':''}><span class="sw" style="background:var(--cinnabar);transform:rotate(45deg) scale(.8)"></span>Arrival and departure</label>
     <label><input type="checkbox" id="lg-stations" ${s.stations?'checked':''}><span class="sw" style="border:2px solid var(--ink);border-radius:50%"></span>Metro near the stay</label>
-    <label><input type="checkbox" id="lg-nearby" ${s.nearby?'checked':''}><span class="sw c-sight" style="border-radius:3px"></span>Places nearby</label>`;
+    <label><input type="checkbox" id="lg-nearby" ${s.nearby?'checked':''}><span class="sw c-sight" style="border-radius:3px"></span>Places nearby</label></div>`;
+  $('#lgbtn').onclick = () => { store.set('lgOpen', !open); renderLegend(); $('#lgbtn').focus(); };
   ['hubs','stations','nearby'].forEach(k => $('#lg-'+k).onchange = e => { state.show[k] = e.target.checked; store.set('show', state.show); renderMap(false); });
 }
 function renderMap(fit = true){
@@ -791,6 +899,10 @@ fetch(window.CS_VIEW?.data || 'data.json').then(r => r.json()).then(d => {
     if (!D.properties.some(p => p.city_key === state.city && inList(p))) state.city = (D.properties.find(inList) || D.properties[0]).city_key;
   }
   $('#editbtn').onclick = () => { editing = !editing; refresh(); };
+  $('#fbtn').onclick = () => toggleFilters();
+  $('#fdone').onclick = () => toggleFilters(false);
+  $('#freset').onclick = () => setFilters({band:'all', type:'all', priv:'all'});
+  document.addEventListener('click', e => document.querySelectorAll('details.menu[open]').forEach(m => { if (!m.contains(e.target)) m.open = false; }));
   fromHash(); renderTop(); initMap(); renderLegend(); render();
   addEventListener('hashchange', () => { fromHash(); render(); });
 }).catch(err => { $('#list').innerHTML = `<div class="empty">Couldn't load the stays data (${esc(err.message)}). Run build_china.py, then reload.</div>`; });
