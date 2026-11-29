@@ -288,6 +288,86 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
 .leaflet-control-attribution{background:color-mix(in srgb,var(--surface) 80%,transparent)!important;color:var(--muted)!important}
 .leaflet-control-attribution a{color:var(--muted)!important}
 
+/* ---------- shortlist editor (full screen, compact rows) ---------- */
+body.ed-on{overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.editor{position:fixed;inset:0;z-index:1500;background:var(--bg);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.ed-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;background:var(--surface);border-bottom:1px solid var(--line);
+  padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
+.ed-bar h2{font-size:19px;font-weight:700;margin-right:6px}
+.ed-bar .spacer{flex:1}
+.ed-bar input[type=search]{font:inherit;font-size:13.5px;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 12px;width:210px;max-width:100%}
+.ed-bar input[type=search]:focus-visible{outline:2px solid var(--indigo);outline-offset:1px}
+.ed-help{flex-basis:100%;font-size:12.5px;color:var(--muted);margin:0}
+.ed-help kbd{font:500 11px var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px;background:var(--raised)}
+.ed-wrap{overflow:auto;min-height:0;padding:0 max(16px,env(safe-area-inset-right,0px)) 16px max(16px,env(safe-area-inset-left,0px))}
+table.ed{width:100%;border-collapse:separate;border-spacing:0;font-size:13.5px}
+table.ed thead th{position:sticky;top:0;z-index:2;background:var(--bg);text-align:left;font-weight:600;font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:12px 8px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+table.ed thead th button{all:unset;cursor:pointer;display:inline-flex;gap:4px;align-items:center}
+table.ed thead th button:focus-visible{outline:2px solid var(--indigo)}
+table.ed thead th[aria-sort] button{color:var(--fg)}
+table.ed thead th[aria-sort="ascending"] button::after{content:"↑"} table.ed thead th[aria-sort="descending"] button::after{content:"↓"}
+table.ed td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.ed-city th{text-align:left;padding:18px 8px 8px;border-bottom:1px solid var(--line);font-weight:400}
+.ed-city th>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ed-city .ed-cn{font-family:var(--display);font-size:18px;font-weight:650}
+.ed-city .ed-cn small{font:500 13px var(--body);color:var(--muted)}
+.ed-city .ed-cin{margin-left:auto;font-size:13px;color:var(--muted)} .ed-city .ed-cin b{color:var(--fg);font-family:var(--mono);font-weight:500}
+.ed-row{cursor:pointer;transition:background .1s}
+.ed-row:hover td{background:var(--surface)}
+.ed-row.tagged td{background:color-mix(in srgb,var(--indigo-soft) 55%,transparent)}
+.ed-row.out td:not(.c-chk){opacity:.58}
+.ed-row.out .ed-name{text-decoration:line-through;text-decoration-color:var(--cinnabar)}
+.c-chk{width:28px} .c-chk input,.ed-city input{width:17px;height:17px;cursor:pointer;accent-color:var(--ink);margin:0}
+.c-th{width:64px}
+.ed-thumb{all:unset;cursor:zoom-in;display:block;width:56px;height:40px;border-radius:6px;overflow:hidden;background:var(--raised)}
+.ed-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.ed-thumb:focus-visible{outline:2px solid var(--indigo)}
+.c-name{min-width:200px}
+.ed-name{all:unset;cursor:pointer;font-weight:600;line-height:1.3}
+.ed-name:hover{text-decoration:underline;text-underline-offset:3px}
+.ed-name:focus-visible{outline:2px solid var(--indigo)}
+.ed-meta{font-size:12px;color:var(--muted);margin-top:2px;display:flex;flex-wrap:wrap;gap:2px 6px;align-items:center}
+.ed-rec{color:var(--fg);font-weight:600} .ed-warn{color:var(--cinnabar)}
+.c-num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+table.ed thead th.c-num{text-align:right}
+.sm{font:400 11.5px var(--body);color:var(--muted)}
+.c-metro{white-space:nowrap} .c-metro.far{color:var(--cinnabar)}
+.c-priv{white-space:nowrap}
+.pv{display:inline-flex;align-items:center;gap:5px;font-size:12.5px} .pv svg{width:13px;height:13px}
+.pv.p3{color:var(--jade)} .pv.p2{color:var(--indigo)} .pv.p1{color:var(--muted)}
+.ed-empty{padding:14px 8px}
+.ed-foot{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--surface);border-top:1px solid var(--line);font-size:13px;
+  padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.ed-foot b{font-family:var(--mono);font-weight:500}
+.ed-foot .muted{font-size:12.5px}
+.ed-sortsel{display:none;font:inherit;font-size:13px;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+@media (max-width:760px){
+  .ed-sortsel{display:inline-block}
+  .ed-tips{display:none}
+  .ed-bar input[type=search]{width:100%}
+  .ed-bar h2{font-size:17px;flex-basis:100%}
+  .ed-bar .spacer{display:none}
+  table.ed thead{display:none}
+  table.ed,table.ed tbody,.ed-city,.ed-city th{display:block}
+  .ed-city th{padding:16px 2px 8px}
+  .ed-row{display:grid;grid-template-columns:24px 48px minmax(0,1fr) auto;column-gap:10px;row-gap:3px;align-items:center;padding:9px 2px;border-bottom:1px solid var(--line)}
+  table.ed .ed-row td{border:0;padding:0;background:none!important;min-width:0}
+  .ed-row.tagged{background:color-mix(in srgb,var(--indigo-soft) 55%,transparent)}
+  .ed-row .c-chk{grid-column:1;grid-row:1/4;width:auto}
+  .ed-row .c-th{grid-column:2;grid-row:1/4;width:auto}
+  .ed-thumb{width:48px;height:48px}
+  .ed-row .c-name{grid-column:3;grid-row:1;min-width:0}
+  .ed-row .c-priv{grid-column:3;grid-row:2}
+  .ed-row .c-metro{grid-column:3;grid-row:3;font-size:12.5px;white-space:normal}
+  .ed-row .c-metro .sm{display:inline;margin-left:4px}
+  .ed-row .c-num{grid-column:4;grid-row:1}
+  .ed-row .c-num.c-rate{grid-row:2;font-size:12.5px}
+  .ed-row .c-num.c-rate .sm{display:none}
+  .ed-row .c-total,.ed-row .c-band{display:none}
+  .ed-row .c-num .sm{font-size:11px}
+}
+
 /* ---------- lightbox ---------- */
 .lb{position:fixed;inset:0;z-index:2000;background:rgba(6,10,14,.94);display:grid;grid-template-rows:auto 1fr auto;color:#eef2f5}
 .lb .lbtop{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) 10px max(14px,env(safe-area-inset-left,0px))}
@@ -385,6 +465,7 @@ summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);overflow:hidde
     </section>
   </div>
 </div>
+<div class="editor" id="editor" hidden role="dialog" aria-modal="true" aria-labelledby="ed-title"></div>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photos"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -469,7 +550,7 @@ function refresh(){
 }
 function renderEditbar(vis){
   const eb = $('#editbar'), btn = $('#editbtn');
-  btn.hidden = VIEW; btn.textContent = editing ? 'Done' : 'Edit list'; btn.setAttribute('aria-pressed', editing); btn.classList.toggle('on', editing);
+  btn.hidden = VIEW; btn.textContent = 'Edit shortlist'; btn.setAttribute('aria-pressed', editing); btn.classList.toggle('on', editing);
   eb.hidden = !editing || VIEW;
   if (eb.hidden) return;
   const rm = cur.mode === 'remove', n = tagArr().length, nIn = listIds().length;
@@ -516,6 +597,133 @@ function toggleFilters(open){
   const p = $('#fpanel'), b = $('#fbtn'); open = open ?? p.hidden;
   p.hidden = !open; b.setAttribute('aria-expanded', open);
   if (open) p.querySelector('[aria-pressed="true"]')?.focus(); else b.focus();
+}
+/* ---------- shortlist editor ---------- */
+const ratingNum = p => parseFloat(String(p.rating||'').match(/[\d.]+/)?.[0] || 0) / (/\/\s*5\b/.test(String(p.rating)) ? 5 : 10);
+let ed = {city:'all', q:'', sort:'price', dir:1, hide:false, last:null, rows:[]};
+const ED_COLS = [['name','Stay'], ['priv','Privacy'], ['price','Per night','c-num'], ['total','Total','c-num c-total'], ['rating','Rating','c-num'], ['metro','Metro','c-metro'], ['band','Band','c-band']];
+function edVal(p, k){
+  switch (k){
+    case 'name': return p.name.toLowerCase();
+    case 'priv': return -privRank(p);
+    case 'price': return p.per_night_nzd ?? 1e9;
+    case 'total': return p.total_nzd ?? 1e9;
+    case 'rating': return -ratingNum(p);
+    case 'metro': return p.transit?.stations?.[0]?.walk_min ?? 99;
+    case 'band': return ['cheaper','match','stretch','premium'].indexOf(p.band);
+  }
+}
+function openEditor(on){
+  const e = $('#editor');
+  e.hidden = !on; document.body.classList.toggle('ed-on', on);
+  if (on){ buildEditor(); renderEditor(); $('#ed-q').focus(); }
+  else { refresh(); $('#editbtn').focus(); }
+}
+function buildEditor(){
+  $('#editor').innerHTML = `
+    <div class="ed-bar">
+      <h2 id="ed-title">Build your shortlist</h2>
+      <div class="seg" id="ed-mode" aria-label="Tagging mode"></div>
+      <div class="seg" id="ed-city" aria-label="City">${[['all','All cities'], ...D.cities.map(c => [c.key, c.name])].map(([v,l]) => `<button data-v="${v}">${esc(l)}</button>`).join('')}</div>
+      <input type="search" id="ed-q" placeholder="Search name or area" aria-label="Search stays" value="${esc(ed.q)}">
+      <select class="ed-sortsel" id="ed-sortsel" aria-label="Sort by">${[['price','Cheapest'],['rating','Best rated'],['metro','Nearest metro'],['priv','Most private'],['name','Name']].map(([v,l]) => `<option value="${v}">${l}</option>`).join('')}</select>
+      <label class="chk"><input type="checkbox" id="ed-hide" ${ed.hide ? 'checked' : ''}> Hide what's out</label>
+      <span class="spacer"></span>
+      <button class="btn" id="ed-copy">Copy shortlist link</button>
+      <a class="btn" id="ed-open" target="_blank" rel="noopener">Open shortlist ↗</a>
+      <button class="btn primary" id="ed-done">Done</button>
+      <p class="ed-help" id="ed-help"></p>
+    </div>
+    <div class="ed-wrap" id="ed-wrap"><table class="ed"><thead><tr>
+      <th class="c-chk"><span class="sr" id="ed-colmode"></span></th><th class="c-th"></th>
+      ${ED_COLS.map(([k,l,c]) => `<th class="${c||''}" data-k="${k}"><button data-sort="${k}">${l}</button></th>`).join('')}
+    </tr></thead><tbody id="ed-body"></tbody></table></div>
+    <div class="ed-foot" id="ed-foot"></div>`;
+  const E = $('#editor');
+  $('#ed-mode').onclick = e => { const b = e.target.closest('button'); if (b){ cur.mode = b.dataset.v; saveCur(); ed.last = null; renderEditor(); } };
+  $('#ed-city').onclick = e => { const b = e.target.closest('button'); if (b){ ed.city = b.dataset.v; ed.last = null; renderEditor(); } };
+  $('#ed-q').oninput = e => { ed.q = e.target.value; ed.last = null; renderEditor(); };
+  $('#ed-hide').onchange = e => { ed.hide = e.target.checked; renderEditor(); };
+  $('#ed-sortsel').onchange = e => { ed.sort = e.target.value; ed.dir = 1; renderEditor(); };
+  $('#ed-done').onclick = () => openEditor(false);
+  $('#ed-copy').onclick = () => { const u = shortlistUrl(), b = $('#ed-copy');
+    navigator.clipboard.writeText(u).then(() => { b.textContent = 'Link copied'; setTimeout(() => b.textContent = 'Copy shortlist link', 1600); }, () => { $('#ed-help').textContent = u; }); };
+  E.querySelector('thead').onclick = e => { const b = e.target.closest('[data-sort]'); if (!b) return;
+    ed.dir = ed.sort === b.dataset.sort ? -ed.dir : 1; ed.sort = b.dataset.sort; renderEditor(); };
+  E.querySelector('table.ed').addEventListener('click', e => {
+    if (e.target.closest('thead')) return;
+    const tr = e.target.closest('tr'); if (!tr) return;
+    const cityBox = e.target.closest('input[data-city]');
+    if (cityBox){ setTags(ed.rows.filter(r => r.city === cityBox.dataset.city).map(r => r.id), cityBox.checked); return; }
+    if (!tr.classList.contains('ed-row')) return;
+    const id = tr.dataset.id, p = D.properties.find(x => x.id === id);
+    if (e.target.closest('[data-open]')){ openEditor(false); go({city:p.city_key, sel:id}); return; }
+    if (e.target.closest('[data-lb]')){ openLb(p, 0); return; }
+    const i = +tr.dataset.i, box = tr.querySelector('.c-chk input');
+    const want = e.target === box ? box.checked : !tagArr().includes(id);
+    if (e.shiftKey && ed.last != null){
+      const [a, b] = [Math.min(ed.last, i), Math.max(ed.last, i)];
+      setTags(ed.rows.slice(a, b + 1).map(r => r.id), want);
+    } else setTags([id], want);
+    ed.last = i;
+  });
+}
+function setTags(ids, on){
+  const a = tagArr();
+  ids.forEach(id => { const k = a.indexOf(id); if (on && k < 0) a.push(id); if (!on && k >= 0) a.splice(k, 1); });
+  saveCur(); renderEditor();
+}
+function edRow(p, i, rm){
+  const t = tagArr().includes(p.id), c = D.cities.find(c => c.key === p.city_key);
+  const st = p.transit?.stations?.[0], v = PRIV[p.privacy] || PRIV.shared;
+  const pp = p.privacy_total_nzd && Math.abs(p.privacy_total_nzd - (p.total_nzd||0)) > 5 ? `<div class="sm">two rooms ${nz(p.privacy_total_nzd / c.nights)}</div>` : '';
+  const rv = Number(String(p.reviews||'').replace(/[^\d]/g,'')) || 0;
+  const meta = [esc(TYPE_LABEL[p.type] || p.type || 'Stay'), p.stars ? `${esc(p.stars)}★` : '', p.round === 'more' ? '<span class="chip new">New</span>' : '',
+    p.recommended ? '<span class="ed-rec">Pick</span>' : '', p.foreigners_ok && p.foreigners_ok !== 'yes' ? '<span class="ed-warn">Foreigners unconfirmed</span>' : ''].filter(Boolean).join('<span aria-hidden="true">·</span>');
+  return `<tr class="ed-row ${inList(p) ? '' : 'out'} ${t ? 'tagged' : ''}" data-i="${i}" data-id="${esc(p.id)}">
+    <td class="c-chk"><input type="checkbox" ${t ? 'checked' : ''} aria-label="${rm ? 'Remove' : 'Keep'} ${esc(p.name)}"></td>
+    <td class="c-th"><button class="ed-thumb" data-lb aria-label="Photos of ${esc(p.name)}"><img src="${photo(p)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button></td>
+    <td class="c-name"><button class="ed-name" data-open title="Open this stay">${esc(p.name)}</button><div class="ed-meta">${meta}</div></td>
+    <td class="c-priv"><span class="pv p${v.r}" title="${esc(p.privacy_note || '')}">${v.r > 1 ? DOOR : ''}${esc(v.s)}</span></td>
+    <td class="c-num">${nz(p.per_night_nzd)}${pp}</td>
+    <td class="c-num c-total">${nz(p.total_nzd)}</td>
+    <td class="c-num c-rate">${ratingNum(p) ? '★ ' + (ratingNum(p) * 10).toFixed(1) : '–'}${rv ? `<div class="sm">${rv.toLocaleString('en-NZ')}</div>` : ''}</td>
+    <td class="c-metro ${st?.walk_min > 12 ? 'far' : ''}">${st ? `${esc(st.walk_min)} min<div class="sm">${esc(st.name)}</div>` : '–'}</td>
+    <td class="c-band"><span class="chip ${esc(p.band)}">${esc(BAND_LABEL[p.band] || p.band)}</span></td></tr>`;
+}
+function renderEditor(){
+  const rm = cur.mode === 'remove', n = tagArr().length, q = ed.q.trim().toLowerCase();
+  $('#ed-mode').innerHTML = `<button data-v="remove" aria-pressed="${rm}">Tag to remove</button><button data-v="keep" aria-pressed="${!rm}">Tag to keep</button>`;
+  $('#ed-city').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === ed.city));
+  $('#ed-colmode').textContent = rm ? 'Remove' : 'Keep';
+  if ([...$('#ed-sortsel').options].some(o => o.value === ed.sort)) $('#ed-sortsel').value = ed.sort;
+  $('#editor').querySelectorAll('thead th[data-k]').forEach(th => th.dataset.k === ed.sort ? th.setAttribute('aria-sort', ed.dir > 0 ? 'ascending' : 'descending') : th.removeAttribute('aria-sort'));
+  $('#ed-help').innerHTML = (rm ? 'Tick stays to <b>remove</b> them; everything else stays in.' : (cur.kept.length ? 'Tick stays to <b>keep</b> them; only ticked stays are in.' : 'Tick stays to <b>keep</b> them. Nothing ticked yet, so everything is in.'))
+    + '<span class="ed-tips"> Click anywhere on a row to tick it, <kbd>Shift</kbd>-click to tick a range, click a name to open the stay.</span> Both modes keep their own ticks.';
+  ed.rows = [];
+  const tb = D.cities.filter(c => ed.city === 'all' || c.key === ed.city).map(c => {
+    let ps = D.properties.filter(p => p.city_key === c.key
+      && (!q || `${p.name} ${p.name_local||''} ${p.address||''} ${nearestStation(p)}`.toLowerCase().includes(q))
+      && (!ed.hide || inList(p)));
+    ps.sort((a, b) => { const x = edVal(a, ed.sort), y = edVal(b, ed.sort); return (x > y ? 1 : x < y ? -1 : 0) * ed.dir || (a.per_night_nzd - b.per_night_nzd); });
+    const tagged = ps.filter(p => tagArr().includes(p.id)).length, nIn = D.properties.filter(p => p.city_key === c.key && inList(p)).length;
+    const rows = ps.map(p => { ed.rows.push({id:p.id, city:c.key}); return edRow(p, ed.rows.length - 1, rm); }).join('');
+    return `<tbody data-city="${c.key}"><tr class="ed-city"><th colspan="9"><div>
+        <input type="checkbox" data-city="${c.key}" ${ps.length && tagged === ps.length ? 'checked' : ''} ${ps.length ? '' : 'disabled'} aria-label="${rm ? 'Remove' : 'Keep'} all ${ps.length} shown in ${esc(c.name)}" title="${rm ? 'Remove' : 'Keep'} all shown">
+        <span class="ed-cn">${esc(c.name)} <small lang="zh">${esc(c.local)}</small></span><span class="sm">${esc(c.dates)} · ${c.nights} nights · ${ps.length} shown</span>
+        <span class="ed-cin"><b>${nIn}</b> in your list</span></div></th></tr>
+      ${rows || '<tr><td colspan="9" class="sm ed-empty">No stays match.</td></tr>'}</tbody>`;
+  }).join('');
+  $('#editor table.ed').querySelectorAll('tbody').forEach(b => b.remove());
+  $('#editor table.ed').insertAdjacentHTML('beforeend', tb);
+  $('#editor').querySelectorAll('input[data-city]').forEach(b => { const t = $('#editor').querySelectorAll(`tbody[data-city="${b.dataset.city}"] .ed-row.tagged`).length,
+    all = $('#editor').querySelectorAll(`tbody[data-city="${b.dataset.city}"] .ed-row`).length; b.indeterminate = t > 0 && t < all; });
+  const ids = listIds();
+  $('#ed-open').href = shortlistUrl();
+  $('#ed-foot').innerHTML = `<span>In your list: <b>${ids.length}</b> of ${D.properties.length}</span>`
+    + D.cities.map(c => `<span class="muted">${esc(c.name)} ${D.properties.filter(p => p.city_key === c.key && inList(p)).length}</span>`).join('')
+    + `<span class="spacer" style="flex:1"></span>${n ? `<button class="btn" id="ed-clear">${rm ? `Restore all ${n} removed` : `Untick all ${n} kept`}</button>` : ''}`;
+  if ($('#ed-clear')) $('#ed-clear').onclick = () => { tagArr().length = 0; saveCur(); renderEditor(); };
 }
 function cityProps(){ return D.properties.filter(p => p.city_key === state.city); }
 function visible(){
@@ -794,6 +1002,7 @@ function stepLb(d){ lbK = (lbK + d + lbP.photos.length) % lbP.photos.length; dra
 function closeLb(){ $('#lb').hidden = true; if (stP && lbP === stP && !$('#stage').hidden){ stK = lbK; drawStage(); } }
 document.addEventListener('keydown', e => {
   if (!$('#lb').hidden){ if (e.key==='Escape') closeLb(); if (e.key==='ArrowRight') stepLb(1); if (e.key==='ArrowLeft') stepLb(-1); return; }
+  if (!$('#editor').hidden){ if (e.key === 'Escape'){ if (e.target.id === 'ed-q' && ed.q){ return; } openEditor(false); } return; }
   if (!$('#stage').hidden && !e.target.closest?.('input,textarea,select') && (e.key==='ArrowRight' || e.key==='ArrowLeft')){ e.preventDefault(); stepStage(e.key==='ArrowRight' ? 1 : -1); return; }
   if (e.key === 'Escape'){
     const m = document.querySelector('details.menu[open]'); if (m){ m.open = false; m.querySelector('summary').focus(); return; }
@@ -898,7 +1107,7 @@ fetch(window.CS_VIEW?.data || 'data.json').then(r => r.json()).then(d => {
     $('.brand h1').textContent = t; document.title = t;
     if (!D.properties.some(p => p.city_key === state.city && inList(p))) state.city = (D.properties.find(inList) || D.properties[0]).city_key;
   }
-  $('#editbtn').onclick = () => { editing = !editing; refresh(); };
+  $('#editbtn').onclick = () => openEditor(true);
   $('#fbtn').onclick = () => toggleFilters();
   $('#fdone').onclick = () => toggleFilters(false);
   $('#freset').onclick = () => setFilters({band:'all', type:'all', priv:'all'});
