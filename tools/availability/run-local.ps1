@@ -17,6 +17,11 @@ try {
   if (Test-Path $out) { Remove-Item -Recurse -Force $out }
   New-Item -ItemType Directory $out | Out-Null
   if (-not (Test-Path (Join-Path $here 'node_modules\playwright'))) { Push-Location $here; npm install --no-audit --no-fund; Pop-Location }
+  # Own browser copy: Task Scheduler runs could not use the shared %LOCALAPPDATA%\ms-playwright one.
+  $env:PLAYWRIGHT_BROWSERS_PATH = Join-Path $here '.browsers'
+  if (-not (Get-ChildItem $env:PLAYWRIGHT_BROWSERS_PATH -Recurse -Filter 'headless_shell.exe' -ErrorAction SilentlyContinue)) {
+    Push-Location $here; npx playwright install chromium-headless-shell; Pop-Location
+  }
   node (Join-Path $here 'poll.mjs') (Join-Path $site 'china-stays\live\stays.json') $prev (Join-Path $out 'availability.json')
   if ($LASTEXITCODE -ne 0) { throw "poll.mjs failed ($LASTEXITCODE)" }
   Set-Location $out
