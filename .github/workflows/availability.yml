@@ -37,7 +37,9 @@ jobs:
           git fetch --depth=1 origin availability:refs/remotes/origin/availability || true
           git show origin/availability:availability.json > /tmp/prev.json 2>/dev/null || echo '{}' > /tmp/prev.json
       - name: Check rooms
-        run: node tools/availability/poll.mjs china-stays/live/stays.json /tmp/prev.json /tmp/out/availability.json
+        env:
+          POLL_HEADFUL: '1'
+        run: xvfb-run -a node tools/availability/poll.mjs china-stays/live/stays.json /tmp/prev.json /tmp/out/availability.json
       - name: Publish
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}

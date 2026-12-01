@@ -9,7 +9,9 @@ const [, , CFG, PREV, OUT] = process.argv;
 const cfg = JSON.parse(fs.readFileSync(CFG, 'utf8'));
 let prev = {};
 try { if (PREV && PREV !== '-') prev = JSON.parse(fs.readFileSync(PREV, 'utf8')); } catch { prev = {}; }
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36';
+const UA = process.platform === 'linux'
+  ? 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
+  : 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36';
 const HISTORY_CAP = 400;
 const nights = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 const money = s => { const m = String(s ?? '').replace(/,/g, '').match(/(\d+(?:\.\d+)?)/); return m ? +m[1] : null; };
@@ -25,8 +27,24 @@ async function newPage(browser, locale) {
   return [ctx, await ctx.newPage()];
 }
 
+// One Trip.com session for the whole run, warmed up on the home page first (fewer anti-bot hits).
+let tripCtx = null;
+async function tripPage(browser) {
+  if (!tripCtx) {
+    const [ctx, page] = await newPage(browser, 'en-NZ');
+    tripCtx = ctx;
+    await page.goto('https://www.trip.com/hotels/?locale=en-XX&curr=NZD', { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
+    await page.waitForTimeout(3000);
+    await page.mouse.move(400, 300); await page.mouse.wheel(0, 600);
+    await page.waitForTimeout(1500);
+    await page.close();
+  }
+  return tripCtx.newPage();
+}
+
 async function pollTrip(browser, src, st) {
-  const [ctx, page] = await newPage(browser, 'en-NZ');
+  const page = await tripPage(browser);
+  const ctx = { close: () => page.close() };
   try {
     const got = page.waitForResponse(r => r.url().includes('getHotelRoomListOversea'), { timeout: 45000 });
     await page.goto(urlFor(src, st), { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -124,7 +142,7 @@ function evalTarget(t, src, st) {
 }
 
 const now = new Date().toISOString();
-const browser = await chromium.launch({ headless: true, args: ['--disable-blink-features=AutomationControlled'] });
+const browser = await chromium.launch({ headless: !process.env.POLL_HEADFUL, args: ['--disable-blink-features=AutomationControlled'] });
 const out = { generated: now, runner: process.env.GITHUB_ACTIONS ? 'github' : 'local', stays: {} };
 
 for (const st of cfg.stays) {
