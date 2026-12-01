@@ -53,11 +53,6 @@
     {
      "site": "booking",
      "slug": "yi-ye-min-su-shang-hai-mao-ming-lu-dian"
-    },
-    {
-     "site": "trip",
-     "hotelId": 105619339,
-     "cityId": 2
     }
    ],
    "targets": [
@@ -69,8 +64,7 @@
        "match": "^Two-Bedroom Apartment$",
        "qty": 1
       }
-     ],
-     "site": "booking"
+     ]
     },
     {
      "label": "One-Bedroom Apartment (Casper shares the bedroom)",
@@ -78,18 +72,6 @@
      "parts": [
       {
        "match": "^One-Bedroom Apartment$",
-       "qty": 1
-      }
-     ],
-     "site": "booking"
-    },
-    {
-     "label": "Baili two-bedroom unit (Trip.com Guisu listing)",
-     "privacy": "two_bed",
-     "site": "trip",
-     "parts": [
-      {
-       "match": "^Baili",
        "qty": 1
       }
      ]

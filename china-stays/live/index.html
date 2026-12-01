@@ -96,8 +96,9 @@ section.city{margin-top:30px}
 .opt .meta .bad{color:var(--cinnabar);font-weight:600}
 .opt .meta .up{color:var(--cinnabar)}
 .opt .meta .down{color:var(--jade)}
-.spark{width:64px;height:18px;vertical-align:middle}
-.spark path{fill:none;stroke:var(--muted);stroke-width:1.5}
+.chg{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.spark{width:48px;height:14px;flex:none}
+.spark path{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:11px 14px;background:var(--raised)}
 .foot .note{font-size:12.5px;color:var(--muted);flex:1;min-width:200px}
 .maybe-note{font-size:13px;color:var(--muted)}
@@ -182,7 +183,7 @@ function change(h, cur){
   const diff = Math.round(cur - first[1]);
   if (!diff) return '';
   const since = new Date(first[0]).toLocaleDateString('en-NZ', {day: 'numeric', month: 'short'});
-  return `<span class="${diff > 0 ? 'up' : 'down'}">${diff > 0 ? '▲' : '▼'} ${nz(Math.abs(diff))} since ${esc(since)}</span>${spark(h)}`;
+  return `<span class="chg ${diff > 0 ? 'up' : 'down'}" title="Price at each check since ${esc(since)}">${diff > 0 ? '▲' : '▼'} ${nz(Math.abs(diff))} since ${esc(since)}${spark(h)}</span>`;
 }
 
 function stayStatus(a){
