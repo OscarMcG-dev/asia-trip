@@ -274,11 +274,15 @@ function renderStatus(err){
   const box = $('#status'), txt = $('#statusText');
   box.classList.remove('late', 'err');
   if (!avail){ box.classList.add('err'); txt.textContent = err ? `Could not load the availability data (${err}).` : 'Loading the latest check…'; return; }
-  const ageMin = (Date.now() - Date.parse(avail.generated)) / 60000;
-  const failed = Object.values(avail.stays).flatMap(s => s.sources).filter(s => !s.ok || s.stale).length;
-  let t = `Last checked ${ago(avail.generated)} (${when(avail.generated)})`;
-  if (ageMin > 120){ box.classList.add('late'); t += '. Checks are running late, so prices may have moved.'; }
-  else t += '. Next check due within about 30 minutes.';
+  const all = Object.values(avail.stays).flatMap(s => s.sources);
+  const newest = {};
+  for (const s of all) if (s.ok && !s.stale && s.checkedAt && (!newest[s.site] || s.checkedAt > newest[s.site])) newest[s.site] = s.checkedAt;
+  const sites = Object.keys(SITE).filter(k => all.some(s => s.site === k));
+  const ages = sites.map(k => newest[k] ? (Date.now() - Date.parse(newest[k])) / 60000 : Infinity);
+  const failed = all.filter(s => !s.ok || s.stale).length;
+  let t = sites.map(k => `${SITE[k]} checked ${newest[k] ? ago(newest[k]) : 'never'}`).join(' · ');
+  if (ages.some(a => a > 120)){ box.classList.add('late'); t += '. Some checks are running late, so those prices may have moved.'; }
+  else t += '. Checks run about every 30 minutes.';
   if (failed) t += ` ${failed} source${failed > 1 ? 's' : ''} could not be read this time.`;
   if (err) t += ` (Latest refresh failed: ${err}.)`;
   txt.textContent = t;

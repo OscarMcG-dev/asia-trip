@@ -1,0 +1,31 @@
+# Trip.com blocks GitHub's servers, so this runs the full check from this PC and publishes it
+# to the "availability" branch that china-stays/live/ reads. Safe to run by hand or on a schedule.
+$ErrorActionPreference = 'Stop'
+$here = $PSScriptRoot
+$site = Resolve-Path (Join-Path $here '..\..')
+$work = Join-Path $env:TEMP 'stays-availability'
+$log = Join-Path $work 'last-run.log'
+New-Item -ItemType Directory -Force $work | Out-Null
+Start-Transcript -Path $log -Force | Out-Null
+try {
+  Set-Location $site
+  git fetch -q --depth=1 origin availability 2>$null
+  $prev = Join-Path $work 'prev.json'
+  git show origin/availability:availability.json 2>$null | Out-File -Encoding utf8 $prev
+  if (-not (Get-Content $prev -Raw -ErrorAction SilentlyContinue)) { '{}' | Out-File -Encoding utf8 $prev }
+  $out = Join-Path $work 'out'
+  if (Test-Path $out) { Remove-Item -Recurse -Force $out }
+  New-Item -ItemType Directory $out | Out-Null
+  if (-not (Test-Path (Join-Path $here 'node_modules\playwright'))) { Push-Location $here; npm install --no-audit --no-fund; Pop-Location }
+  node (Join-Path $here 'poll.mjs') (Join-Path $site 'china-stays\live\stays.json') $prev (Join-Path $out 'availability.json')
+  if ($LASTEXITCODE -ne 0) { throw "poll.mjs failed ($LASTEXITCODE)" }
+  Set-Location $out
+  git init -q -b availability
+  git config user.name 'stays-bot (Oscar PC)'
+  git config user.email 'stays-bot@users.noreply.github.com'
+  git add availability.json
+  git commit -qm "Availability (PC) $(Get-Date -AsUTC -Format yyyy-MM-ddTHH:mmZ)"
+  git push -qf https://github.com/OscarMcG-dev/asia-trip.git availability
+  if ($LASTEXITCODE -ne 0) { throw "push failed ($LASTEXITCODE)" }
+  Write-Output 'published'
+} finally { Stop-Transcript | Out-Null }

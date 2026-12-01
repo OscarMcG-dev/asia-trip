@@ -1,6 +1,7 @@
 name: Stay availability
 # Re-checks the China stays on Trip.com and Booking.com and publishes
 # availability.json to the "availability" branch (read by china-stays/live/).
+# Booking.com only here; Trip.com comes from run-local.ps1 on Oscar's PC.
 on:
   schedule:
     - cron: '7,37 * * * *'
@@ -37,9 +38,10 @@ jobs:
           git fetch --depth=1 origin availability:refs/remotes/origin/availability || true
           git show origin/availability:availability.json > /tmp/prev.json 2>/dev/null || echo '{}' > /tmp/prev.json
       - name: Check rooms
+        # Trip.com blocks GitHub's IPs (anti-bot 4030); tools/availability/run-local.ps1 checks it from Oscar's PC.
         env:
-          POLL_HEADFUL: '1'
-        run: xvfb-run -a node tools/availability/poll.mjs china-stays/live/stays.json /tmp/prev.json /tmp/out/availability.json
+          POLL_SITES: booking
+        run: node tools/availability/poll.mjs china-stays/live/stays.json /tmp/prev.json /tmp/out/availability.json
       - name: Publish
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}

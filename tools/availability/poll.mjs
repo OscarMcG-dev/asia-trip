@@ -13,6 +13,8 @@ const UA = process.platform === 'linux'
   ? 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36'
   : 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36';
 const HISTORY_CAP = 400;
+// POLL_SITES=booking checks only those sites and carries the others over from the previous snapshot as they were.
+const SITES = (process.env.POLL_SITES || 'trip,booking').split(',').map(x => x.trim());
 const nights = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 const money = s => { const m = String(s ?? '').replace(/,/g, '').match(/(\d+(?:\.\d+)?)/); return m ? +m[1] : null; };
 const ymd = d => d.replace(/-/g, '');
@@ -150,6 +152,10 @@ for (const st of cfg.stays) {
   const sources = [];
   for (const src of st.sources) {
     const old = (before.sources || []).find(s => s.site === src.site);
+    if (!SITES.includes(src.site)) {
+      sources.push(old ? { ...old, url: urlFor(src, st) } : { site: src.site, url: urlFor(src, st), ok: false, error: 'Not checked yet' });
+      continue;
+    }
     let r;
     for (let attempt = 1; attempt <= 2 && !r?.ok; attempt++) {
       try { r = await (src.site === 'trip' ? pollTrip : pollBooking)(browser, src, st); }
