@@ -24,7 +24,7 @@ try {
   git config user.name 'stays-bot (Oscar PC)'
   git config user.email 'stays-bot@users.noreply.github.com'
   git add availability.json
-  git commit -qm "Availability (PC) $(Get-Date -AsUTC -Format yyyy-MM-ddTHH:mmZ)"
+  git commit -qm "Availability (PC) $((Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm'))Z"
   git push -qf https://github.com/OscarMcG-dev/asia-trip.git availability
   if ($LASTEXITCODE -ne 0) { throw "push failed ($LASTEXITCODE)" }
   Write-Output 'published'
