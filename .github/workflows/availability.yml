@@ -1,0 +1,51 @@
+name: Stay availability
+# Re-checks the China stays on Trip.com and Booking.com and publishes
+# availability.json to the "availability" branch (read by china-stays/live/).
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['china-stays/live/stays.json', 'tools/availability/**', '.github/workflows/availability.yml']
+permissions:
+  contents: write
+concurrency:
+  group: availability
+  cancel-in-progress: false
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Cache browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-1.56.1-chromium
+      - name: Install
+        working-directory: tools/availability
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Previous snapshot
+        run: |
+          git fetch --depth=1 origin availability:refs/remotes/origin/availability || true
+          git show origin/availability:availability.json > /tmp/prev.json 2>/dev/null || echo '{}' > /tmp/prev.json
+      - name: Check rooms
+        run: node tools/availability/poll.mjs china-stays/live/stays.json /tmp/prev.json /tmp/out/availability.json
+      - name: Publish
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd /tmp/out
+          git init -q -b availability
+          git config user.name "stays-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add availability.json
+          git commit -qm "Availability $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" availability

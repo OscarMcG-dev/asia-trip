@@ -1,0 +1,262 @@
+{
+ "note": "Stays both Ina and Casper were positive on (vote link + Casper's ticks, 1 Dec 2026). Edit this file to add or drop a stay; the poller and the page both read it.",
+ "stays": [
+  {
+   "id": "bj-truego-lanyue-dongsi",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "votes": {
+    "ina": "love",
+    "casper": "yes"
+   },
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 76482399,
+     "cityId": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Yunshe Comfort Family Room (one room, loft bed)",
+     "privacy": "shared",
+     "parts": [
+      {
+       "match": "^Yunshe Comfort Family",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "label": "2 × Biezhi Jingque Mini Room (own room each)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Biezhi Jingque Mini",
+       "qty": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sh-tonight-maoming",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "votes": {
+    "ina": "yes",
+    "casper": "yes"
+   },
+   "sources": [
+    {
+     "site": "booking",
+     "slug": "yi-ye-min-su-shang-hai-mao-ming-lu-dian"
+    },
+    {
+     "site": "trip",
+     "hotelId": 105619339,
+     "cityId": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "Two-Bedroom Apartment",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Two-Bedroom Apartment$",
+       "qty": 1
+      }
+     ],
+     "site": "booking"
+    },
+    {
+     "label": "One-Bedroom Apartment (Casper shares the bedroom)",
+     "privacy": "shared",
+     "parts": [
+      {
+       "match": "^One-Bedroom Apartment$",
+       "qty": 1
+      }
+     ],
+     "site": "booking"
+    },
+    {
+     "label": "Baili two-bedroom unit (Trip.com Guisu listing)",
+     "privacy": "two_bed",
+     "site": "trip",
+     "parts": [
+      {
+       "match": "^Baili",
+       "qty": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sh-mike-apartment-changshou",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "votes": {
+    "ina": "yes",
+    "casper": "yes"
+   },
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 104929949,
+     "cityId": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Cozy Queen apartment room (own room each)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Cozy Queen",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "label": "Deluxe two-bedroom suite (one bathroom)",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Deluxe 2-bedroom",
+       "qty": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sz-yinxiang-yisu-guanqian",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "votes": {
+    "ina": "love",
+    "casper": "yes"
+   },
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 110191058,
+     "cityId": 14
+    }
+   ],
+   "targets": [
+    {
+     "label": "Couple King Room (one room, two beds)",
+     "privacy": "shared",
+     "parts": [
+      {
+       "match": "^Couple King",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "label": "Yunman King + Hibiscus King (own room each)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Yunman King",
+       "qty": 1
+      },
+      {
+       "match": "^Hibiscus King",
+       "qty": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sz-whisper-terrace-taohuawu",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "votes": {
+    "ina": "love",
+    "casper": "yes"
+   },
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 129257944,
+     "cityId": 14
+    }
+   ],
+   "targets": [
+    {
+     "label": "Lin Yin two-bedroom, two-bathroom suite",
+     "privacy": "two_bed_two_bath",
+     "parts": [
+      {
+       "match": "^Lin Yin",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "label": "Yue Qi two-bedroom terrace suite (one bathroom)",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Yue Qi",
+       "qty": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bj-guanyue-xizhimen",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "maybe": true,
+   "maybeNote": "Ina loved it. It was in Casper's link but not in his ticks.",
+   "votes": {
+    "ina": "love",
+    "casper": "unclear"
+   },
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 123066351,
+     "cityId": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Family Friendly Room, triple (one room)",
+     "privacy": "shared",
+     "parts": [
+      {
+       "match": "^Family Friendly Room - Triple",
+       "qty": 1
+      }
+     ]
+    },
+    {
+     "label": "Family Room, 4-person with kitchenette (one room)",
+     "privacy": "shared",
+     "parts": [
+      {
+       "match": "^Family Room - 4-Person",
+       "qty": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

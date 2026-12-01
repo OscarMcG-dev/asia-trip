@@ -1,0 +1,7 @@
+{
+ "name": "stays-availability",
+ "private": true,
+ "type": "module",
+ "description": "Polls Trip.com and Booking.com for the China stays shortlist",
+ "dependencies": { "playwright": "1.56.1" }
+}
