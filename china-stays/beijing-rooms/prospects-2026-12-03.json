@@ -1,0 +1,887 @@
+{
+  "checked": "2026-12-03",
+  "properties": [
+    {
+      "id": "bj-mechar-dengshikou",
+      "city": "Beijing",
+      "city_key": "beijing",
+      "dates": "23-27 Dec 2026 (4 nights)",
+      "name": "Mechar Qingju Hotel (Wangfujing Xiehe Hospital)",
+      "name_local": "美程青居酒店(王府井协和医院店)",
+      "address": "No. 57 Dengshikou Street, Dongcheng District, Beijing",
+      "type": "hotel",
+      "per_night_nzd": 183,
+      "total_nzd": 731,
+      "rating": "9.1/10",
+      "reviews": 1034,
+      "rating_source": "Trip.com",
+      "lat": 39.91749,
+      "lng": 116.40688,
+      "lat_gcj02": 39.918889,
+      "lng_gcj02": 116.413119,
+      "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py",
+      "photos": [
+        {
+          "url": "https://ak-d.tripcdn.com/images/200d1c000001d9lul5A42_R_960_660_R5_D.jpg",
+          "caption": "Hotel overview"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/200o1c000001d9y085C9F_R_960_660_R5_D.jpg",
+          "caption": "Meixin Double Bed Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/200a1c000001dcf92CB3D_R_960_660_R5_D.jpg",
+          "caption": "Meixin Double Bed Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/200r1c000001d9j181DA9_R_960_660_R5_D.jpg",
+          "caption": "Queen Room (window faces hallway)"
+        }
+      ],
+      "rooms": [
+        {
+          "mode": "two_rooms",
+          "room": "2 x Meixin Double Bed Room",
+          "beds": "1 double bed in each room",
+          "size_m2": "8-12",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "floors 2-3; prepay",
+          "total_nzd": 731,
+          "shares_nzd": {
+            "couple": 365.5,
+            "casper": 365.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Queen Room (cheaper, window faces hallway)",
+          "beds": "1 double bed in each room",
+          "size_m2": "8-12",
+          "window": "hallway only",
+          "bathroom": "private in each",
+          "extras": "floors 2-3; prepay",
+          "total_nzd": 647,
+          "shares_nzd": {
+            "couple": 323.5,
+            "casper": 323.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "Meixin Double Bed Room + Meicheng Preferred Room",
+          "beds": "couple: 1 double; Casper: 1 single",
+          "size_m2": "8-12 + 5-8",
+          "window": "couple yes; Casper's room may only have a corridor window",
+          "bathroom": "private in each",
+          "extras": "unequal rooms, each pays their own; prepay",
+          "total_nzd": 664,
+          "shares_nzd": {
+            "couple": 365.5,
+            "casper": 298.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Meizhi Double Bed Room A (bigger)",
+          "beds": "1 queen bed in each room",
+          "size_m2": "12-15",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "'Our last 3!'; prepay",
+          "total_nzd": 848,
+          "shares_nzd": {
+            "couple": 424.0,
+            "casper": 424.0
+          }
+        }
+      ],
+      "transit": {
+        "stations": [
+          {
+            "name": "Jinyu Hutong",
+            "lines": [
+              "Line 8"
+            ],
+            "walk_min": 8
+          },
+          {
+            "name": "Dengshikou",
+            "lines": [
+              "Line 5"
+            ],
+            "walk_min": 6
+          }
+        ],
+        "from_arrival": "PEK T3 (~16:30): Airport Express to Beixinqiao (end of line), Line 5 three stops south to Dengshikou, about 6 min walk. About 1 h; taxi 40-50 min.",
+        "to_departure": "For the 09:00 G7: taxi about 20-25 min. Metro: Line 5 south to Ciqikou, Line 7 to Caishikou, Line 4 to Beijing South, about 40 min. Leave by 07:20."
+      },
+      "good": [
+        "Wangfujing Street 210 m away (Trip.com); about as central as the budget gets",
+        "Windowed pair inside budget at NZ$731; no deposit; 30 positive reviews in a row",
+        "Free laundry and luggage storage"
+      ],
+      "watch": [
+        "No lift: several recent reviews mention carrying bags up to the 3rd floor",
+        "Small rooms (8-12 m2); a few reviews mention musty smell or thin walls",
+        "Prepay only on the rates seen; cancel deadline is the night before arrival"
+      ],
+      "cancel": "Free cancellation until 23:59 on 22 Dec 2026 (prepay).",
+      "foreigners_ok": "yes",
+      "book": [
+        {
+          "site": "Trip.com (3 adults, 2 rooms)",
+          "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=2012085&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+        }
+      ],
+      "trip_hotel_id": 2012085,
+      "privacy": "separate_rooms",
+      "checked_at": "2026-12-03 (NZ time)",
+      "round": "prospect-3dec",
+      "notes": "Dengshikou walk time is my estimate from the map pin; Trip.com lists Jinyu Hutong at 600 m. Trip.com Policies: \"Guests from all countries/regions are welcome at this property\". Opened 2019, 56 rooms, breakfast not provided."
+    },
+    {
+      "id": "bj-hedeyuan-qianmen",
+      "city": "Beijing",
+      "city_key": "beijing",
+      "dates": "23-27 Dec 2026 (4 nights)",
+      "name": "Hedeyuan Courtyard Hotel (Beijing Tiananmen Square Zhushikou Subway Station)",
+      "name_local": "合德缘四合院酒店(北京天安门广场珠市口地铁站店)",
+      "address": "No. 11 Shijia Hutong, Qianmen Meishi Street, Xicheng District, Beijing, 100051",
+      "type": "hotel",
+      "per_night_nzd": 137,
+      "total_nzd": 548,
+      "rating": "9.1/10",
+      "reviews": 1230,
+      "rating_source": "Trip.com",
+      "lat": 39.89275,
+      "lng": 116.3902,
+      "lat_gcj02": 39.894148,
+      "lng_gcj02": 116.396438,
+      "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py",
+      "photos": [
+        {
+          "url": "https://ak-d.tripcdn.com/images/0204f120008b04jwdF67A_R_960_660_R5_D.jpg",
+          "caption": "Courtyard hotel"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/0225j12000bk1oj6w6AE8_R_960_660_R5_D.jpg",
+          "caption": "Elegant Queen Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/02023120009y4zbyh1B78_R_960_660_R5_D.jpg",
+          "caption": "Guestroom (2 beds)"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/02035120009y5fsyj2E7D_R_960_660_R5_D.jpg",
+          "caption": "Huiya Double Bed Room"
+        }
+      ],
+      "rooms": [
+        {
+          "mode": "two_rooms",
+          "room": "2 x Elegant Queen Room",
+          "beds": "1 double bed in each room",
+          "size_m2": "12-14",
+          "window": "yes (city view)",
+          "bathroom": "private in each",
+          "extras": "'Our last 3!'; prepay",
+          "total_nzd": 548,
+          "shares_nzd": {
+            "couple": 274.0,
+            "casper": 274.0
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "Huiya Double Bed Room + Guestroom (2 beds)",
+          "beds": "couple: 1 double; Casper: 2 singles",
+          "size_m2": "10-12 + 13-15",
+          "window": "yes (courtyard view / city view)",
+          "bathroom": "private in each",
+          "extras": "cheapest windowed pair; Huiya shows 'Our last 1!' so only one can be booked; prepay",
+          "total_nzd": 505,
+          "shares_nzd": {
+            "couple": 253.0,
+            "casper": 252.0
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Guestroom (2 beds)",
+          "beds": "2 single beds in each room",
+          "size_m2": "13-15",
+          "window": "yes (city view)",
+          "bathroom": "private in each",
+          "extras": "prepay",
+          "total_nzd": 504,
+          "shares_nzd": {
+            "couple": 252.0,
+            "casper": 252.0
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Elegant Twin Room",
+          "beds": "2 single beds in each room",
+          "size_m2": "14-16",
+          "window": "yes (city view)",
+          "bathroom": "private in each",
+          "extras": "prepay",
+          "total_nzd": 660,
+          "shares_nzd": {
+            "couple": 330.0,
+            "casper": 330.0
+          }
+        }
+      ],
+      "transit": {
+        "stations": [
+          {
+            "name": "Zhushikou",
+            "lines": [
+              "Line 7",
+              "Line 8"
+            ],
+            "walk_min": 6
+          },
+          {
+            "name": "Qianmen",
+            "lines": [
+              "Line 2"
+            ],
+            "walk_min": 15
+          }
+        ],
+        "from_arrival": "PEK T3 (~16:30): Airport Express to Beixinqiao, Line 5 south to Ciqikou, Line 7 two stops west to Zhushikou, 6 min walk. About 1 h 10; taxi 45-55 min.",
+        "to_departure": "For the 09:00 G7: Line 7 two stops west to Caishikou, Line 4 south to Beijing South, about 25 min door to door. Taxi 15 min. Leave by 07:50."
+      },
+      "good": [
+        "Traditional courtyard hotel in a Qianmen hutong, 120 m from Qianmen Street",
+        "Cheapest windowed pair found this round (NZ$505-548)",
+        "Shortest trip to Beijing South for the G7 of any option"
+      ],
+      "watch": [
+        "Old property (opened 2010, renovated 2011)",
+        "Rooms 10-15 m2",
+        "Qianmen Line 2 station is a longer walk (my estimate, not on the listing)"
+      ],
+      "cancel": "Free cancellation until 18:00 on 23 Dec 2026 (prepay).",
+      "foreigners_ok": "yes",
+      "book": [
+        {
+          "site": "Trip.com (3 adults, 2 rooms)",
+          "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=841915&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+        }
+      ],
+      "trip_hotel_id": 841915,
+      "privacy": "separate_rooms",
+      "checked_at": "2026-12-03 (NZ time)",
+      "round": "prospect-3dec",
+      "notes": "Classic Family Room (1 queen + 1 single, 22 m2) exists but is one shared room, so not listed. Trip.com Policies: \"Guests from all countries/regions are welcome at this property\". No deposit; breakfast not provided."
+    },
+    {
+      "id": "bj-7dayspremium-dashilan",
+      "city": "Beijing",
+      "city_key": "beijing",
+      "dates": "23-27 Dec 2026 (4 nights)",
+      "name": "7 Days Premium (Beijing Tian'anmen Square)",
+      "name_local": "7天优品酒店(北京天安门广场前门大街店)",
+      "address": "No. 16, No. 6 Dashilan West Street, Xicheng District, Beijing",
+      "type": "hotel",
+      "per_night_nzd": 152,
+      "total_nzd": 610,
+      "rating": "9.3/10",
+      "reviews": 1006,
+      "rating_source": "Trip.com",
+      "lat": 39.89413,
+      "lng": 116.38738,
+      "lat_gcj02": 39.895527,
+      "lng_gcj02": 116.393616,
+      "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py",
+      "photos": [
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc4u12000jpg6btw12F1_R_960_660_R5_D.jpg",
+          "caption": "Hotel"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc6412000jpaefb441D5_R_960_660_R5_D.jpg",
+          "caption": "Premium Queen Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc5812000jpaeoe27429_R_960_660_R5_D.jpg",
+          "caption": "Premium Queen Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc6q12000jpfyfjz301A_R_960_660_R5_D.jpg",
+          "caption": "Standard Room (2 Beds)"
+        }
+      ],
+      "rooms": [
+        {
+          "mode": "two_rooms",
+          "room": "2 x Premium Queen Room",
+          "beds": "1 queen bed in each room",
+          "size_m2": "10",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "'Our last 2!'; floors 2-4; prepay",
+          "total_nzd": 610,
+          "shares_nzd": {
+            "couple": 305.0,
+            "casper": 305.0
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Standard Room (2 Beds)",
+          "beds": "2 single beds in each room",
+          "size_m2": "15-16",
+          "window": "some rooms only",
+          "bathroom": "private in each",
+          "extras": "prepay",
+          "total_nzd": 794,
+          "shares_nzd": {
+            "couple": 397.0,
+            "casper": 397.0
+          }
+        }
+      ],
+      "transit": {
+        "stations": [
+          {
+            "name": "Zhushikou",
+            "lines": [
+              "Line 7",
+              "Line 8"
+            ],
+            "walk_min": 10
+          },
+          {
+            "name": "Qianmen",
+            "lines": [
+              "Line 2"
+            ],
+            "walk_min": 12
+          }
+        ],
+        "from_arrival": "PEK T3 (~16:30): Airport Express to Dongzhimen, Line 2 to Qianmen, about 12 min walk through Dashilan. About 1 h 10; taxi 45-55 min.",
+        "to_departure": "For the 09:00 G7: Line 7 from Zhushikou to Caishikou, Line 4 to Beijing South, about 30 min. Taxi 15-20 min. Leave by 07:40."
+      },
+      "good": [
+        "Right on Dashilan West Street (290 m to Dashilar), 9.3 from 1,006 reviews",
+        "Windowed pair at NZ$610"
+      ],
+      "watch": [
+        "Only 2 windowed Premium Queen rooms left at this price, and they are 10 m2",
+        "Every other room type here is windowless or only 'some rooms have windows'",
+        "Cancel deadline is noon on 22 Dec, earlier than most"
+      ],
+      "cancel": "Free cancellation until 12:00 on 22 Dec 2026 (prepay).",
+      "foreigners_ok": "yes",
+      "book": [
+        {
+          "site": "Trip.com (3 adults, 2 rooms)",
+          "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=8598981&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+        }
+      ],
+      "trip_hotel_id": 8598981,
+      "privacy": "separate_rooms",
+      "checked_at": "2026-12-03 (NZ time)",
+      "round": "prospect-3dec",
+      "notes": "Qianmen walk time is my estimate; Trip.com lists Zhushikou at 770 m. Trip.com Policies: \"Guests from all countries/regions are welcome at this property\". Opened 2017; breakfast not provided."
+    },
+    {
+      "id": "bj-super8plus-qianmen",
+      "city": "Beijing",
+      "city_key": "beijing",
+      "dates": "23-27 Dec 2026 (4 nights)",
+      "name": "Super 8 Plus Hotel (Beijing Tiananmen Square Qianmen Pedestrian Street)",
+      "name_local": "速8精选酒店(北京天安门广场前门步行街店)",
+      "address": "No. 65 Liangshidian Street, Xicheng District, Beijing, 100051",
+      "type": "hotel",
+      "per_night_nzd": 210,
+      "total_nzd": 841,
+      "rating": "9.1/10",
+      "reviews": 2071,
+      "rating_source": "Trip.com",
+      "lat": 39.89151,
+      "lng": 116.39128,
+      "lat_gcj02": 39.892915,
+      "lng_gcj02": 116.397519,
+      "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py",
+      "photos": [
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc4d12000snsw1ct298C_R_960_660_R5_D.jpg",
+          "caption": "Hotel"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/0203b120009mpprtnFD6A_R_960_660_R5_D.jpg",
+          "caption": "Superior Queen Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/0205y120009mppv7e6256_R_960_660_R5_D.jpg",
+          "caption": "Superior 2-bed Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/0AD5m120009fhdyfm91AF_R_960_660_R5_D.jpg",
+          "caption": "Standard Queen Room"
+        }
+      ],
+      "rooms": [
+        {
+          "mode": "two_rooms",
+          "room": "2 x Superior Queen Room",
+          "beds": "1 queen bed in each room",
+          "size_m2": "12-15",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "floors 1-2; prepay",
+          "total_nzd": 841,
+          "shares_nzd": {
+            "couple": 420.5,
+            "casper": 420.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Superior 2-bed Room",
+          "beds": "2 single beds in each room",
+          "size_m2": "18-20",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "floors 1-2; prepay",
+          "total_nzd": 856,
+          "shares_nzd": {
+            "couple": 428.0,
+            "casper": 428.0
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Standard Queen Room (window faces hallway)",
+          "beds": "1 queen bed in each room",
+          "size_m2": "12-15",
+          "window": "hallway only",
+          "bathroom": "private in each",
+          "extras": "prepay",
+          "total_nzd": 611,
+          "shares_nzd": {
+            "couple": 305.5,
+            "casper": 305.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Budget Queen Room (No window)",
+          "beds": "1 queen bed in each room",
+          "size_m2": "14",
+          "window": "no",
+          "bathroom": "private in each",
+          "extras": "basement floor B1; prepay",
+          "total_nzd": 488,
+          "shares_nzd": {
+            "couple": 244.0,
+            "casper": 244.0
+          }
+        }
+      ],
+      "transit": {
+        "stations": [
+          {
+            "name": "Zhushikou",
+            "lines": [
+              "Line 7",
+              "Line 8"
+            ],
+            "walk_min": 3
+          }
+        ],
+        "from_arrival": "PEK T3 (~16:30): Airport Express to Beixinqiao, Line 5 to Ciqikou, Line 7 two stops to Zhushikou, 3 min walk. About 1 h 10; taxi 45-55 min.",
+        "to_departure": "For the 09:00 G7: Line 7 to Caishikou, Line 4 to Beijing South, about 25 min. Taxi 15 min. Leave by 07:50."
+      },
+      "good": [
+        "Zhushikou metro 230 m, Qianmen Street under 100 m",
+        "9.1 from 2,071 reviews; free laundry and dryer",
+        "Cheap fall-backs if windows matter less (NZ$488-611)"
+      ],
+      "watch": [
+        "Windowed rooms push the pair to NZ$841, near the top of the budget",
+        "Chain hotel, nothing special to look at"
+      ],
+      "cancel": "Free cancellation until 14:00 on 23 Dec 2026 (prepay).",
+      "foreigners_ok": "yes",
+      "book": [
+        {
+          "site": "Trip.com (3 adults, 2 rooms)",
+          "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=1406004&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+        }
+      ],
+      "trip_hotel_id": 1406004,
+      "privacy": "separate_rooms",
+      "checked_at": "2026-12-03 (NZ time)",
+      "round": "prospect-3dec",
+      "notes": "Trip.com Policies: \"Guests from all countries/regions are welcome at this property\". Opened 2019; no deposit; breakfast not provided. Family Room (1 queen + 1 single, 22 m2, NZ$1,025) is one shared room."
+    },
+    {
+      "id": "bj-super8collection-yonganli",
+      "city": "Beijing",
+      "city_key": "beijing",
+      "dates": "23-27 Dec 2026 (4 nights)",
+      "name": "Super 8 Collection Hotel (Beijing International Trade Jianguomen)",
+      "name_local": "速8精选酒店(北京国贸建国门店)",
+      "address": "Building 4, No. 25 Yong'anli Middle Street, Chaoyang District, Beijing",
+      "type": "hotel",
+      "per_night_nzd": 158,
+      "total_nzd": 633,
+      "rating": "9.4/10",
+      "reviews": 1027,
+      "rating_source": "Trip.com",
+      "lat": 39.90339,
+      "lng": 116.44178,
+      "lat_gcj02": 39.904751,
+      "lng_gcj02": 116.447965,
+      "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py",
+      "photos": [
+        {
+          "url": "https://ak-d.tripcdn.com/images/02054120009prxjn6EF5C_R_960_660_R5_D.jpg",
+          "caption": "Hotel"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/0204h120009od2u76B35C_R_960_660_R5_D.jpg",
+          "caption": "Business Queen Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/0204b120009od2zvc48BC_R_960_660_R5_D.jpg",
+          "caption": "Business Queen Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/0AD0512000at6mxt8FB0D_R_960_660_R5_D.jpg",
+          "caption": "Business 2-bed Room"
+        }
+      ],
+      "rooms": [
+        {
+          "mode": "two_rooms",
+          "room": "2 x Business Queen Room",
+          "beds": "1 queen bed in each room",
+          "size_m2": "18-22",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "floors 1-3; prepay",
+          "total_nzd": 633,
+          "shares_nzd": {
+            "couple": 316.5,
+            "casper": 316.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "Business Queen Room + Business 2-bed Room",
+          "beds": "couple: 1 queen; Casper: 2 singles",
+          "size_m2": "18-22 each",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "unequal rooms, each pays their own; prepay",
+          "total_nzd": 655,
+          "shares_nzd": {
+            "couple": 316.5,
+            "casper": 338.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Standard Queen Room",
+          "beds": "1 double bed in each room",
+          "size_m2": "13-15",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "prepay",
+          "total_nzd": 620,
+          "shares_nzd": {
+            "couple": 310.0,
+            "casper": 310.0
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Business 2-bed Room",
+          "beds": "2 single beds in each room",
+          "size_m2": "18-22",
+          "window": "yes",
+          "bathroom": "private in each",
+          "extras": "prepay",
+          "total_nzd": 677,
+          "shares_nzd": {
+            "couple": 338.5,
+            "casper": 338.5
+          }
+        }
+      ],
+      "transit": {
+        "stations": [
+          {
+            "name": "Yong'anli",
+            "lines": [
+              "Line 1"
+            ],
+            "walk_min": 6
+          },
+          {
+            "name": "Guomao",
+            "lines": [
+              "Line 1",
+              "Line 10"
+            ],
+            "walk_min": 18
+          }
+        ],
+        "from_arrival": "PEK T3 (~16:30): Airport Express to Sanyuanqiao, Line 10 south to Guomao, Line 1 one stop west to Yong'anli, about 6 min walk. About 1 h; taxi 35-45 min.",
+        "to_departure": "For the 09:00 G7: taxi about 25-30 min (best option). Metro: Line 1 to Dongdan, Line 5 to Ciqikou, Line 7 to Caishikou, Line 4 to Beijing South, about 50 min. Leave by 07:20."
+      },
+      "good": [
+        "Biggest windowed rooms for the money: 18-22 m2 each for NZ$633 total",
+        "9.4 from 1,027 reviews; opened 2022; supermarket and food nearby per reviews",
+        "Ritan Park 1.2 km; Sanlitun 3.4 km"
+      ],
+      "watch": [
+        "CBD side, not hutong Beijing: about 3 km to Wangfujing",
+        "Longest trip to Beijing South of this batch",
+        "Yong'anli walk time is my estimate from the map pin; Trip.com only lists Guomao at 1.4 km"
+      ],
+      "cancel": "Free cancellation until 23:59 on 22 Dec 2026 (prepay).",
+      "foreigners_ok": "yes",
+      "book": [
+        {
+          "site": "Trip.com (3 adults, 2 rooms)",
+          "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=96255219&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+        }
+      ],
+      "trip_hotel_id": 96255219,
+      "privacy": "separate_rooms",
+      "checked_at": "2026-12-03 (NZ time)",
+      "round": "prospect-3dec",
+      "notes": "Not the same property as Gotel Capital (Yonganli), which is already on the list. Trip.com Policies: \"Guests from all countries/regions are welcome at this property\". No deposit; breakfast not provided."
+    },
+    {
+      "id": "bj-anjia-chaoyangmen",
+      "city": "Beijing",
+      "city_key": "beijing",
+      "dates": "23-27 Dec 2026 (4 nights)",
+      "name": "Anjia Hotel (Workers' Stadium Chaoyangmen Subway Station)",
+      "name_local": "安家酒店(工体朝阳门地铁站店)",
+      "address": "No. 307, 3rd Floor, No. 17 Chaoyangmen Outer Street, Chaoyang District, Beijing",
+      "type": "hotel",
+      "per_night_nzd": 140,
+      "total_nzd": 562,
+      "rating": "9.2/10",
+      "reviews": 299,
+      "rating_source": "Trip.com",
+      "lat": 39.92344,
+      "lng": 116.43365,
+      "lat_gcj02": 39.92481,
+      "lng_gcj02": 116.439854,
+      "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py",
+      "photos": [
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc0g12000szy2zgx0701_R_960_660_R5_D.jpg",
+          "caption": "Listing cover photo"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc0s12000spskyee5098_R_960_660_R5_D.jpg",
+          "caption": "Listing photo"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc2x12000szy9jtiEA85_R_960_660_R5_D.jpg",
+          "caption": "Listing photo"
+        }
+      ],
+      "rooms": [
+        {
+          "mode": "two_rooms",
+          "room": "2 x Scenic Double Bed Room (Fresh Air System + Smart TV)",
+          "beds": "1 queen bed in each room",
+          "size_m2": "15-18",
+          "window": "yes (cannot be opened)",
+          "bathroom": "private in each",
+          "extras": "3rd floor; prepay",
+          "total_nzd": 562,
+          "shares_nzd": {
+            "couple": 281.0,
+            "casper": 281.0
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Preferred Double Bed Room (Fresh Air System + Smart TV)",
+          "beds": "1 queen bed in each room",
+          "size_m2": "12-15",
+          "window": "no",
+          "bathroom": "private in each",
+          "extras": "'Our last 5!'; prepay",
+          "total_nzd": 461,
+          "shares_nzd": {
+            "couple": 230.5,
+            "casper": 230.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "Scenic Business Room (Fresh Air System + China Zun View + Smart TV) + Scenic Double Bed Room (Fresh Air System + Smart TV)",
+          "beds": "couple: 1 queen (20-25 m2); Casper: 1 queen",
+          "size_m2": "20-25 + 15-18",
+          "window": "yes (landmark view / sealed window)",
+          "bathroom": "private in each",
+          "extras": "Business Room shows 'Our last 1!'; each pays their own; prepay",
+          "total_nzd": 639,
+          "shares_nzd": {
+            "couple": 358.0,
+            "casper": 281.0
+          }
+        }
+      ],
+      "transit": {
+        "stations": [
+          {
+            "name": "Chaoyangmen",
+            "lines": [
+              "Line 2",
+              "Line 6"
+            ],
+            "walk_min": 6
+          }
+        ],
+        "from_arrival": "PEK T3 (~16:30): Airport Express to Dongzhimen, Line 2 two stops south to Chaoyangmen, 6 min walk. About 55 min; taxi 35-45 min.",
+        "to_departure": "For the 09:00 G7: Line 2 to Xuanwumen, Line 4 south to Beijing South, about 40 min. Taxi 25 min. Leave by 07:30."
+      },
+      "good": [
+        "New (opened 2026), 9.2; reviews praise heating and quiet",
+        "Windowed 15-18 m2 rooms for NZ$562 the pair",
+        "Chaoyangmen (Lines 2 and 6) 470 m: easy airport run and one stop to Dongsi"
+      ],
+      "watch": [
+        "Only 299 reviews so far",
+        "Windows are sealed",
+        "On a main road east of the 2nd Ring, not in the hutongs"
+      ],
+      "cancel": "Free cancellation until 18:00 on 23 Dec 2026 (prepay).",
+      "foreigners_ok": "yes",
+      "book": [
+        {
+          "site": "Trip.com (3 adults, 2 rooms)",
+          "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=134721889&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+        }
+      ],
+      "trip_hotel_id": 134721889,
+      "privacy": "separate_rooms",
+      "checked_at": "2026-12-03 (NZ time)",
+      "round": "prospect-3dec",
+      "notes": "Room photos did not load on the page; photos are gallery shots without captions. Trip.com Policies: \"Guests from all countries/regions are welcome at this property\". No deposit; breakfast not provided."
+    },
+    {
+      "id": "bj-nostalgia-s-tianqiao",
+      "city": "Beijing",
+      "city_key": "beijing",
+      "dates": "23-27 Dec 2026 (4 nights)",
+      "name": "Nostalgia S Hotel (Beijing QianMen Tianqiao)",
+      "name_local": "时光漫步S酒店(北京前门天桥店)",
+      "address": "No. 103, 1st Floor, Building 1, No. 13 Xijing Road, Xicheng District, Beijing",
+      "type": "hotel",
+      "per_night_nzd": 236,
+      "total_nzd": 943,
+      "rating": "9.7/10",
+      "reviews": 1988,
+      "rating_source": "Trip.com",
+      "lat": 39.8822,
+      "lng": 116.38362,
+      "lat_gcj02": 39.883602,
+      "lng_gcj02": 116.389854,
+      "coord_source": "Trip.com listing map pin (GCJ-02), converted to WGS-84 with _tools/geo.py",
+      "photos": [
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc4k12000sasmfte2965_R_960_660_R5_D.jpg",
+          "caption": "Hotel"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc6d12000sb9fyzy1704_R_960_660_R5_D.jpg",
+          "caption": "Comfy Queen Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc6s12000sarmigjECD5_R_960_660_R5_D.jpg",
+          "caption": "Comfy Queen Room"
+        },
+        {
+          "url": "https://ak-d.tripcdn.com/images/1mc1112000sb9fvnrE743_R_960_660_R5_D.jpg",
+          "caption": "Time Twin Room"
+        }
+      ],
+      "rooms": [
+        {
+          "mode": "two_rooms",
+          "room": "2 x Comfy Queen Room",
+          "beds": "1 double bed in each room",
+          "size_m2": "17",
+          "window": "yes (city view)",
+          "bathroom": "private in each",
+          "extras": "'Our last 3!'; package incl. late-night snack, small gift, DIY craft, Peking Opera costume try-on; breakfast optional NZ$18.92; prepay",
+          "total_nzd": 943,
+          "shares_nzd": {
+            "couple": 471.5,
+            "casper": 471.5
+          }
+        },
+        {
+          "mode": "two_rooms",
+          "room": "2 x Yuran Big Bed Room",
+          "beds": "1 queen bed in each room",
+          "size_m2": "18",
+          "window": "yes (city view)",
+          "bathroom": "private in each",
+          "extras": "pay-at-hotel rate also offered; just over budget",
+          "total_nzd": 1034,
+          "shares_nzd": {
+            "couple": 517.0,
+            "casper": 517.0
+          }
+        }
+      ],
+      "transit": {
+        "stations": [
+          {
+            "name": "Zhushikou",
+            "lines": [
+              "Line 7",
+              "Line 8"
+            ],
+            "walk_min": 17
+          }
+        ],
+        "from_arrival": "PEK T3 (~16:30): Airport Express to Beixinqiao, Line 5 to Ciqikou, Line 7 to Zhushikou, then about 17 min walk or a short taxi. About 1 h 20; taxi 45-55 min.",
+        "to_departure": "For the 09:00 G7: taxi about 15 min (best). Metro via Zhushikou, Line 7 to Caishikou and Line 4 to Beijing South, about 35 min with the walk. Leave by 07:45."
+      },
+      "good": [
+        "Highest rating found: 9.7 from 1,988 reviews; opened 2025",
+        "Bigger rooms (17 m2) with windows, gym, free extras, very close to Beijing South",
+        "Temple of Heaven 880 m"
+      ],
+      "watch": [
+        "Top of the budget at NZ$943",
+        "Not really Qianmen: Qianmen Street is 2 km and the nearest metro Trip.com lists is Zhushikou at 1.3 km",
+        "Different hotel from Nostalgia Hotel (Yonghegong), which is already on the list"
+      ],
+      "cancel": "Free cancellation until 18:00 on 23 Dec 2026 (prepay; a pay-at-hotel rate is NZ$970).",
+      "foreigners_ok": "yes",
+      "book": [
+        {
+          "site": "Trip.com (3 adults, 2 rooms)",
+          "url": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=128692593&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX"
+        }
+      ],
+      "trip_hotel_id": 128692593,
+      "privacy": "separate_rooms",
+      "checked_at": "2026-12-03 (NZ time)",
+      "round": "prospect-3dec",
+      "notes": "A Line 4/Line 8 station (Taoranting or Tianqiao) may be closer than Zhushikou, but I have not checked it. Trip.com Policies: \"Guests from all countries/regions are welcome at this property\". No deposit."
+    }
+  ]
+}

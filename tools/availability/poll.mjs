@@ -1,4 +1,4 @@
-// Checks live room availability and prices for the stays in china-stays/live/stays.json.
+// Checks live room availability and prices for the stays in a stays.json config (china-stays/live/ or china-stays/beijing-live/).
 // Usage: node poll.mjs <stays.json> <previous availability.json or -> <out.json>
 // Trip.com: reads the page's own getHotelRoomListOversea response. Booking.com: reads the room table.
 import { chromium } from 'playwright';
@@ -20,8 +20,8 @@ const money = s => { const m = String(s ?? '').replace(/,/g, '').match(/(\d+(?:\
 const ymd = d => d.replace(/-/g, '');
 
 export const urlFor = (src, st) => src.site === 'trip'
-  ? `https://www.trip.com/hotels/detail/?cityId=${src.cityId}&hotelId=${src.hotelId}&checkIn=${st.checkIn}&checkOut=${st.checkOut}&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX`
-  : `https://www.booking.com/hotel/cn/${src.slug}.en-gb.html?checkin=${st.checkIn}&checkout=${st.checkOut}&group_adults=3&no_rooms=1&group_children=0&selected_currency=NZD`;
+  ? `https://www.trip.com/hotels/detail/?cityId=${src.cityId}&hotelId=${src.hotelId}&checkIn=${st.checkIn}&checkOut=${st.checkOut}&adult=3&children=0&crn=${src.rooms || 1}&curr=NZD&barcurr=NZD&locale=en-XX`
+  : `https://www.booking.com/hotel/cn/${src.slug}.en-gb.html?checkin=${st.checkIn}&checkout=${st.checkOut}&group_adults=3&no_rooms=${src.rooms || 1}&group_children=0&selected_currency=NZD`;
 
 async function newPage(browser, locale) {
   const ctx = await browser.newContext({ locale, userAgent: UA, viewport: { width: 1366, height: 900 } });
@@ -60,7 +60,8 @@ async function pollTrip(browser, src, st) {
       return {
         name: d.physicRoomMap?.[String(s.physicalRoomId)]?.name || s.name || '',
         guests: s.guestCountInfo?.guestCount ?? null,
-        total: money(s.totalPriceInfo?.total?.content) ?? money(s.priceInfo?.priceExplanation),
+        // Searched with crn=N rooms, Trip.com prices N rooms together; store the price of one room.
+        total: (t => t == null ? null : Math.round(t / (src.rooms || 1) * 100) / 100)(money(s.totalPriceInfo?.total?.content) ?? money(s.priceInfo?.priceExplanation)),
         freeCancel: !!s.totalPriceInfo?.isFreeCancel,
         cancel: s.cancelInfo?.simpleDesc || s.cancelInfo?.title || '',
         pay: s.paymentInfo?.paymentTitleNew || s.paymentInfo?.subTitle || '',
@@ -177,7 +178,7 @@ for (const st of cfg.stays) {
     const val = best ? best.total : (options.length ? 0 : null); // 0 = checked and unavailable, null = could not check
     if (val !== null && (!h.length || h[h.length - 1][1] !== val)) h.push([now, val]);
     if (h.length > HISTORY_CAP) h.splice(0, h.length - HISTORY_CAP);
-    return { label: t.label, privacy: t.privacy, best, options };
+    return { label: t.label, privacy: t.privacy, note: t.note, best, options };
   });
   out.stays[st.id] = { sources, targets, history };
   await new Promise(z => setTimeout(z, 1500));

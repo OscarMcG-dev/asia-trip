@@ -1,0 +1,891 @@
+{
+ "note": "Beijing own-room options (Casper gets his own room), 23–27 Dec 2026. Edit to add or drop a stay; tools/availability/run-local.ps1 -Config beijing checks it and the page reads it.",
+ "stays": [
+  {
+   "id": "bj-truego-lanyue-dongsi",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 76482399,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Biezhi Jingque Mini Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Biezhi Jingque Mini",
+       "qty": 2
+      }
+     ],
+     "note": "10 m² each"
+    },
+    {
+     "label": "2 × Courtyard Wangyue Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Courtyard Wangyue Double",
+       "qty": 2
+      }
+     ]
+    }
+   ],
+   "votes": {
+    "ina": "love",
+    "casper": "yes"
+   },
+   "liked": true
+  },
+  {
+   "id": "bj-guanyue-xizhimen",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 123066351,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Business Room, River View (double bed)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Room - River-View",
+       "qty": 2
+      }
+     ],
+     "note": "45 m² each, windows"
+    },
+    {
+     "label": "2 × Guestroom (double bed)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Guestroom \\(Double Bed\\)",
+       "qty": 2
+      }
+     ]
+    }
+   ],
+   "votes": {
+    "ina": "love"
+   },
+   "liked": true
+  },
+  {
+   "id": "bj-truego-yonghegong",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 135014212,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Comfort Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Comfort Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "20 m², windows"
+    },
+    {
+     "label": "2 × Tatami Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Tatami Double Bed Room",
+       "qty": 2
+      }
+     ]
+    },
+    {
+     "label": "2 × Elegant Twin Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Elegant Twin Room",
+       "qty": 2
+      }
+     ],
+     "note": "22 m², windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-dongsi-hotel",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 1732963,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Superior Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "15 m², windows, pay at hotel"
+    },
+    {
+     "label": "Queen Room + Single Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Queen Room$",
+       "qty": 1
+      },
+      {
+       "match": "^Single Room",
+       "qty": 1
+      }
+     ],
+     "note": "cheaper, no windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-nostalgia-yonghegong",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 1181544,
+     "cityId": 1,
+     "rooms": 2
+    },
+    {
+     "site": "booking",
+     "slug": "nostalgia-beijing",
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Queen Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^(Queen Bed Room|Superior Queen Room)$",
+       "qty": 2
+      }
+     ],
+     "note": "18 m², garden view"
+    },
+    {
+     "label": "2 × Twin Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^(Twin Bed Room|Standard Double or Twin Room)$",
+       "qty": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bj-jingman-dashilan",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 116791589,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "Premium Queen Room + Standard Single Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Premium Queen Room",
+       "qty": 1
+      },
+      {
+       "match": "^Standard Single Room",
+       "qty": 1
+      }
+     ],
+     "note": "windows in both"
+    },
+    {
+     "label": "Special Queen Room + Standard Single Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Special Queen Room",
+       "qty": 1
+      },
+      {
+       "match": "^Standard Single Room",
+       "qty": 1
+      }
+     ],
+     "note": "queen room has no window"
+    },
+    {
+     "label": "2 × Standard Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Standard Queen Room",
+       "qty": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bj-saga-tuanjiehu",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 473809,
+     "cityId": 1,
+     "rooms": 2
+    },
+    {
+     "site": "booking",
+     "slug": "beijing-saga",
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "Selected Double Room 1 + Cozy Single Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Selected Double Room 1",
+       "qty": 1
+      },
+      {
+       "match": "^Cozy Single Room",
+       "qty": 1
+      }
+     ],
+     "note": "double faces the hallway"
+    },
+    {
+     "label": "2 × Premium Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Premium Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-springtime-dongsi",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 1419853,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Dusk Twin Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Dusk Twin Room",
+       "qty": 2
+      }
+     ],
+     "note": "18 m², windows"
+    },
+    {
+     "label": "Simple Queen Room + Simple 2-Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Simple Queen Room",
+       "qty": 1
+      },
+      {
+       "match": "^Simple 2-Bed Room",
+       "qty": 1
+      }
+     ],
+     "note": "no windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-super8-gongti",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 110631132,
+     "cityId": 1,
+     "rooms": 2
+    },
+    {
+     "site": "booking",
+     "slug": "super8yue-jiu-dian-bei-jing-san-li-tun-tai-gu-li-dian",
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Superior Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Queen Room$",
+       "qty": 2
+      }
+     ],
+     "note": "courtyard view"
+    },
+    {
+     "label": "2 × Business Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Queen Room$",
+       "qty": 2
+      }
+     ],
+     "note": "no windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-chonpines-dongsi-north",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 455758,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Elegant Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Elegant Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "10–15 m², some have windows"
+    },
+    {
+     "label": "2 × Elegant 2-bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Elegant 2-bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-yise-guomao",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "booking",
+     "slug": "beijing-shimao-tianjie",
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Two-Bedroom Suite",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Two-Bedroom Suite",
+       "qty": 1
+      }
+     ],
+     "note": "89 m², kitchen + washer, one bathroom"
+    }
+   ]
+  },
+  {
+   "id": "bj-leqin-wudaoying",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "booking",
+     "slug": "qin-fu-xiao-yuan-fa-shi-qing-she-jiu-dian-bei-jing-yong-he-gong-nan-luo-gu-xiang",
+     "rooms": 1
+    },
+    {
+     "site": "trip",
+     "hotelId": 134917576,
+     "cityId": 1,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Two-Bedroom Suite",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Two[- ]Bedroom",
+       "qty": 1
+      }
+     ],
+     "note": "28 m², one bathroom"
+    },
+    {
+     "label": "2 × Double Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Double Room$",
+       "qty": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bj-yard-nanluogu",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 72665800,
+     "cityId": 1,
+     "rooms": 2
+    },
+    {
+     "site": "booking",
+     "slug": "pierr-palace-hotel-beijing-nanluo-guxiang",
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Wonderful Queen Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Wonderful Queen Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "20 m², courtyard view"
+    },
+    {
+     "label": "2 × Classic Room (2 beds)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Classic (Room \\(2 beds\\)|Twin)",
+       "qty": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bj-yard-tiananmen",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 8986081,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Zhenshe Twin-Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Zhenshe Twin-Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "basement, no windows"
+    },
+    {
+     "label": "2 × Zhenshe Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Zhenshe Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "basement, no windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-zhuchangan-jianguomen",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 133877220,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Superior Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "11 m², no windows"
+    },
+    {
+     "label": "Superior Queen Room + Budget Single Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Queen Room",
+       "qty": 1
+      },
+      {
+       "match": "^Budget Single Room",
+       "qty": 1
+      }
+     ],
+     "note": "no windows; single may share a bathroom"
+    }
+   ]
+  },
+  {
+   "id": "bj-hedeyuan-qianmen",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "new": true,
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 841915,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Elegant Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Elegant Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "courtyard hotel, windows"
+    },
+    {
+     "label": "Huiya Double Bed Room + Guestroom (2 beds)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Huiya Double Bed Room",
+       "qty": 1
+      },
+      {
+       "match": "^Guestroom \\(2 beds\\)",
+       "qty": 1
+      }
+     ],
+     "note": "windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-anjia-chaoyangmen",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "new": true,
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 134721889,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Scenic Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Scenic Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "windows (sealed)"
+    },
+    {
+     "label": "2 × Preferred Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Preferred Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "no windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-7dayspremium-dashilan",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "new": true,
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 8598981,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Premium Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Premium Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "10 m², windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-super8collection-yonganli",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "new": true,
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 96255219,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Business Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "18–22 m², windows"
+    },
+    {
+     "label": "2 × Standard Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Standard Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "windows"
+    }
+   ]
+  },
+  {
+   "id": "bj-mechar-dengshikou",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "new": true,
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 2012085,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Meixin Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Meixin Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "windows, no lift"
+    },
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "window faces the hallway"
+    }
+   ]
+  },
+  {
+   "id": "bj-super8plus-qianmen",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "new": true,
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 1406004,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Superior Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "windows"
+    },
+    {
+     "label": "2 × Budget Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Budget Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "no window"
+    }
+   ]
+  },
+  {
+   "id": "bj-nostalgia-s-tianqiao",
+   "city": "beijing",
+   "checkIn": "2026-12-23",
+   "checkOut": "2026-12-27",
+   "new": true,
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 128692593,
+     "cityId": 1,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Comfy Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Comfy Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "17 m², city view"
+    }
+   ]
+  }
+ ]
+}

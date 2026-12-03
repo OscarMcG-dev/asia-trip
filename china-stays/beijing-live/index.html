@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beijing Own Rooms</title>
+<meta name="description" content="Beijing stays for 23–27 Dec where Casper gets his own room, cheapest first, with live prices and booking links.">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3f4f2; --surface:#fff; --raised:#eef0ed; --fg:#14202b; --muted:#5d6872; --line:#dde1dc; --ink:#14202b;
+  --jade:#0f7a68; --jade-soft:#dcf1ec; --indigo:#3446c9; --indigo-soft:#e3e7fb;
+  --cinnabar:#c23a22; --cinnabar-soft:#f8e3de; --amber:#8a5a00; --amber-soft:#fbefd6; --love:#b37e00;
+  --shadow:0 1px 3px rgba(20,32,43,.06),0 10px 28px rgba(20,32,43,.09);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a0e12; --surface:#131a21; --raised:#1a232c; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --love:#ffc24b;
+  --shadow:0 1px 3px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.4); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a0e12; --surface:#131a21; --raised:#1a232c; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --love:#ffc24b;
+  --shadow:0 1px 3px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.4); color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 var(--body)}
+a{color:var(--indigo);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
+.muted{color:var(--muted)}
+.page{max-width:760px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top,0px)) 16px calc(40px + env(safe-area-inset-bottom,0px))}
+header h1{font-size:32px;font-weight:750;letter-spacing:-.02em;margin:4px 0 8px}
+header p{margin:0 0 14px;color:var(--muted);max-width:60ch}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.status{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:14px}
+.status .dot{width:9px;height:9px;border-radius:50%;background:var(--jade);box-shadow:0 0 0 4px var(--jade-soft);flex:none}
+.status.late .dot{background:var(--amber);box-shadow:0 0 0 4px var(--amber-soft)}
+.status.err .dot{background:var(--cinnabar);box-shadow:0 0 0 4px var(--cinnabar-soft)}
+.status .grow{flex:1;min-width:180px}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;background:var(--surface);white-space:nowrap}
+.btn:hover{background:var(--raised)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.primary:hover{opacity:.9}
+.btn:focus-visible{outline:2px solid var(--indigo)}
+
+.overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 6px}
+.ov{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0;text-decoration:none;color:inherit}
+.ov:hover{border-color:var(--muted)}
+.ov b{display:block;font:650 15px var(--display)}
+.ov small{display:block;font:500 11.5px var(--mono);color:var(--muted);margin-bottom:6px}
+.ov .p{font:500 15px var(--mono)}
+.ov .s{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+section.city{margin-top:30px}
+.cityhead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.cityhead h2{font-size:24px;font-weight:750}
+.cityhead .loc{font-size:15px;color:var(--muted)}
+.cityhead .dates{margin-left:auto;font:500 13px var(--mono);color:var(--muted)}
+.stay{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;margin-bottom:14px}
+.stay.maybe{border-style:dashed;box-shadow:none}
+.top{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0}
+.top img{width:100%;height:100%;min-height:130px;object-fit:cover;display:block;background:var(--raised)}
+.info{padding:12px 14px;display:grid;gap:6px;align-content:start;min-width:0}
+.info h3{font-size:18px;font-weight:700}
+.info .local{font-size:13px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--raised);color:var(--fg)}
+.chip.love{background:var(--amber-soft);color:var(--love)}
+.chip.yes{background:var(--jade-soft);color:var(--jade)}
+.chip.unclear{background:var(--raised);color:var(--muted)}
+.chip.rating{font-family:var(--mono);font-weight:500}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:600;width:max-content}
+.badge.ok{background:var(--jade-soft);color:var(--jade)}
+.badge.low{background:var(--amber-soft);color:var(--amber)}
+.badge.gone{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.badge.unk{background:var(--raised);color:var(--muted)}
+.opts{border-top:1px solid var(--line)}
+.opt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:11px 14px;border-bottom:1px solid var(--line)}
+.opt:last-child{border-bottom:0}
+.opt.off{opacity:.62}
+.opt .lab{font-weight:600;font-size:14.5px}
+.opt .priv{font-size:12.5px;color:var(--muted)}
+.opt .price{text-align:right;font:500 17px var(--mono);white-space:nowrap}
+.opt .pn{text-align:right;font-size:12px;color:var(--muted);white-space:nowrap}
+.opt .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;color:var(--muted);align-items:center}
+.opt .meta .warn{color:var(--amber);font-weight:600}
+.opt .meta .bad{color:var(--cinnabar);font-weight:600}
+.opt .meta .up{color:var(--cinnabar)}
+.opt .meta .down{color:var(--jade)}
+.chg{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.spark{width:48px;height:14px;flex:none}
+.spark path{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:11px 14px;background:var(--raised)}
+.foot .note{font-size:12.5px;color:var(--muted);flex:1;min-width:200px}
+.maybe-note{font-size:13px;color:var(--muted)}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+footer{margin-top:34px;font-size:13px;color:var(--muted);display:grid;gap:6px}
+@media (max-width:560px){
+  header h1{font-size:27px}
+  .overview{grid-template-columns:1fr}
+  .ov{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;align-items:center}
+  .ov small{margin:0} .ov .s{grid-column:1/-1}
+  .top{grid-template-columns:1fr}
+  .top img{height:170px}
+}
+.how{grid-column:1/-1;font-size:13px;background:var(--indigo-soft);color:var(--fg);border-radius:10px;padding:6px 10px;margin-top:4px}
+.how b{font-weight:600}
+.facts{font-size:13px;color:var(--muted);display:grid;gap:2px}
+.chip.new{background:var(--indigo-soft);color:var(--indigo)}
+.chip.liked{background:var(--amber-soft);color:var(--love)}
+.steps{margin:14px 0 0;padding:12px 14px 12px 34px;background:var(--surface);border:1px solid var(--line);border-radius:14px;font-size:14px;display:grid;gap:4px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.filters .btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rank{font:500 12px var(--mono);color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="eyebrow">Beijing · Wed 23 – Sun 27 Dec · 4 nights</div>
+    <h1>Beijing: Casper gets his own room</h1>
+    <p>Every option here is two rooms (or one flat with two bedrooms). Cheapest available first. Prices and rooms are re-checked on Trip.com and Booking.com by a script.</p>
+    <ol class="steps">
+      <li>Pick a card and tap <b>Book</b>. The link opens with the dates, 3 adults and the number of rooms already filled in.</li>
+      <li>Choose the room named in the blue box (e.g. "2 × Superior Queen Room") and check the cancellation line matches.</li>
+      <li>Put all three names on the booking (Trip.com asks for one guest name per room). Passports must match.</li>
+    </ol>
+    <div class="status" id="status" style="margin-top:12px"><span class="dot"></span><span class="grow" id="statusText">Loading the latest check…</span><button class="btn" id="reload" type="button">Reload</button></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter">
+      <button class="btn" type="button" data-f="all">All, incl. windowless</button>
+      <button class="btn" type="button" data-f="window" aria-pressed="true">Windows only</button>
+      <button class="btn" type="button" data-f="liked">Liked last round</button>
+      <button class="btn" type="button" data-f="new">New finds</button>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer>
+    <div>Prices are NZ$ totals for all 4 nights and all three of you, taxes included, as each site shows them to a logged-out visitor. The split is each person's own room (two equal rooms: half each; a two-bedroom flat: couple two thirds, Casper one third).</div>
+    <div>Members' prices can be lower. Always confirm the room and the cancellation terms on the booking page before paying.</div>
+    <div><a href="../beijing-rooms/">Swipe page with all the photos</a> · <a href="../live/">All cities, liked stays</a></div>
+  </footer>
+</div>
+<script>
+const DATA_URL = new URLSearchParams(location.search).get('data') || 'https://raw.githubusercontent.com/OscarMcG-dev/asia-trip/availability-beijing/availability.json';
+const PRIV = {
+  two_bed: 'One flat, two bedrooms, one bathroom',
+  separate_rooms: 'Two separate rooms, own bathrooms',
+};
+const SITE = {trip: 'Trip.com', booking: 'Booking.com'};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nz = n => '$' + Math.round(n).toLocaleString('en-NZ');
+const ago = t => {
+  const m = Math.round((Date.now() - Date.parse(t)) / 60000);
+  if (m < 1) return 'just now';
+  if (m < 60) return `${m} min ago`;
+  const h = Math.floor(m / 60);
+  return h < 24 ? `${h} h ${m % 60} min ago` : `${Math.floor(h / 24)} days ago`;
+};
+let cfg, meta = {}, avail, lastGenerated = null, filter = 'window';
+try{ filter = localStorage.getItem('bjl.filter') || 'window'; }catch{}
+
+const bookUrl = (s, st) => s.site === 'trip'
+  ? `https://www.trip.com/hotels/detail/?cityId=${s.cityId}&hotelId=${s.hotelId}&checkIn=${st.checkIn}&checkOut=${st.checkOut}&adult=3&children=0&crn=${s.rooms || 1}&curr=NZD&barcurr=NZD&locale=en-XX`
+  : `https://www.booking.com/hotel/cn/${s.slug}.en-gb.html?checkin=${st.checkIn}&checkout=${st.checkOut}&group_adults=3&no_rooms=${s.rooms || 1}&group_children=0&selected_currency=NZD`;
+
+// Couple / Casper: each pays their own room; a two-bedroom flat splits 2/3 : 1/3.
+function split(b, privacy){
+  if (privacy !== 'separate_rooms') return [b.total * 2 / 3, b.total / 3];
+  const p = b.picked || [];
+  if (p.length === 2 && p.every(x => x.qty === 1)){ const [a, c] = [...p].sort((x, y) => y.total - x.total); return [a.total, c.total]; }
+  return [b.total / 2, b.total / 2];
+}
+const noWindow = t => /no window|basement|hallway/i.test(t.note || '') || /no window/i.test(t.label);
+
+function spark(h){
+  const pts = h.filter(p => p[1] > 0);
+  if (pts.length < 2) return '';
+  const xs = pts.map(p => Date.parse(p[0])), ys = pts.map(p => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const d = pts.map((p, i) => `${i ? 'L' : 'M'}${(x1 > x0 ? (xs[i] - x0) / (x1 - x0) * 62 + 1 : 32).toFixed(1)} ${(y1 > y0 ? 16 - (ys[i] - y0) / (y1 - y0) * 14 : 9).toFixed(1)}`).join('');
+  return `<svg class="spark" viewBox="0 0 64 18" aria-hidden="true"><path d="${d}"/></svg>`;
+}
+function change(h, cur){
+  const prices = h.filter(p => p[1] > 0);
+  if (!cur || prices.length < 2) return '';
+  const first = prices[0], diff = Math.round(cur - first[1]);
+  if (!diff) return '';
+  const since = new Date(first[0]).toLocaleDateString('en-NZ', {day: 'numeric', month: 'short'});
+  return `<span class="chg ${diff > 0 ? 'up' : 'down'}">${diff > 0 ? '▲' : '▼'} ${nz(Math.abs(diff))} since ${esc(since)}${spark(h)}</span>`;
+}
+
+function stayStatus(a){
+  if (!a) return ['unk', 'Not checked yet'];
+  const live = a.targets.filter(t => t.best);
+  if (!a.sources.some(s => s.ok)) return ['unk', 'Could not check'];
+  if (!live.length) return ['gone', 'Sold out for our dates'];
+  const low = live.some(t => t.best.left != null && t.best.left <= 2);
+  const all = live.length === a.targets.length;
+  if (low) return ['low', all ? 'Available · last rooms' : 'Some options gone · last rooms'];
+  return all ? ['ok', 'Available'] : ['low', 'Some options gone'];
+}
+
+function optRow(t, hist){
+  const b = t.best;
+  const priv = [PRIV[t.privacy], t.note].filter(Boolean).join(' · ');
+  if (!b){
+    const why = t.options.flatMap(o => o.missing || []).join('; ') || 'Could not check';
+    return `<div class="opt off"><div><div class="lab">${esc(t.label)}</div><div class="priv">${esc(priv)}</div></div>
+      <div><div class="price">—</div></div><div class="meta"><span class="bad">${esc(why)}</span></div></div>`;
+  }
+  const [c, k] = split(b, t.privacy);
+  const left = b.left != null && b.left <= 3 ? `<span class="warn">${b.left === 1 ? 'Last one' : `Only ${b.left} left`} of this type</span>` : '';
+  const pick = (b.picked || []).map(p => `${p.qty > 1 ? p.qty + ' × ' : ''}${p.name}`).join(' + ');
+  return `<div class="opt"><div><div class="lab">${esc(t.label)}</div><div class="priv">${esc(priv)}</div></div>
+    <div><div class="price">${nz(b.total)}</div><div class="pn">${nz(b.perNight)}/night</div></div>
+    <div class="meta">${left}
+      <span>${b.freeCancel ? esc(b.cancel || 'Free cancellation') : '<span class="bad">' + esc(b.cancel || 'Not free to cancel') + '</span>'}</span>
+      <span>Oscar &amp; Ina ${nz(c)} · Casper ${nz(k)}</span>
+      <span>on ${SITE[b.site]}</span>${change(hist[t.label] || [], b.total)}</div>
+    <div class="how">On ${SITE[b.site]}, choose: <b>${esc(pick)}</b></div></div>`;
+}
+
+const cheapest = st => (avail?.stays?.[st.id]?.targets || []).filter(t => t.best && (filter !== 'window' || !noWindow(t))).map(t => t.best.total).sort((a, b) => a - b)[0];
+
+function stayCard(st, i){
+  const m = meta[st.id] || {};
+  const a = avail?.stays?.[st.id];
+  const [cls, label] = stayStatus(a);
+  const photo = m.photos?.[0]?.url;
+  const chips = [
+    st.liked ? `<span class="chip liked">Liked last round${st.votes?.ina === 'love' ? ' · Ina ♥' : ''}${st.votes?.casper === 'yes' ? ' · Casper ✓' : ''}</span>` : '',
+    st.new ? '<span class="chip new">New find</span>' : '',
+    m.rating ? `<span class="chip rating">${esc(String(m.rating).split(' ')[0])}${m.reviews ? ` · ${esc(m.reviews)} reviews` : ''}</span>` : '',
+  ].join('');
+  const stn = m.transit?.stations?.[0];
+  const facts = [
+    stn ? `${esc(stn.name)} metro (${esc((stn.lines || []).join(', '))}) · ${esc(stn.walk_min)} min walk` : '',
+    m.address ? esc(m.address) : '',
+  ].filter(Boolean).map(x => `<div>${x}</div>`).join('');
+  let targets = a ? a.targets : st.targets;
+  if (filter === 'window') targets = targets.filter(t => !noWindow(t));
+  const opts = a ? targets.map(t => optRow(t, a.history || {})).join('') : targets.map(t => `<div class="opt off"><div><div class="lab">${esc(t.label)}</div></div><div></div></div>`).join('');
+  const best = targets.map(t => t.best).filter(Boolean).sort((x, y) => x.total - y.total)[0];
+  const primary = best?.site || st.sources[0].site;
+  const srcs = st.sources.map(s => `<a class="btn ${s.site === primary ? 'primary' : ''}" href="${esc(bookUrl(s, st))}" target="_blank" rel="noopener">Book on ${SITE[s.site]}</a>`).join('');
+  const stale = (a?.sources || []).filter(s => s.stale || !s.ok).map(s => s.stale ? `${SITE[s.site]} last read ${ago(s.checkedAt)}` : `${SITE[s.site]} could not be read`);
+  const watch = (m.watch || []).slice(0, 2).join(' ');
+  return `<article class="stay" id="${esc(st.id)}">
+    <div class="top">${photo ? `<img src="${esc(photo)}" alt="${esc(m.photos[0].caption || m.name || '')}" loading="lazy">` : '<div></div>'}
+      <div class="info">
+        <div class="rank">#${i + 1}${best ? ' · from ' + nz(best.total) : ''}</div>
+        <h3>${esc(m.name || st.id)}</h3>
+        ${m.name_local ? `<div class="local">${esc(m.name_local)}</div>` : ''}
+        <div class="chips">${chips}</div>
+        <div class="facts">${facts}</div>
+        <span class="badge ${cls}">${esc(label)}</span>
+      </div></div>
+    <div class="opts">${opts}</div>
+    <div class="foot">${srcs}<span class="note">${esc(stale.join(' · ') || watch)}</span></div>
+  </article>`;
+}
+
+function render(){
+  const main = $('#main');
+  if (!cfg){ main.innerHTML = '<div class="empty">Loading…</div>'; return; }
+  let list = cfg.stays.filter(st => filter === 'liked' ? st.liked : filter === 'new' ? st.new : true);
+  if (filter === 'window') list = list.filter(st => st.targets.some(t => !noWindow(t)));
+  list = list.map(st => [st, cheapest(st)]).sort((x, y) => (x[1] ?? 1e9) - (y[1] ?? 1e9)).map(x => x[0]);
+  main.innerHTML = list.length ? `<section class="city">${list.map(stayCard).join('')}</section>` : '<div class="empty">Nothing matches this filter.</div>';
+  document.querySelectorAll('#filters .btn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === filter)));
+}
+
+function renderStatus(err){
+  const box = $('#status'), txt = $('#statusText');
+  box.classList.remove('late', 'err');
+  if (!avail){ box.classList.add('err'); txt.textContent = err ? `Could not load the availability data (${err}).` : 'Loading the latest check…'; return; }
+  const all = Object.values(avail.stays).flatMap(s => s.sources);
+  let newest = null;
+  for (const s of all) if (s.ok && !s.stale && s.checkedAt && (!newest || s.checkedAt > newest)) newest = s.checkedAt;
+  const age = newest ? (Date.now() - Date.parse(newest)) / 60000 : Infinity;
+  const failed = all.filter(s => !s.ok || s.stale).length;
+  let t = `Prices checked ${newest ? ago(newest) : 'never'}.`;
+  if (age > 180){ box.classList.add('late'); t += ' Prices may have moved since; the Book link always shows the current price.'; }
+  if (failed) t += ` ${failed} listing${failed > 1 ? 's' : ''} could not be read this time.`;
+  if (err) t += ` (Latest refresh failed: ${err}.)`;
+  txt.textContent = t;
+}
+
+async function loadAvail(){
+  try{
+    const r = await fetch(DATA_URL + (DATA_URL.includes('?') ? '&' : '?') + 't=' + Date.now(), {cache: 'no-store'});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const j = await r.json();
+    const changed = j.generated !== lastGenerated;
+    avail = j; lastGenerated = j.generated;
+    if (changed) render();
+    renderStatus();
+  }catch(e){ renderStatus(e.message); }
+}
+
+async function boot(){
+  const get = u => fetch(u, {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  const [c, ...metas] = await Promise.all([fetch('stays.json', {cache: 'no-cache'}).then(r => r.json()), get('../data.json'), get('../beijing-rooms/new-properties.json'), get('../beijing-rooms/prospects-2026-12-03.json')]);
+  cfg = c;
+  for (const d of metas) for (const p of d.properties || []) meta[p.id] = {...meta[p.id], ...p};
+  document.querySelectorAll('#filters .btn').forEach(b => b.onclick = () => { filter = b.dataset.f; try{ localStorage.setItem('bjl.filter', filter); }catch{} render(); });
+  render();
+  await loadAvail();
+  setInterval(loadAvail, 3 * 60 * 1000);
+  setInterval(() => avail && renderStatus(), 30 * 1000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) loadAvail(); });
+  $('#reload').addEventListener('click', loadAvail);
+}
+boot().catch(e => { $('#main').innerHTML = `<div class="empty">Could not load the page data: ${esc(e.message)}</div>`; });
+</script>
+</body>
+</html>

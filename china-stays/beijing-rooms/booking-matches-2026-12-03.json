@@ -1,0 +1,118 @@
+{
+ "checked": "2026-12-03",
+ "method": "Booking.com pages read in the built-in browser on 3 Dec 2026 (NZ), signed out, query checkin=2026-12-23&checkout=2026-12-27&group_adults=3&no_rooms=2&selected_currency=NZD. Candidates came from Booking map searches centred on each property's GCJ-02 pin (Booking places hotels in GCJ-02), Booking's search-box suggestions, and WebSearch site:booking.com. Prices are per room for 4 nights, taxes included. Where Booking showed a 'Sign in for this members-only price' figure, price_nzd_4n is the price shown to a signed-out guest and member_price_nzd_4n is the signed-in price. A null slug means no matching listing was found, not that one cannot exist: Booking's map search hides listings with no availability (Spring Time only turned up through WebSearch).",
+ "matches": {
+  "bj-truego-yonghegong": {
+   "booking_slug": null,
+   "match_confidence": "low",
+   "booking_rooms": [],
+   "note": "Not found. No TRUE GO listing within 1 km of the Dongtucheng Road pin on the Booking map. Booking's search box offered only other TRUE GO branches (Jianguomen, Shangde Nongyedaxue, Xizhimen, Summer Palace), and WebSearch found only Asian Games Village, Sanyuanqiao, Jianguomen and Dongsi (Lanyue) branches."
+  },
+  "bj-dongsi-hotel": {
+   "booking_slug": null,
+   "match_confidence": "low",
+   "booking_rooms": [],
+   "note": "Not found. The nearest Booking listing to the Dadoufu Lane pin is a different hotel, 海友北京东四协和医院酒店 (hai-you-bei-jing-dong-si-xie-he-yi-yuan-jiu-dian), 200 m away. The search box and WebSearch (English and 北京东四饭店) found no match."
+  },
+  "bj-nostalgia-yonghegong": {
+   "booking_slug": "nostalgia-beijing",
+   "match_confidence": "high",
+   "booking_rooms": [
+    {"name": "Superior Queen Room", "matches_our_room": "2 x Queen Bed Room (18 m2, 1 double bed)", "bookable": true, "rooms_left": 4, "price_nzd_4n": 451, "price_nzd_4n_2rooms": 903, "breakfast": "not included (NZD 11)", "cancel": "Free cancellation before 18:00 on 23 Dec 2026; pay nothing until 21 Dec 2026", "also": "same room with breakfast included: NZD 536 per room"},
+    {"name": "Standard Double or Twin Room", "matches_our_room": "2 x Twin Bed Room (18 m2, 2 single beds)", "bookable": true, "rooms_left": 5, "price_nzd_4n": 493, "price_nzd_4n_2rooms": 987, "breakfast": "not included (NZD 11)", "cancel": "Free cancellation before 18:00 on 23 Dec 2026; pay nothing until 21 Dec 2026", "also": "with breakfast: NZD 577 per room"},
+    {"name": "Standard Double Room with Fan", "matches_our_room": null, "bookable": true, "rooms_left": 4, "price_nzd_4n": 429, "price_nzd_4n_2rooms": 859, "breakfast": "not included (NZD 11)", "cancel": "Free cancellation before 18:00 on 23 Dec 2026; pay nothing until 21 Dec 2026"},
+    {"name": "Family Room", "matches_our_room": null, "bookable": true, "rooms_left": 4, "price_nzd_4n": 551, "breakfast": "not included (NZD 11)", "cancel": "Free cancellation before 18:00 on 23 Dec 2026; pay nothing until 21 Dec 2026", "also": "1 single + 1 double, max 3 guests"}
+   ],
+   "note": "Address on Booking: No.46 Fangjia Hutong, Dongcheng, 100007. Booking prices showed '5% off' with no sign-in needed. Booking's own suggestion for 3 adults was 2 x Standard Double Room with Fan, NZD 859."
+  },
+  "bj-jingman-dashilan": {
+   "booking_slug": null,
+   "match_confidence": "low",
+   "booking_rooms": [],
+   "note": "Not found. The Booking listings within 150 m of the Dashilan West Street pin are other hotels: IMMERSING, Atour Qianmen Street, QiuGuo Chao He Dashilan Xijie, JI Qianmen, Orange Dashilan and Qiuguo Xi Yuan. The search box returned nothing for 京漫智旅, and WebSearch found nothing either."
+  },
+  "bj-saga-tuanjiehu": {
+   "booking_slug": "beijing-saga",
+   "match_confidence": "high",
+   "booking_rooms": [
+    {"name": "Standard Double Room without Window", "matches_our_room": "probably 'Selected Double Room 1' (window faces hallway); not confirmed", "bookable": true, "rooms_left": 5, "price_nzd_4n": 503, "member_price_nzd_4n": 385, "breakfast": "not included (NZD 6)", "cancel": "Free cancellation before 22 Dec 2026; no prepayment, pay at the property"},
+    {"name": "Standard Twin Room without Window", "matches_our_room": null, "bookable": true, "rooms_left": 6, "price_nzd_4n": 503, "member_price_nzd_4n": 385, "breakfast": "not included (NZD 6)", "cancel": "Free cancellation before 22 Dec 2026; pay at the property"},
+    {"name": "Classic Queen Room", "matches_our_room": "possibly '2 x Premium Queen Room' (windowed); not confirmed", "bookable": true, "price_nzd_4n": 563, "member_price_nzd_4n": 430, "breakfast": "not included (NZD 6)", "cancel": "Free cancellation before 22 Dec 2026; pay at the property"},
+    {"name": "Classic Twin Room", "matches_our_room": null, "bookable": true, "price_nzd_4n": 563, "member_price_nzd_4n": 430, "breakfast": "not included (NZD 6)", "cancel": "Free cancellation before 22 Dec 2026; pay at the property"},
+    {"name": "Single Room", "matches_our_room": "possibly 'Cozy Single Room', but Booking lists it as 20 m2 against 12-15 m2 on Trip.com; not confirmed", "bookable": true, "rooms_left": 5, "price_nzd_4n": 518, "member_price_nzd_4n": 396, "breakfast": "not included (NZD 6)", "cancel": "Free cancellation before 22 Dec 2026; pay at the property"}
+   ],
+   "note": "Address on Booking: No.12 Nongzhanguan South, Chaoyang, 100125. None of Booking's room names match our Trip.com names (Selected Double Room 1, Cozy Single Room, Premium Queen Room). Every type can be booked for 2 rooms. The lower prices on the page need a Booking.com sign-in. Each type also has a breakfast-included rate about NZD 50 higher."
+  },
+  "bj-springtime-dongsi": {
+   "booking_slug": "spring-time-hostel",
+   "match_confidence": "high",
+   "booking_rooms": [],
+   "note": "The listing is titled '映向派京春酒店 SpringTime Hotel', the same Chinese name as ours, at 'South West Corner of Dongsi Subway Station (Line5 Exit.D, Line6 Exit.G), Dongcheng, 100010'. Booking says: no availability on its site for this property between 23 and 27 Dec 2026, so no room types or prices are shown."
+  },
+  "bj-super8-gongti": {
+   "booking_slug": "super8yue-jiu-dian-bei-jing-san-li-tun-tai-gu-li-dian",
+   "match_confidence": "high",
+   "booking_rooms": [
+    {"name": "Double Room", "matches_our_room": "unclear: only room type offered; 15 m2, 1 large double bed, no window info shown. Our picks are Superior Queen (courtyard window) or Business Queen (no window)", "bookable": true, "rooms_left": 3, "price_nzd_4n": 436, "price_nzd_4n_2rooms": 872, "breakfast": "buffet breakfast included", "cancel": "Free cancellation before 18:00 on 23 Dec 2026; no prepayment, pay at the property"}
+   ],
+   "note": "Address on Booking: Super8 Hotel, Sunshine City, No. 18 Xinzhong Street, Dongcheng. 17 reviews (8.6). House rules list cash as the only accepted payment method. Only one room type is offered on Booking for these dates."
+  },
+  "bj-chonpines-dongsi-north": {
+   "booking_slug": null,
+   "match_confidence": "medium",
+   "booking_rooms": [],
+   "note": "Not found. Booking's search box shows only two Chonpines branches in Beijing (Daxing Airport Caoqiao and Universal Resort Wanshengxi). No Chonpines listing within 1 km of the Dongsi North Street pin, and WebSearch for 非繁城品 found nothing."
+  },
+  "bj-yise-guomao": {
+   "booking_slug": "beijing-shimao-tianjie",
+   "match_confidence": "high",
+   "booking_rooms": [],
+   "trip_hotel_id": null,
+   "note": "Booking page confirmed today: 'Yise Apartment Beijing Guomao CBD Branch', Room 1903 Tower A Shi Jie Cheng, No.10 Jinhui Road. Booking room table not rechecked. Not found on Trip.com: searching 'Yise Apartment' found nothing in Beijing. Searching 十里堡 世界城 公寓 found a different World City operator, Beijing World City Business Apartment Hotel 北京世界城商务公寓酒店(国贸世贸天阶店), hotelId 48927699, at Tower B, No. 6 Jinhui Road. That is not Yise (Tower A, No. 10), and it is also not Mengfei (115065518)."
+  },
+  "bj-leqin-wudaoying": {
+   "booking_slug": "qin-fu-xiao-yuan-fa-shi-qing-she-jiu-dian-bei-jing-yong-he-gong-nan-luo-gu-xiang",
+   "match_confidence": "high",
+   "booking_rooms": [],
+   "trip_hotel_id": "134917576",
+   "note": "Found on Trip.com as 'Le Qin Courtyard Hotel (北京秦府|法式琉廊·全景露台四合院 (雍和宫南锣鼓巷店))', No. 38 Wudaoying Hutong, Dongcheng: same address as the Booking listing. Trip.com rooms and prices not checked. Booking room table not rechecked."
+  },
+  "bj-yard-nanluogu": {
+   "booking_slug": "pierr-palace-hotel-beijing-nanluo-guxiang",
+   "match_confidence": "high",
+   "booking_rooms": [
+    {"name": "Classic Twin Room", "matches_our_room": "2 x Classic Room (2 beds)", "bookable": true, "rooms_left": 2, "price_nzd_4n": 610, "price_nzd_4n_2rooms": 1220, "cancel": "Free cancellation before 22 Dec 2026; pay the property before arrival"},
+    {"name": "Classic Double Room", "matches_our_room": "possibly the queen option; Booking has no 'Wonderful Queen Bed Room'", "bookable": true, "rooms_left": 2, "price_nzd_4n": 610, "price_nzd_4n_2rooms": 1220, "cancel": "Free cancellation before 22 Dec 2026; pay the property before arrival"},
+    {"name": "Standard Double Room", "matches_our_room": null, "bookable": false, "rooms_left": 1, "price_nzd_4n": 542, "cancel": "Free cancellation before 22 Dec 2026; pay the property before arrival", "why_not": "only 1 left, so 2 rooms not possible"},
+    {"name": "Superior Double Room", "matches_our_room": null, "bookable": true, "rooms_left": 2, "price_nzd_4n": 678, "price_nzd_4n_2rooms": 1356, "cancel": "Free cancellation before 22 Dec 2026; pay the property before arrival"},
+    {"name": "Superior Twin Room", "matches_our_room": null, "bookable": true, "rooms_left": 2, "price_nzd_4n": 678, "price_nzd_4n_2rooms": 1356, "cancel": "Free cancellation before 22 Dec 2026; pay the property before arrival"},
+    {"name": "Deluxe Double Room", "matches_our_room": null, "bookable": false, "rooms_left": 1, "price_nzd_4n": 813, "cancel": "Free cancellation before 22 Dec 2026; pay the property before arrival", "why_not": "only 1 left"}
+   ],
+   "note": "Address on Booking: No.140 B, Jiaodaokou South Street, Dongcheng, 100009. Booking review score 6.9 from 27 reviews. All room types are 20-30 m2. Breakfast terms not shown in the table."
+  },
+  "bj-yard-tiananmen": {
+   "booking_slug": null,
+   "match_confidence": "medium",
+   "booking_rooms": [],
+   "note": "Not found. The nearest Yard listing on Booking is 'THE YARD HOTEL BEIJING BianyiFang Tiananmen Square Qianmen' (bei-jing-qian-men-yi-ting-zhen-she-jiu-dian-bei-jing). Its address is No. 65-77 Xianyukou Street, not 26 Buxiangzi Hutong, and its rooms (Deluxe Triple, Small Double, Superior Double, Superior Queen) and prices (NZD 710+ per room) do not match our Zhenshe/Vintage rooms. Treated as a different branch."
+  },
+  "bj-zhuchangan-jianguomen": {
+   "booking_slug": null,
+   "match_confidence": "low",
+   "booking_rooms": [],
+   "note": "Not found. Nothing within 300 m of the Jianguomen Outer Street pin matches (nearest: Beijing Jinlong Hotspring, HanTing Guomao Jianguomen). WebSearch for 住长安 / Stay at Chang'an found only unrelated Chang'an-named hotels."
+  },
+  "bj-guanyue-xizhimen": {
+   "booking_slug": null,
+   "match_confidence": "low",
+   "booking_rooms": [],
+   "note": "Not found. No listing within 600 m of the Zuanhe Center pin. Nearest are Jinjiang Inn Beijing Zoo (0.6 km) and TRUE GO Select Xizhimen Jiaotong University (0.9 km). WebSearch for 观悦 / Guanyue found nothing. Our entry is a 1-room family listing; the check used 2 rooms as briefed."
+  },
+  "bj-truego-lanyue-dongsi": {
+   "booking_slug": null,
+   "match_confidence": "medium",
+   "booking_rooms": [],
+   "note": "WebSearch turned up a Booking slug 'qiu-guo-lan-yue-bei-jing-dong-si-gui-jie-dian-beijing1' (title 'True Go Hotel, Beijing', No. 93 Dongsi area). Today that URL redirects to the generic Beijing search results (hlrd=14), so the listing appears closed or delisted. Not shown on the map search either. Nothing bookable."
+  }
+ }
+}

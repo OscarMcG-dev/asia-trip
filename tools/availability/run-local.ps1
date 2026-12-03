@@ -1,17 +1,21 @@
 # Trip.com blocks GitHub's servers, so this runs the full check from this PC and publishes it
 # to the "availability" branch that china-stays/live/ reads. Safe to run by hand or on a schedule.
+# -Config beijing checks china-stays/beijing-live/stays.json and publishes to the "availability-beijing" branch.
+param([ValidateSet('live', 'beijing')][string]$Config = 'live')
 $ErrorActionPreference = 'Stop'
 $here = $PSScriptRoot
 $site = Resolve-Path (Join-Path $here '..\..')
-$work = Join-Path $env:TEMP 'stays-availability'
+$folder = @{ live = 'live'; beijing = 'beijing-live' }[$Config]
+$branch = @{ live = 'availability'; beijing = 'availability-beijing' }[$Config]
+$work = Join-Path $env:TEMP $(if ($Config -eq 'live') { 'stays-availability' } else { 'stays-availability-beijing' })
 $log = Join-Path $work 'last-run.log'
 New-Item -ItemType Directory -Force $work | Out-Null
 Start-Transcript -Path $log -Force | Out-Null
 try {
   Set-Location $site
-  git fetch -q --depth=1 origin availability 2>$null
+  git fetch -q --depth=1 origin $branch 2>$null
   $prev = Join-Path $work 'prev.json'
-  git show origin/availability:availability.json 2>$null | Out-File -Encoding utf8 $prev
+  git show origin/${branch}:availability.json 2>$null | Out-File -Encoding utf8 $prev
   if (-not (Get-Content $prev -Raw -ErrorAction SilentlyContinue)) { '{}' | Out-File -Encoding utf8 $prev }
   $out = Join-Path $work 'out'
   if (Test-Path $out) { Remove-Item -Recurse -Force $out }
@@ -22,15 +26,15 @@ try {
   if (-not (Get-ChildItem $env:PLAYWRIGHT_BROWSERS_PATH -Recurse -Filter 'headless_shell.exe' -ErrorAction SilentlyContinue)) {
     Push-Location $here; npx playwright install chromium-headless-shell; Pop-Location
   }
-  node (Join-Path $here 'poll.mjs') (Join-Path $site 'china-stays\live\stays.json') $prev (Join-Path $out 'availability.json')
+  node (Join-Path $here 'poll.mjs') (Join-Path $site "china-stays\$folder\stays.json") $prev (Join-Path $out 'availability.json')
   if ($LASTEXITCODE -ne 0) { throw "poll.mjs failed ($LASTEXITCODE)" }
   Set-Location $out
-  git init -q -b availability
+  git init -q -b $branch
   git config user.name 'stays-bot (Oscar PC)'
   git config user.email 'stays-bot@users.noreply.github.com'
   git add availability.json
   git commit -qm "Availability (PC) $((Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm'))Z"
-  git push -qf https://github.com/OscarMcG-dev/asia-trip.git availability
+  git push -qf https://github.com/OscarMcG-dev/asia-trip.git $branch
   if ($LASTEXITCODE -ne 0) { throw "push failed ($LASTEXITCODE)" }
   Write-Output 'published'
 } finally { Stop-Transcript | Out-Null }
