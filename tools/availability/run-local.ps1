@@ -13,9 +13,10 @@ New-Item -ItemType Directory -Force $work | Out-Null
 Start-Transcript -Path $log -Force | Out-Null
 try {
   Set-Location $site
-  git fetch -q --depth=1 origin $branch 2>$null
+  # First run for a config: the branch does not exist yet, so start from an empty snapshot.
+  try { git fetch -q --depth=1 origin $branch 2>$null } catch {}
   $prev = Join-Path $work 'prev.json'
-  git show origin/${branch}:availability.json 2>$null | Out-File -Encoding utf8 $prev
+  try { git show origin/${branch}:availability.json 2>$null | Out-File -Encoding utf8 $prev } catch {}
   if (-not (Get-Content $prev -Raw -ErrorAction SilentlyContinue)) { '{}' | Out-File -Encoding utf8 $prev }
   $out = Join-Path $work 'out'
   if (Test-Path $out) { Remove-Item -Recurse -Force $out }
