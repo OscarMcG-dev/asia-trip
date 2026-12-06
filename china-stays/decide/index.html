@@ -267,6 +267,7 @@ dialog.whobox::backdrop{background:color-mix(in srgb,var(--bg) 70%,transparent);
 .empty{padding:16px;border-radius:14px;background:var(--surface);border:1px solid var(--line);color:var(--muted);text-align:center}
 @media (min-width:760px){.cityhd h2{font-size:32px}}
 .shots img,.cmp .ph img{cursor:zoom-in}
+.cmp .ph .pc{position:absolute;right:8px;bottom:8px;pointer-events:none;font:500 11px var(--mono);padding:3px 8px;border-radius:999px;background:rgba(8,10,14,.7);color:#fff}
 .lb{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(8,10,14,.94);touch-action:pan-y}
 .lb[hidden]{display:none}
 .lb img{max-width:100vw;max-height:100dvh;object-fit:contain;cursor:zoom-out}
@@ -587,7 +588,8 @@ function compareView(city, set, front) {
   const head = $('thead'), hr = $('tr');
   set.forEach((s, i) => {
     const td = $('td'); const ph = $('div', 'ph');
-    if (s.photos[0]) { const im = new Image(); im.referrerPolicy = 'no-referrer'; im.src = s.photos[0]; im.alt = s.name; im.onerror = () => im.remove(); ph.append(im); }
+    if (s.photos[0]) { const im = new Image(); im.referrerPolicy = 'no-referrer'; im.src = s.photos[0]; im.alt = s.name; im.onerror = () => im.remove(); im._set = s.photos; ph.append(im);
+      if (s.photos.length > 1) ph.append($('span', 'pc', s.photos.length + ' photos')); }
     if (s.caution) ph.append($('span', 'warn', esc(s.caution)));
     td.append(ph);
     const nm = $('div', 'nm'); nm.append($('b', '', esc(s.name)));
@@ -951,7 +953,7 @@ fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).then(data => {
     if (from && from.isConnected) from.focus({ preventScroll: true }); from = null; };
   document.addEventListener('click', e => {
     const im = e.target.closest && e.target.closest('.shots img, .cmp .ph img'); if (!im) return;
-    const box = im.closest('.shots') || im.parentNode; set = [...box.querySelectorAll('img')].map(x => x.src); i = Math.max(0, set.indexOf(im.src));
+    const box = im.closest('.shots') || im.parentNode; set = im._set || [...box.querySelectorAll('img')].map(x => x.src); i = Math.max(0, set.indexOf(im.src));
     from = im.closest('.shots') || document.activeElement;
     big.referrerPolicy = 'no-referrer'; lb.hidden = false; document.documentElement.style.overflow = 'hidden'; show(); lb.querySelector('.x').focus();
   });
