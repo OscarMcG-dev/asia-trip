@@ -1,0 +1,3150 @@
+{
+ "checked": "6 Dec 2026",
+ "currency": "NZD",
+ "people": [
+  {
+   "id": "O",
+   "name": "Oscar"
+  },
+  {
+   "id": "I",
+   "name": "Ina"
+  },
+  {
+   "id": "C",
+   "name": "Casper"
+  }
+ ],
+ "couple": "Oscar & Ina",
+ "hk_casper_default": false,
+ "cities": [
+  {
+   "id": "beijing",
+   "name": "Beijing",
+   "dates": "23–27 Dec",
+   "nights": 4,
+   "cin": "2026-12-23",
+   "cout": "2026-12-27",
+   "tz": "China",
+   "stays": [
+    {
+     "id": "bj-hi-inn-puhuangyu",
+     "code": "9e85",
+     "src": "further",
+     "name": "Hi Inn",
+     "full": "Hi Inn (Beijing Puhuangyu Subway Station)",
+     "opts": {
+      "all": {
+       "total": 545,
+       "couple": 273,
+       "casper": 272,
+       "sel": "2 × Stress-Relief Double Bed Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=53815812&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "16 m²",
+       "beds": "1 queen each",
+       "window": "yes (Trip.com: has window(s))",
+       "cancel": {
+        "iso": "2026-12-22T18:00:00+08:00",
+        "text": "18:00, 22 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "16 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "10 min",
+        "centre": "~22 min (est.)"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/02001120008ctenk22748_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0202x120008ctew214630_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0203b120008cthiab9F40_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02042120008cthk2t9F39_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.5,
+      "reviews": 575,
+      "cancel": "Free cancellation before 18:00, 22 Dec (NZ$545 prepaid); an early-bird version is free to 23:00, 22 Dec at NZ$551",
+      "facts": [
+       [
+        "Nearest metro",
+        "Two lines, no change to the centre"
+       ],
+       [
+        "Train to Shanghai",
+        "~25 min to the station"
+       ]
+      ],
+      "good": [
+       "One of Beijing’s main sights is one metro stop away",
+       "Windows, 24-hour front desk"
+      ],
+      "watch": [
+       "Small rooms in a residential block south of the centre",
+       "A few reviews mention damp on the ground floor"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "bj-guanyue-xizhimen",
+     "code": "c24e",
+     "src": "shortlist",
+     "name": "Guanyue",
+     "full": "Guanyue Serviced Apartment (Beijing Xizhimen Subway Station)",
+     "opts": {
+      "all": {
+       "total": 666,
+       "couple": 333,
+       "casper": 333,
+       "sel": "2 × Business Room River-View",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=123066351&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "45 m²",
+       "beds": "1 queen bed each",
+       "window": "Yes, river view",
+       "cancel": {
+        "iso": "2026-12-23T18:00:00+08:00",
+        "text": "18:00, 23 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "45 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "6 min",
+        "centre": "20–30 min"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5812000u19qhs815E5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3n12000u19znsj5CC7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2v12000tvs2st67058_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4e12000qjoq9t2499E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1812000khf94d9244D_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.5,
+      "reviews": 4211,
+      "other": [
+       {
+        "channel": "Trip.com",
+        "total": 626,
+        "note": "2 × Guestroom, no window"
+       }
+      ],
+      "cancel": "18:00 23 Dec",
+      "facts": [
+       [
+        "Nearest metro",
+        "Three lines"
+       ],
+       [
+        "From the airport",
+        "~1 h by train, 45–60 min by taxi"
+       ],
+       [
+        "Train to Shanghai",
+        "~25 min to the station, no change"
+       ]
+      ],
+      "good": [
+       "Large rooms with big windows",
+       "Service rated 9.7"
+      ],
+      "watch": [
+       "West of the historic centre"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "bj-truego-lanyue-dongsi",
+     "code": "731e",
+     "src": "shortlist",
+     "name": "TRUE GO",
+     "full": "TRUE GO Hotel Lanyue (Beijing Dongsi Guijie)",
+     "opts": {
+      "all": {
+       "total": 965,
+       "couple": 483,
+       "casper": 482,
+       "sel": "2 × Biezhi Jingque Mini Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=76482399&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "10 m²",
+       "beds": "1 double each",
+       "cancel": {
+        "iso": "2026-12-23T18:00:00+08:00",
+        "text": "18:00, 23 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "10 m² each",
+        "beds": "Double + double",
+        "baths": "One each",
+        "metro": "5 min",
+        "centre": "~15 min by taxi"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/02023120008qhn62oB655_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200x120008qhnb6bEFA8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204j120008qhnb6v4049_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0205u120008qha3vi15ED_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0206l120008pru6hl0150_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.3,
+      "reviews": 1924,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 1128,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "18:00 on 23 Dec 2026 (prepay, 'Autumn promotion')",
+      "facts": [
+       [
+        "Nearest metro",
+        "Two lines, one is the airport train"
+       ],
+       [
+        "From the airport",
+        "~45 min, airport train to the door"
+       ],
+       [
+        "Train to Shanghai",
+        "~25 min by taxi"
+       ]
+      ],
+      "good": [
+       "Quiet courtyard in an old lane, next to a famous food street",
+       "Easiest arrival from the airport"
+      ],
+      "watch": [
+       "Tiny rooms",
+       "No lift or breakfast listed"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "bj-renjoy-ritan",
+     "code": "3d50",
+     "src": "shortlist",
+     "name": "Renjoy",
+     "full": "Renjoy Hotel (Beijing Shoudu Eryansuo Sanlitun)",
+     "opts": {
+      "all": {
+       "total": 1074,
+       "couple": 537,
+       "casper": 537,
+       "sel": "2 × Deluxe Double Bed Room (floor-to-ceiling window)",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=130973924&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "32–38 m²",
+       "beds": "1 queen (1.8 m) each",
+       "window": "yes, city view",
+       "cancel": {
+        "iso": "2026-12-23T18:00:00+08:00",
+        "text": "18:00, 23 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "32–38 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "16 min",
+        "centre": "~20 min by taxi"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc4a12000qusjujh2B15_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3a12000quskhrm69AD_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1o12000quske7k29AF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2912000quskk1s4277_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2r12000quso08h564A_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.6,
+      "reviews": 2018,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 857,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "18:00 on 23 Dec 2026 (prepay)",
+      "facts": [
+       [
+        "Nearest metro",
+        "Two lines"
+       ],
+       [
+        "From the airport",
+        "35–45 min by taxi"
+       ],
+       [
+        "Train to Shanghai",
+        "~30 min by taxi"
+       ]
+      ],
+      "good": [
+       "New (2025), big bright rooms",
+       "Next to a park, with malls and restaurants close by"
+      ],
+      "watch": [
+       "Metro is a 15–20 min walk: expect taxis"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "bj-scitech-jianguomenwai",
+     "code": "a41f",
+     "src": "shortlist",
+     "name": "Scitech",
+     "full": "Scitech Hotel",
+     "opts": {
+      "all": {
+       "total": 1075,
+       "couple": 538,
+       "casper": 537,
+       "sel": "2 × Superior 2-bed Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=6410223&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "25 m²",
+       "beds": "2 single beds each",
+       "cancel": {
+        "iso": "2026-12-23T18:00:00+08:00",
+        "text": "18:00, 23 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "25 m² each",
+        "beds": "2 singles each",
+        "baths": "One each",
+        "metro": "11 min",
+        "centre": "3–4 metro stops"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc3312000r9za1ofCD55_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1l12000ra0k0abE23C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3o12000tuxgtz8FA9C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3n12000ra3c68s33AB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201z120008aihewxD378_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.5,
+      "reviews": 5413,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 1114,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "18:00 on 23 Dec 2026 (prepay; pay-at-hotel has a 30-min window only)",
+      "facts": [
+       [
+        "Nearest metro",
+        "Two lines"
+       ],
+       [
+        "From the airport",
+        "50–60 min by train, 40–50 by taxi"
+       ],
+       [
+        "Train to Shanghai",
+        "~35 min by metro, one change"
+       ]
+      ],
+      "good": [
+       "Five-star hotel on the main avenue east of the historic centre",
+       "9.5 from 5,400+ reviews"
+      ],
+      "watch": [
+       "Small, dated rooms",
+       "Some reviews mention thin walls"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "bj-hwa-xidan",
+     "code": "7840",
+     "src": "shortlist",
+     "name": "HWA",
+     "full": "Beijing HWA Hotel",
+     "opts": {
+      "all": {
+       "total": 1197,
+       "couple": 798,
+       "casper": 399,
+       "sel": "Deluxe Two-bedroom Suite",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed, 2 bath",
+       "tier": 1,
+       "baths": "2",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=374801&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "70–75 m²",
+       "beds": "Bedroom 1: 1 queen bed; Bedroom 2: 1 single bed",
+       "window": "yes",
+       "cancel": {
+        "iso": "2026-12-22T12:00:00+08:00",
+        "text": "12:00, 22 Dec"
+       },
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "70–75 m² in all",
+        "beds": "Queen + single",
+        "baths": "2",
+        "metro": "6 min",
+        "centre": "2 metro stops"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc3g12000f21nl05384E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6g12000f21qu3iF897_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3b12000f21h13t789D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0206c120008p2sbr0BB98_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1v12000f21mq6e8C77_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.7,
+      "reviews": 698,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 1723,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "12:00 on 22 Dec 2026 (prepay or pay at hotel, same price)",
+      "facts": [
+       [
+        "Nearest metro",
+        "Two lines"
+       ],
+       [
+        "From the airport",
+        "60–70 min by train, 45–60 by taxi"
+       ],
+       [
+        "Train to Shanghai",
+        "~20 min by metro, no change"
+       ]
+      ],
+      "good": [
+       "Real two-bedroom, two-bathroom flat with a living room, rare this central",
+       "Rated 9.7; rooftop garden"
+      ],
+      "watch": [
+       "Dated kitchen and decor; basic breakfast",
+       "Street-facing rooms can hear traffic"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "bj-livefortuna-yabao",
+     "code": "db56",
+     "src": "shortlist",
+     "name": "Livefortuna",
+     "full": "Livefortuna Hotel",
+     "opts": {
+      "all": {
+       "total": 1227,
+       "couple": 614,
+       "casper": 613,
+       "sel": "2 × Flexible Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=821303&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "25 m²",
+       "beds": "1 queen bed each, on a loft level",
+       "window": "yes",
+       "cancel": {
+        "iso": "2026-12-23T12:00:00+08:00",
+        "text": "12:00, 23 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "25 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "15 min",
+        "centre": "~15 min by taxi"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0AD1s120009f53y5879A4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20091c000001ckqv28B73_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02002120009zj7ca3EE7F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0582f12000smvhqtb9E2E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6t12000rfbc3qdEA14_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.6,
+      "reviews": 6213,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 1176,
+        "note": "room not confirmed"
+       },
+       {
+        "channel": "Fliggy",
+        "total": 1417,
+        "note": "room match not confirmed"
+       }
+      ],
+      "cancel": "12:00 on 23 Dec 2026 (prepay)",
+      "facts": [
+       [
+        "Nearest metro",
+        "Two lines"
+       ],
+       [
+        "From the airport",
+        "35–45 min by taxi"
+       ],
+       [
+        "Train to Shanghai",
+        "~25 min by taxi"
+       ]
+      ],
+      "good": [
+       "Rooftop infinity pool and gym",
+       "Kitchenette in every room; 9.6 from 6,200+ reviews"
+      ],
+      "watch": [
+       "Metro is a 15–20 min walk: expect taxis"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Beds are up a stair, on a loft level"
+    },
+    {
+     "id": "bj-north-star-huiyuan",
+     "code": "47ff",
+     "src": "shortlist",
+     "name": "North Star",
+     "full": "North Star Huiyuan Apartment Hotel (VIP building)",
+     "opts": {
+      "all": {
+       "total": 832,
+       "couple": 555,
+       "casper": 277,
+       "sel": "Two-Bedroom Family Suite (with Balcony)",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed",
+       "tier": 2,
+       "baths": "Not stated",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=1&hotelId=1216806&checkIn=2026-12-23&checkOut=2026-12-27&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "cancel": {
+        "iso": "2026-12-22T23:59:00+08:00",
+        "text": "23:59, 22 Dec"
+       },
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "80–110 m² in all",
+        "beds": "King + 2 singles",
+        "baths": "Not stated",
+        "metro": "19 min",
+        "centre": "30+ min"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc4p12000k4y5z94EE0E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2s12000j615osl3595_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4c12000k4xy3955948_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4f12000k4xuc6dBBE9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200g1a00000195ai1A45F_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.3,
+      "reviews": 2856,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 905,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "23:59 on 22 Dec 2026 (prepay, or pay at hotel at same price)",
+      "facts": [
+       [
+        "Nearest metro",
+        "One line"
+       ],
+       [
+        "From the airport",
+        "~35 min by taxi"
+       ],
+       [
+        "Train to Shanghai",
+        "35–40 min by taxi"
+       ]
+      ],
+      "good": [
+       "A real two-bedroom suite with a balcony",
+       "Beside the Olympic park"
+      ],
+      "watch": [
+       "Older building (2008)"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Far from the main sights"
+    }
+   ]
+  },
+  {
+   "id": "shanghai",
+   "name": "Shanghai",
+   "dates": "27–30 Dec",
+   "nights": 3,
+   "cin": "2026-12-27",
+   "cout": "2026-12-30",
+   "tz": "China",
+   "stays": [
+    {
+     "id": "sh-homeinn-selected-daning",
+     "code": "c190",
+     "src": "further",
+     "name": "Homeinn",
+     "full": "Homeinn Selected Hotel (Shanghai Daning International Plaza Xizang North Road Subway Station)",
+     "opts": {
+      "all": {
+       "total": 460,
+       "couple": 230,
+       "casper": 230,
+       "sel": "2 × Business Queen Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=428135&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "25 m²",
+       "beds": "1 double each",
+       "window": "yes",
+       "cancel": {
+        "iso": "2026-12-27T18:00:00+08:00",
+        "text": "18:00, 27 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "25 m² each",
+        "beds": "Double + double",
+        "baths": "One each",
+        "metro": "11 min",
+        "centre": "~20 min (est.)"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0586412000smncn1v7814_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02031120008awzmhy667A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4z12000cm9yvz69CA9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3r12000cm6kha7335E_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.5,
+      "reviews": 3236,
+      "cancel": "Free cancellation before 18:00, 27 Dec (NZ$460 prepaid)",
+      "facts": [
+       [
+        "Nearest metro",
+        "One line, no change to the centre"
+       ],
+       [
+        "From our arrival station",
+        "50+ min"
+       ]
+      ],
+      "good": [
+       "Bigger rooms and a higher rating",
+       "Shopping mall next door"
+      ],
+      "watch": [
+       "Residential area north of the centre"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Long ride from our arrival station"
+    },
+    {
+     "id": "sh-yitel-railway-south",
+     "code": "f277",
+     "src": "shortlist",
+     "name": "Yitel",
+     "full": "Yitel Collection (Shanghai Train Station South Square)",
+     "opts": {
+      "all": {
+       "total": 488,
+       "couple": 244,
+       "casper": 244,
+       "sel": "2 × Business Queen Room (prepay rate)",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=48533183&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "15–18 m²",
+       "beds": "1 queen per room",
+       "window": "yes",
+       "cancel": {
+        "iso": "2026-12-26T23:59:00+08:00",
+        "text": "23:59, 26 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "15–18 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "8 min",
+        "centre": "2 metro stops"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/20091900000173epuFA2F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20041900000170007C407_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20061900000171nxrB822_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20091900000173e3u7677_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2007190000017ho67DF9C_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.2,
+      "reviews": 4677,
+      "other": [
+       {
+        "channel": "Fliggy",
+        "total": 494,
+        "note": null
+       },
+       {
+        "channel": "Trip.com",
+        "total": 605,
+        "note": "pay at hotel"
+       }
+      ],
+      "cancel": "23:59 on 26 Dec 2026",
+      "facts": [
+       [
+        "Nearest metro",
+        "Three lines"
+       ],
+       [
+        "From our arrival station",
+        "~45 min by metro, ~30 by taxi"
+       ],
+       [
+        "Train to Suzhou",
+        "12 min walk, if it leaves from this station"
+       ]
+      ],
+      "good": [
+       "Walk to a main railway station with trains to Suzhou",
+       "Laundry room, 24-hour front desk"
+      ],
+      "watch": [
+       "Busy station surroundings, not a pretty area"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "sh-citadines-xujiahui",
+     "code": "b8be",
+     "src": "shortlist",
+     "name": "Citadines",
+     "full": "Citadines Xujiahui Shanghai",
+     "opts": {
+      "all": {
+       "total": 601,
+       "couple": 301,
+       "casper": 300,
+       "sel": "2 × Studio Deluxe",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=760893&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "33 m²",
+       "beds": "1 queen bed (1.8 m) per studio",
+       "window": "yes (city view)",
+       "cancel": {
+        "iso": "2026-12-27T12:00:00+08:00",
+        "text": "12:00, 27 Dec"
+       },
+       "spec": {
+        "layout": "2 studios",
+        "size": "33 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "7 min",
+        "centre": "6–7 km"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0222b120008adsdjd69FC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200i1e000001fscjg27B9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200j1e000001ft14aB4F9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200p1e000001fq4m8FF02_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20061b000001a2j1a3CBA_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.5,
+      "reviews": 1438,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 731,
+        "note": "room not confirmed"
+       },
+       {
+        "channel": "Fliggy",
+        "total": 859,
+        "note": "cancellation terms not read"
+       }
+      ],
+      "cancel": "12:00 on 27 Dec 2026",
+      "facts": [
+       [
+        "Nearest metro",
+        "One line"
+       ],
+       [
+        "From our arrival station",
+        "~45 min by metro, 25–35 by taxi"
+       ],
+       [
+        "Train to Suzhou",
+        "~30 min to the station, no change"
+       ]
+      ],
+      "good": [
+       "Studios with full kitchen and washer-dryer",
+       "9.5 from 1,438 reviews; fresh breakfast"
+      ],
+      "watch": [
+       "South-west of the centre: metro or taxi for sights",
+       "Each studio is one open room"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "sh-yuju-jiashan",
+     "code": "eae1",
+     "src": "shortlist",
+     "name": "Yuju",
+     "full": "Yuju Hotel Apartment (Shanghai Zhongshan Hospital, Jiashan Road Metro Station)",
+     "opts": {
+      "all": {
+       "total": 713,
+       "couple": 357,
+       "casper": 356,
+       "sel": "2 × Boutique Queen Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=2541666&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "55 m²",
+       "beds": "1 queen bed (1.51 m) per apartment",
+       "window": "yes (garden view)",
+       "cancel": {
+        "iso": "2026-12-27T12:00:00+08:00",
+        "text": "12:00, 27 Dec"
+       },
+       "spec": {
+        "layout": "2 flats",
+        "size": "55 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "6 min",
+        "centre": "Cafés and old lanes on foot"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5712000to0n4itF981_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1c12000to0mewq3F6B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4112000t0eg4x2EA34_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4312000t0eg85cAEDC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3212000uf093y8632F_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.3,
+      "reviews": 293,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 1609,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "12:00 on 27 Dec 2026",
+      "facts": [
+       [
+        "Nearest metro",
+        "Two lines"
+       ],
+       [
+        "From our arrival station",
+        "~50 min by metro, 30–40 by taxi"
+       ],
+       [
+        "Train to Suzhou",
+        "~30 min, one change"
+       ]
+      ],
+      "good": [
+       "Two real flats with kitchens: the most space for the money",
+       "Cafés and old shopping lanes within a 15 min walk"
+      ],
+      "watch": [
+       "Each flat is one long open-plan room",
+       "Fewer reviews than the hotels (293)"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "sh-mike-apartment-changshou",
+     "code": "4509",
+     "src": "shortlist",
+     "name": "Mike Apartment",
+     "full": "Mike Apartment (Changshou Road Subway Station)",
+     "opts": {
+      "all": {
+       "total": 832,
+       "couple": 416,
+       "casper": 416,
+       "sel": "2 × Light Luxury Queen",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=104929949&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "30–35 m²",
+       "beds": "Queen in each",
+       "window": "Yes, with balcony",
+       "cancel": {
+        "iso": "2026-12-27T18:00:00+08:00",
+        "text": "18:00, 27 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "30–35 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "7 min",
+        "centre": "~3.5 km"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5o12000fh3mmeh1BF5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1a12000fh3kk5a8C2F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1x12000fh3nljo7461_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3q12000fh0nr9l52FA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1612000dzdj2bv107E_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.3,
+      "reviews": 3360,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 1153,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "18:00 on 27 Dec 2026",
+      "facts": [
+       [
+        "Nearest metro",
+        "Two lines"
+       ],
+       [
+        "From our arrival station",
+        "~45 min by metro, ~30 by taxi"
+       ],
+       [
+        "Train to Suzhou",
+        "10–15 min by taxi"
+       ]
+      ],
+      "good": [
+       "Balconies and washer-dryers; 9.3 from 3,360 reviews",
+       "Two metro lines within 11 min"
+      ],
+      "watch": [
+       "CNY 200 deposit per room at check-in",
+       "Some reviews mention slow service or noise"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "sh-tonight-maoming",
+     "code": "45c9",
+     "src": "shortlist",
+     "name": "Tonight Homestay",
+     "full": "Tonight Homestay West Nanjing Road, Maoming Building (Guisu)",
+     "opts": {
+      "all": {
+       "total": 655,
+       "couple": 437,
+       "casper": 218,
+       "sel": "Yong Ye Light Luxury Exquisite Quadruple Room",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed, 1 bath",
+       "tier": 2,
+       "baths": "1",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=105619339&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "78 m²",
+       "beds": "Queen in each bedroom",
+       "cancel": {
+        "iso": "2026-12-25T12:00:00+08:00",
+        "text": "12:00, 25 Dec"
+       },
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "78 m² in all",
+        "beds": "Queen + queen",
+        "baths": "1 shared",
+        "metro": "3 min",
+        "centre": "In the centre"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc4k12000rdih97596B4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2q12000rdihqs369DF_R_960_660_R5_D.jpg",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/741941690.jpg?k=a591897a706cc32dbe73f158a90d8b603e60a0d1040614a448a98075699274b6",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/741941640.jpg?k=9566d6ea542d5b1ecabb1fcd6a94d342ba93b944770d2b01616f3f2320b765ad",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/816773801.jpg?k=da9e266f2a8590b9a2eaf0fd554b77543acdd01ae5910ff55c1bf0a6b4347319"
+     ],
+     "details": {
+      "rating": 9.0,
+      "reviews": 250,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 880,
+        "note": "room not confirmed"
+       },
+       {
+        "channel": "Booking.com",
+        "total": 905,
+        "note": null
+       }
+      ],
+      "cancel": "12:00 on 25 Dec 2026",
+      "facts": [
+       [
+        "Nearest metro",
+        "Three lines, one straight to our arrival station"
+       ],
+       [
+        "From our arrival station",
+        "~35 min, no change"
+       ]
+      ],
+      "good": [
+       "Central, by a big shopping street and food lanes",
+       "Kitchen and washing machine"
+      ],
+      "watch": [
+       "The exact flat is assigned after booking: check the photos match",
+       "One bathroom for three"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Last unit at this price"
+    }
+   ]
+  },
+  {
+   "id": "suzhou",
+   "name": "Suzhou",
+   "dates": "30 Dec – 2 Jan",
+   "nights": 3,
+   "cin": "2026-12-30",
+   "cout": "2027-01-02",
+   "tz": "China",
+   "stays": [
+    {
+     "id": "sz-galory-jialeli",
+     "code": "a357",
+     "src": "further",
+     "name": "GALORY",
+     "full": "Suzhou Encounter Jiale Li GALORY Hotel (Guanqian Street Pingjiang Road)",
+     "opts": {
+      "all": {
+       "total": 301,
+       "couple": 151,
+       "casper": 150,
+       "sel": "2 × Pingjiang Cozy Family Double Bed Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=124751200&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "15–20 m²",
+       "beds": "1 queen each",
+       "window": "not stated explicitly (listed as courtyard view)",
+       "cancel": {
+        "iso": "2026-12-30T14:00:00+08:00",
+        "text": "14:00, 30 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "15–20 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "10 min",
+        "centre": "~25 min (est.)"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc2b12000qgomt25A8C7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1n12000pptn0acBFC2_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1d12000pptnj1rEAA5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5w12000hbc0x4761A1_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.4,
+      "reviews": 438,
+      "cancel": "Free cancellation before 14:00, 30 Dec (NZ$301 prepaid)",
+      "facts": [
+       [
+        "To the centre",
+        "By metro or on foot, about the same"
+       ],
+       [
+        "Train station",
+        "Direct metro line"
+       ]
+      ],
+      "good": [
+       "Queen bed each, beside a park on the old town’s south side",
+       "Price includes a 20% deal"
+      ],
+      "watch": [
+       "Tight for luggage"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Window not confirmed"
+    },
+    {
+     "id": "sz-whisper-terrace-taohuawu",
+     "code": "6d46",
+     "src": "shortlist",
+     "name": "Whisper",
+     "full": "Whisper Suzhou Whispers · Terrace Elegant House",
+     "opts": {
+      "all": {
+       "total": 375,
+       "couple": 250,
+       "casper": 125,
+       "sel": "Lin Yin Two-Bedroom Two-Bathroom Family Suite",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed, 2 bath",
+       "tier": 1,
+       "baths": "2",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=129257944&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "40–45 m²",
+       "beds": "Bedroom 1: 1 queen; Bedroom 2: 1 single",
+       "window": "yes (city view)",
+       "cancel": {
+        "iso": "2026-12-30T12:00:00+08:00",
+        "text": "12:00, 30 Dec"
+       },
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "40–45 m² in all",
+        "beds": "Queen + single",
+        "baths": "2",
+        "metro": "11 min",
+        "centre": "In the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc2u12000rsczzwg0129_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2h12000rsd3pml2091_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0r12000rsd00eb890E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5312000lalmuho5F2D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201w12000lakqh6tD735_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.5,
+      "reviews": 349,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 490,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "free cancellation before 12:00, 30 Dec",
+      "facts": [
+       [
+        "Train station",
+        "8 min by taxi"
+       ]
+      ],
+      "good": [
+       "Courtyard house with a terrace",
+       "Washer-dryer; host replies fast"
+      ],
+      "watch": [
+       "Self check-in, no front desk",
+       "Can be chilly; a few reviews mention damp bathrooms"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Single bed for Casper"
+    },
+    {
+     "id": "sz-zizai-jiasu-inn",
+     "code": "bf34",
+     "src": "shortlist",
+     "name": "Zizai",
+     "full": "Zizai Jiasu Inn (Guanqian Street Humble Administrator's Garden)",
+     "opts": {
+      "all": {
+       "total": 391,
+       "couple": 261,
+       "casper": 130,
+       "sel": "Family Room Suite 2-Bedroom Courtyard-View (2 bathrooms)",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed, 2 bath",
+       "tier": 1,
+       "baths": "2",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=6312584&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "40 m²",
+       "beds": "Bedroom 1: 1 king; Bedroom 2: 1 queen + 1 single",
+       "window": "yes (courtyard view)",
+       "cancel": {
+        "iso": "2026-12-30T23:59:00+08:00",
+        "text": "23:59, 30 Dec"
+       },
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "40 m² in all",
+        "beds": "King + queen & single",
+        "baths": "2",
+        "metro": "7 min",
+        "centre": "In the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200p0b0000005r0rb7590_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0585o12000sqj26ty7BFE_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1m12000ua210ee58E4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6d12000ub2m0dr0DEF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5m12000ua2106s5EE5_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.0,
+      "reviews": 733,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 307,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "free cancellation before 23:59, 30 Dec",
+      "facts": [
+       [
+        "Train station",
+        "~10 min by taxi, or 2 metro stops"
+       ]
+      ],
+      "good": [
+       "Cheapest two-bathroom flat; walk to the main gardens and museum",
+       "Quiet courtyard and roof terrace"
+      ],
+      "watch": [
+       "Some reviews mention damp and dated fittings",
+       "Listed as smoking permitted"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "No photos of this suite"
+    },
+    {
+     "id": "sz-one-hotel-yinguo",
+     "code": "7c5b",
+     "src": "shortlist",
+     "name": "ONE Hotel",
+     "full": "Suzhou ONE Hotel (Guanqian Street Pingjiang Road)",
+     "opts": {
+      "all": {
+       "total": 460,
+       "couple": 230,
+       "casper": 230,
+       "sel": "2 × Leisure Enjoyment Double Bed Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=110706069&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "16–18 each m²",
+       "beds": "1 queen each",
+       "window": "yes (city view)",
+       "cancel": {
+        "iso": "2026-12-27T18:00:00+08:00",
+        "text": "18:00, 27 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "16–18 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "4 min",
+        "centre": "In the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc6a12000bwt0zjy93A6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5l12000bwt2wxlC578_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4i12000bwt128w5170_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5o12000cn81jb9FA51_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0w12000bwt01uvC220_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.8,
+      "reviews": 6151,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 761,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "free cancellation before 18:00, 27 Dec",
+      "facts": [
+       [
+        "Train station",
+        "Direct metro, 4 stops"
+       ]
+      ],
+      "good": [
+       "Rated 9.8 from 6,200 reviews",
+       "Free snacks and coffee, guest laundry"
+      ],
+      "watch": [
+       "Small rooms",
+       "Same floor not guaranteed"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "sz-yinxiang-yisu-guanqian",
+     "code": "b415",
+     "src": "shortlist",
+     "name": "Yinxiang",
+     "full": "Suzhou Yinxiang Yisu Inn (Guanqian Street Pingjiang Road)",
+     "opts": {
+      "all": {
+       "total": 533,
+       "couple": 269,
+       "casper": 264,
+       "sel": "1 × Yunman King + 1 × Hibiscus King",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=110191058&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "20–25 m² each",
+       "beds": "1 king each",
+       "window": "yes, both",
+       "cancel": {
+        "iso": "2026-12-29T12:00:00+08:00",
+        "text": "12:00, 29 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "20–25 m² each",
+        "beds": "King + king",
+        "baths": "One each",
+        "metro": "6 min",
+        "centre": "In the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc0d12000ue7krvc8C7E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3e12000eyg4yja5E4C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0g12000eyg2k526D47_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0202n12000f0vwrat54D1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5212000eypiec36ED0_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.8,
+      "reviews": 3428,
+      "cancel": "12:00, 29 Dec",
+      "facts": [
+       [
+        "Train station",
+        "~12 min by metro, 10–15 by taxi"
+       ]
+      ],
+      "good": [
+       "Rated 9.8, spotless",
+       "Quiet lane off the main shopping street"
+      ],
+      "watch": [
+       "No breakfast or restaurant",
+       "Book only on Trip.com (reviews mention off-platform offers)"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "sz-liuxiang-lindun",
+     "code": "165f",
+     "src": "shortlist",
+     "name": "Liuxiang",
+     "full": "Suzhou Liuxiang Hotel (Guanqian Street Pingjiang Road)",
+     "opts": {
+      "all": {
+       "total": 551,
+       "couple": 276,
+       "casper": 275,
+       "sel": "2 × Refreshing Double Bed Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=1687292&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "30–35 each m²",
+       "beds": "1 queen each",
+       "window": "yes",
+       "cancel": {
+        "iso": "2026-12-27T18:00:00+08:00",
+        "text": "18:00, 27 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "30–35 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "3 min",
+        "centre": "In the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200i1a00000193oz88B7C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200u120008cmel2j1C36_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD1u120009ez0k3z11B6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1112000cj94c0sE9B8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200l190000015qrmm04B4_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.6,
+      "reviews": 6819,
+      "other": [
+       {
+        "channel": "Trip.com",
+        "total": 502,
+        "note": "2 × Queen Room, 18–22 m²"
+       },
+       {
+        "channel": "Hopegoo",
+        "total": 805,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "free cancellation before 18:00, 27 Dec",
+      "facts": [
+       [
+        "Train station",
+        "~12 min by taxi"
+       ]
+      ],
+      "good": [
+       "Between the two best old-town streets, metro 3 min away",
+       "9.6 from 6,800 reviews; roof terrace"
+      ],
+      "watch": [
+       "Some reviews mention road-works dust",
+       "Breakfast is extra and pricey"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "sz-jinling-aster-sanxiang",
+     "code": "2b33",
+     "src": "shortlist",
+     "name": "Jinling",
+     "full": "Jinling Aster Hotel Suzhou",
+     "opts": {
+      "all": {
+       "total": 626,
+       "couple": 313,
+       "casper": 313,
+       "sel": "2 × Superior Queen Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=436527&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "25 m²",
+       "beds": "Queen in each",
+       "cancel": {
+        "iso": "2026-12-27T12:00:00+08:00",
+        "text": "12:00, 27 Dec"
+       },
+       "spec": {
+        "layout": "2 rooms",
+        "size": "25 m² each",
+        "beds": "Queen + queen",
+        "baths": "One each",
+        "metro": "2 min",
+        "centre": "Outside the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200m160000010kh1z7538_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200k160000010f9r8BB62_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6712000deqvmnv17EB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2006160000010b7d22675_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3412000deqw1dp040F_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.2,
+      "reviews": 4075,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 731,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "free cancellation before 12:00, 27 Dec",
+      "facts": [
+       [
+        "Train station",
+        "~15 min, direct metro"
+       ]
+      ],
+      "good": [
+       "Five-star hotel, metro at the door",
+       "Breakfast with local dishes (extra)"
+      ],
+      "watch": [
+       "3.6–4.4 km from the old town’s main streets",
+       "1992 building; some facilities dated"
+      ]
+     },
+     "checked": "6 Dec 2026"
+    },
+    {
+     "id": "sz-citadines-jinji-lake",
+     "code": "4f6e",
+     "src": "shortlist",
+     "name": "Citadines",
+     "full": "Citadines Suzhou Jinji Lake",
+     "opts": {
+      "all": {
+       "total": 733,
+       "couple": 489,
+       "casper": 244,
+       "sel": "Deluxe Two-Bedroom Suite (2 bathrooms)",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed, 2 bath",
+       "tier": 1,
+       "baths": "2",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=1195717&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": null,
+       "size": "134 m²",
+       "beds": "bedroom 1: king; bedroom 2: queen",
+       "window": "yes, floor-to-ceiling",
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "134 m² in all",
+        "beds": "King + queen",
+        "baths": "2",
+        "metro": "2 min",
+        "centre": "Outside the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0582212000sp0xhqsC8A1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5612000bbuhwa7DB6F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5z12000b9qp8n232A1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3c12000b9pkd8a03F8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4l12000b9qn5f690DF_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.4,
+      "reviews": 2774,
+      "cancel": "Not checked for this room",
+      "facts": [
+       [
+        "Train station",
+        "~20 min by taxi"
+       ]
+      ],
+      "good": [
+       "Huge flat with kitchen and washer-dryer",
+       "Metro at the door, mall downstairs"
+      ],
+      "watch": [
+       "Some reviews mention dated fittings and road noise"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Cancellation terms not checked"
+    },
+    {
+     "id": "sz-hongfeng-apartment-sip",
+     "code": "c452",
+     "src": "new",
+     "name": "Hongfeng",
+     "full": "Hongfeng Apartment (Suzhou Industrial Park Station Branch)",
+     "opts": {
+      "all": {
+       "total": 275,
+       "couple": 183,
+       "casper": 92,
+       "sel": "Deluxe 2-bedroom And 1-living Room Suite",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed, 1 bath",
+       "tier": 2,
+       "baths": "1",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=119330789&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "72–78 m²",
+       "beds": "Bedroom 1: 1 king; Bedroom 2: 1 single",
+       "window": "yes (city view)",
+       "cancel": {
+        "iso": "2026-12-30T14:00:00+08:00",
+        "text": "14:00, 30 Dec"
+       },
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "72–78 m² in all",
+        "beds": "King + single",
+        "baths": "1 shared",
+        "metro": "6 min",
+        "centre": "Outside the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc4u12000hm77466DD02_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3q12000hm8mc7s11B8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201512000dthfo7l9DDC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6612000dzeaskb3A49_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.5,
+      "reviews": 911,
+      "cancel": "Free cancellation before 14:00, 30 Dec; NZ$275 total, prepay online",
+      "facts": [
+       [
+        "Location",
+        "In the modern business district"
+       ],
+       [
+        "Train station",
+        "Not the one our trains use: a cross-town trip"
+       ]
+      ],
+      "good": [
+       "Biggest by far, with a living room",
+       "18th floor with a city view"
+      ],
+      "watch": [
+       "One bathroom between three",
+       "Single bed for Casper"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Away from the old town"
+    },
+    {
+     "id": "sz-phoenix-intl-apartment",
+     "code": "0887",
+     "src": "shortlist",
+     "name": "Phoenix",
+     "full": "Phoenix International Serviced Apartment (Jinji Lake, Gate of the Orient)",
+     "opts": {
+      "all": {
+       "total": 369,
+       "couple": 246,
+       "casper": 123,
+       "sel": "Deluxe 2-bed Room",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed",
+       "tier": 2,
+       "baths": "Not stated",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=1285990&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "110 m²",
+       "beds": "Queen + double",
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "110 m² in all",
+        "beds": "Queen + double",
+        "baths": "Not stated",
+        "metro": "7 min",
+        "centre": "Outside the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc6m12000ry1mhl1B290_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2w12000ry1m3b79CD8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5j12000t8b9kvsD589_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2712000ry1msp25325_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4912000ry1ofjxB812_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.3,
+      "reviews": 1174,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 779,
+        "note": "room not confirmed"
+       }
+      ],
+      "facts": [
+       [
+        "Train station",
+        "~25 min by taxi"
+       ]
+      ],
+      "good": [
+       "Huge flat with kitchen, washer and dryer",
+       "Near the lake where the New Year show is"
+      ],
+      "watch": [
+       "Some reviews mention dated facilities; photos look staged",
+       "Far from the old town (taxi ~20 min)"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Non-refundable"
+    },
+    {
+     "id": "sz-anyi-hotel-guanqian",
+     "code": "9be3",
+     "src": "shortlist",
+     "name": "Anyi",
+     "full": "Anyi Hotel (Guanqian Street Pingjiang Road Branch)",
+     "opts": {
+      "all": {
+       "total": 684,
+       "couple": 456,
+       "casper": 228,
+       "sel": "Comfortable Family Suite, two bedrooms",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed, 1 bath",
+       "tier": 2,
+       "baths": "1",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=127928998&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": true,
+       "size": "40 m²",
+       "beds": "2 queen beds (one per bedroom)",
+       "window": "yes (photos)",
+       "cancel": {
+        "iso": "2026-12-30T23:59:00+08:00",
+        "text": "23:59, 30 Dec"
+       },
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "40 m² in all",
+        "beds": "Queen + queen",
+        "baths": "1 shared",
+        "metro": "7 min",
+        "centre": "In the old town"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc2112000jv3ai1u3E3F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1412000jv403xc0E6F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2u12000jv3a12i5E36_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2b12000jv25iiz0643_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5512000jv1micm9829_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 9.7,
+      "reviews": 3622,
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 800,
+        "note": "room not confirmed"
+       }
+      ],
+      "cancel": "free cancellation before 23:59, 30 Dec",
+      "facts": [
+       [
+        "Train station",
+        "10–15 min by taxi"
+       ]
+      ],
+      "good": [
+       "On the main shopping street, new in 2025",
+       "Two bedrooms with a connecting door"
+      ],
+      "watch": [
+       "Compact, one bathroom",
+       "Entrance is hard to find the first time"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Last unit at this price"
+    }
+   ]
+  },
+  {
+   "id": "hongkong",
+   "name": "Hong Kong",
+   "dates": "2–5 Jan",
+   "nights": 3,
+   "cin": "2027-01-02",
+   "cout": "2027-01-05",
+   "tz": "HK",
+   "stays": [
+    {
+     "id": "hk-lapshun",
+     "code": "1df5",
+     "src": "shortlist",
+     "name": "Lap Shun",
+     "full": "Lap Shun Hostel, Jordan",
+     "opts": {
+      "couple": {
+       "total": 394,
+       "couple": 394,
+       "casper": 0,
+       "sel": "1 × Standard Twin Room with Window",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Booking.com",
+       "link": "https://www.booking.com/hotel/hk/lap-shun-hostel.en-gb.html?checkin=2027-01-02&checkout=2027-01-05&group_adults=2&no_rooms=1&selected_currency=NZD",
+       "refundable": false,
+       "beds": "2 singles",
+       "spec": {
+        "layout": "1 room",
+        "size": "–",
+        "beds": "2 singles",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [],
+     "details": {
+      "cancel": "Non-refundable at this price",
+      "facts": []
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Twin beds, no double"
+    },
+    {
+     "id": "hk-goldenocean",
+     "code": "ce40",
+     "src": "new",
+     "name": "Golden Ocean",
+     "full": "Golden Ocean Guest House",
+     "opts": {
+      "couple": {
+       "total": 211,
+       "couple": 211,
+       "casper": 0,
+       "sel": "1 × Double Bed Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=1341038&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "6 m²",
+       "spec": {
+        "layout": "1 room",
+        "size": "6 m²",
+        "beds": "Small double",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central"
+       }
+      },
+      "all": {
+       "total": 422,
+       "couple": 211,
+       "casper": 211,
+       "sel": "2 × Double Bed Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=1341038&checkIn=2027-01-02&checkOut=2027-01-05&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "6 m²",
+       "spec": {
+        "layout": "2 rooms",
+        "size": "6 m² each",
+        "beds": "Small double each",
+        "baths": "One each",
+        "metro": "–",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/20010h0000008s9vx47E0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/fd/hotel/g2/M08/CF/74/CghzgVW7Z1aAcRWBAAJOKWTp9Es833_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5n12000bu0hifoB7EB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/fd/hotel/g3/M05/0C/05/CggYG1YYw7mAY1qJAAKaLP_10Q0582_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 8.6,
+      "reviews": 144,
+      "cancel": "Non-refundable",
+      "facts": [],
+      "good": [
+       "Cheapest of all, rated 8.6"
+      ],
+      "watch": [
+       "Tiny room in a shared building"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Tiny room in an old tower block"
+    },
+    {
+     "id": "hk-3dinn",
+     "code": "b5a9",
+     "src": "new",
+     "name": "3D Inn",
+     "full": "Hong Kong 3D Inn Romance",
+     "opts": {
+      "couple": {
+       "total": 230,
+       "couple": 230,
+       "casper": 0,
+       "sel": "1 × Deluxe Double Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=6838817&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "6 m²",
+       "spec": {
+        "layout": "1 room",
+        "size": "6 m²",
+        "beds": "Small double",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central"
+       }
+      },
+      "all": {
+       "total": 459,
+       "couple": 230,
+       "casper": 229,
+       "sel": "2 × Deluxe Double Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=6838817&checkIn=2027-01-02&checkOut=2027-01-05&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "6 m²",
+       "spec": {
+        "layout": "2 rooms",
+        "size": "6 m² each",
+        "beds": "Small double each",
+        "baths": "One each",
+        "metro": "–",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc3v12000iw0pwvr4957_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200e0h0000008pnvg110C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3r12000iw0nd16BDBD_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200q0l000000d5wsp0B1D_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 8.5,
+      "reviews": 193,
+      "cancel": "Non-refundable",
+      "facts": [],
+      "good": [
+       "Rated 8.5 from 193 reviews"
+      ],
+      "watch": [
+       "Tiny room in a shared building"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Tiny room in an old tower block"
+    },
+    {
+     "id": "hk-sleepinn",
+     "code": "61d1",
+     "src": "shortlist",
+     "name": "Sleep Inn",
+     "full": "Sleep Inn / Sleep In Hotel, Mirador Mansion, TST",
+     "opts": {
+      "couple": {
+       "total": 498,
+       "couple": 498,
+       "casper": 0,
+       "sel": "1 × Double Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=6750167&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "beds": "1 double",
+       "spec": {
+        "layout": "1 room",
+        "size": "–",
+        "beds": "Double",
+        "baths": "Own",
+        "metro": "1 min",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887355073.jpg?k=864504a42c3415413ce08fa1f6716c0b1e62e8459d516771c1f22c3c14679130&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887354847.jpg?k=af6af84a64ed0ae4d860fc8e1d051c0aa7e1ac3931a41662d88aa6e22ef3c613&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888876232.jpg?k=f6723479fcd648404ded544d720a3a27f3779afdf30eae2bc9686fd53697fcfc&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/886878308.jpg?k=fdb4ca07b281ac38b0f47052fb68732a497ccfb0f9a2c95594dc4ee5dcec5148&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888223129.jpg?k=488cb1eda1cc2316f9940db4e870db3e4f937162500289743c86473bb15c0791&o="
+     ],
+     "details": {
+      "rating": 8.4,
+      "reviews": 152,
+      "rating_note": "Booking.com, Nov",
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 413,
+        "note": "room not confirmed"
+       },
+       {
+        "channel": "Booking.com",
+        "total": 538,
+        "note": "non-refundable"
+       }
+      ],
+      "cancel": "Non-refundable at this price",
+      "facts": [
+       [
+        "From our arrival station",
+        "~25 min by metro, 10 min by taxi"
+       ]
+      ],
+      "good": [
+       "Metro at the door, by the harbour and shops",
+       "Very clean, friendly hosts"
+      ],
+      "watch": [
+       "Confusing lifts and touts at street level",
+       "Card only, no cash"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Small room in an old tower block"
+    },
+    {
+     "id": "hk-cindy",
+     "code": "a228",
+     "src": "new",
+     "name": "Cindy Hostel",
+     "full": "Cindy Hostel",
+     "opts": {
+      "couple": {
+       "total": 336,
+       "couple": 336,
+       "casper": 0,
+       "sel": "1 × Big Bed Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=5918985&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "7 m²",
+       "spec": {
+        "layout": "1 room",
+        "size": "7 m²",
+        "beds": "Small double",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central"
+       }
+      },
+      "all": {
+       "total": 673,
+       "couple": 337,
+       "casper": 336,
+       "sel": "2 × Big Bed Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=5918985&checkIn=2027-01-02&checkOut=2027-01-05&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "7 m²",
+       "spec": {
+        "layout": "2 rooms",
+        "size": "7 m² each",
+        "beds": "Small double each",
+        "baths": "One each",
+        "metro": "–",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/20051a0000019s7qv1B83_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200q1a0000019384m7682_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200q1a0000019r01lC7D4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20060i0000009dm690031_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 8.5,
+      "reviews": 259,
+      "cancel": "Non-refundable",
+      "facts": [],
+      "good": [
+       "Room with a window"
+      ],
+      "watch": [
+       "Tiny room in a shared building",
+       "The cheaper rooms have no window"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Tiny room in an old tower block"
+    },
+    {
+     "id": "hk-newstyle",
+     "code": "1621",
+     "src": "new",
+     "name": "New Style",
+     "full": "Hong Kong New Style Guest House (Mong Kok MTR Exit E1)",
+     "opts": {
+      "couple": {
+       "total": 341,
+       "couple": 341,
+       "casper": 0,
+       "sel": "1 × Double Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=734015&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "6 m²",
+       "spec": {
+        "layout": "1 room",
+        "size": "6 m²",
+        "beds": "Small double",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central"
+       }
+      },
+      "all": {
+       "total": 683,
+       "couple": 342,
+       "casper": 341,
+       "sel": "2 × Double Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=734015&checkIn=2027-01-02&checkOut=2027-01-05&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "6 m²",
+       "spec": {
+        "layout": "2 rooms",
+        "size": "6 m² each",
+        "beds": "Small double each",
+        "baths": "One each",
+        "metro": "–",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc1612000erpm8ry3D81_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1a12000dpzsn67866E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1e12000dpzsuf69BDF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200h13000000v92la7043_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 8.6,
+      "reviews": 1046,
+      "cancel": "Non-refundable",
+      "facts": [],
+      "good": [
+       "8.6 from 1,000+ reviews"
+      ],
+      "watch": [
+       "Tiny room in a shared building"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Tiny room in an old tower block"
+    },
+    {
+     "id": "hk-loginn",
+     "code": "21d4",
+     "src": "new",
+     "name": "Log Inn",
+     "full": "Log Inn",
+     "opts": {
+      "couple": {
+       "total": 345,
+       "couple": 345,
+       "casper": 0,
+       "sel": "1 × Comfortable Bed Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=4720145&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "9 m²",
+       "spec": {
+        "layout": "1 room",
+        "size": "9 m²",
+        "beds": "Small double",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central"
+       }
+      },
+      "all": {
+       "total": 690,
+       "couple": 345,
+       "casper": 345,
+       "sel": "2 × Comfortable Bed Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=4720145&checkIn=2027-01-02&checkOut=2027-01-05&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "9 m²",
+       "spec": {
+        "layout": "2 rooms",
+        "size": "9 m² each",
+        "beds": "Small double each",
+        "baths": "One each",
+        "metro": "–",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/fd/hotel/g6/M0B/E5/63/CggYs1b6LKyAd4m6ABIsE8X5Zis048_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20040800000031t7g7243_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200h0800000031t5t0C22_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0585x12000sqjxibt1920_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 8.6,
+      "reviews": 1317,
+      "cancel": "Non-refundable",
+      "facts": [],
+      "good": [
+       "Most reviewed of the cheap ones (1,317)",
+       "Self check-in"
+      ],
+      "watch": [
+       "Window not stated on the listing"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Window not confirmed"
+    },
+    {
+     "id": "hk-tongluowan",
+     "code": "6ded",
+     "src": "new",
+     "name": "Tong Luo Wan",
+     "full": "Tong Luo Wan Hostel",
+     "opts": {
+      "couple": {
+       "total": 348,
+       "couple": 348,
+       "casper": 0,
+       "sel": "1 × Double Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=1408597&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "7 m²",
+       "spec": {
+        "layout": "1 room",
+        "size": "7 m²",
+        "beds": "Small double",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central, island side"
+       }
+      },
+      "all": {
+       "total": 696,
+       "couple": 348,
+       "casper": 348,
+       "sel": "2 × Double Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=1408597&checkIn=2027-01-02&checkOut=2027-01-05&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "7 m²",
+       "spec": {
+        "layout": "2 rooms",
+        "size": "7 m² each",
+        "beds": "Small double each",
+        "baths": "One each",
+        "metro": "–",
+        "centre": "Central, island side"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200e11000000qgnqhB81F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200e11000000qgnqq3917_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200w11000000qjy118C45_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5k12000rr21bdb08B7_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 8.9,
+      "reviews": 873,
+      "cancel": "Non-refundable",
+      "facts": [],
+      "good": [
+       "Highest rated of the cheap ones (8.9)"
+      ],
+      "watch": [
+       "On the island side: further from our arrival station",
+       "Also sells dorm beds: book the Double only"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Tiny room in an old tower block"
+    },
+    {
+     "id": "hk-leoinn",
+     "code": "a38c",
+     "src": "new",
+     "name": "Leo Inn",
+     "full": "Leo Inn Hong Kong",
+     "opts": {
+      "couple": {
+       "total": 360,
+       "couple": 360,
+       "casper": 0,
+       "sel": "1 × Basic Queen Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=2018008&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "6 m²",
+       "spec": {
+        "layout": "1 room",
+        "size": "6 m²",
+        "beds": "Small double",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central"
+       }
+      },
+      "all": {
+       "total": 720,
+       "couple": 360,
+       "casper": 360,
+       "sel": "2 × Basic Queen Room",
+       "rooms": 2,
+       "adults": 3,
+       "mode": "rooms",
+       "privacy": "Two rooms",
+       "tier": 1,
+       "baths": "Own each",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=2018008&checkIn=2027-01-02&checkOut=2027-01-05&adult=3&children=0&crn=2&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "6 m²",
+       "spec": {
+        "layout": "2 rooms",
+        "size": "6 m² each",
+        "beds": "Small double each",
+        "baths": "One each",
+        "metro": "–",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200h14000000wytlqE5E0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200p0o000000emlweA995_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/fd/hotel/g2/M0B/5C/41/CghzgVU5qEiAYLQCAAMXn_r4va0479_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 8.5,
+      "reviews": 499,
+      "cancel": "Non-refundable",
+      "facts": [],
+      "good": [
+       "8.5 from about 500 reviews"
+      ],
+      "watch": [
+       "Tiny room in a shared building",
+       "Avoid the rooms without a window"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Tiny room in an old tower block"
+    },
+    {
+     "id": "hk-cityview",
+     "code": "3320",
+     "src": "shortlist",
+     "name": "The Cityview",
+     "full": "The Cityview (Chinese YMCA), Yau Ma Tei",
+     "opts": {
+      "couple": {
+       "total": 774,
+       "couple": 774,
+       "casper": 0,
+       "sel": "1 × Deluxe Double",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=436509&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "13–16 m²",
+       "beds": "1 double",
+       "spec": {
+        "layout": "1 room",
+        "size": "13–16 m²",
+        "beds": "Double",
+        "baths": "Own",
+        "metro": "2 min",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/45406115.jpg?k=1cf6307ae0d77272732e75fb5ae591e27c84da83a869763f4829108568ea29fd&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/379142447.jpg?k=0cee270f49e7778ccf563677694bda4e74a144fce897a0dac4b696f87d73ef37&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/30538683.jpg?k=8462e9cb4933397b9af124c84e4bcf8171faca8dba4bedc2fc6e4df0cb4c542f&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/82063949.jpg?k=a4b2eada153ca8276076248f59c6b068d7996a9a7e8dee5d40063b3d94cd27c6&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/94939842.jpg?k=a0b42460d534fb4d3304415c6fdb6ffb20ee00ab492eae0560acf745c41d67ce&o="
+     ],
+     "details": {
+      "rating": 8.5,
+      "reviews": 2691,
+      "rating_note": "Booking.com, Nov",
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 829,
+        "note": "room not confirmed"
+       },
+       {
+        "channel": "Trip.com",
+        "total": 928,
+        "note": "free cancel until 20:00, 28 Dec"
+       },
+       {
+        "channel": "Booking.com",
+        "total": 1044,
+        "note": "non-refundable"
+       }
+      ],
+      "cancel": "Non-refundable at this price",
+      "facts": [
+       [
+        "From our arrival station",
+        "10–15 min by taxi"
+       ],
+       [
+        "To the airport",
+        "Taxi 10 min, then the airport train"
+       ]
+      ],
+      "good": [
+       "Next to the metro, food all around",
+       "Roomy for Hong Kong; good breakfast"
+      ],
+      "watch": [
+       "Weak Wi-Fi in reviews",
+       "Bring your own toiletries"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Non-refundable"
+    },
+    {
+     "id": "hk-eaton",
+     "code": "b6d0",
+     "src": "shortlist",
+     "name": "Eaton",
+     "full": "Eaton HK, Jordan",
+     "opts": {
+      "couple": {
+       "total": 917,
+       "couple": 917,
+       "casper": 0,
+       "sel": "1 × Cabin (Studio Style)",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=396346&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "17 m²",
+       "beds": "1 double",
+       "spec": {
+        "layout": "1 room",
+        "size": "17 m²",
+        "beds": "Double",
+        "baths": "Own",
+        "metro": "5 min",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/209629103.jpg?k=e052fd65f18e368ea7b5bfe8e988bf71a8cc51a2c01b39ce8abaefe8e178b2e8&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/209629072.jpg?k=5654028527e78a4bd41565dcdb47a781da34ad0e38324dc133bae9a730cfa0c3&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/923373544.jpg?k=0bd94298cf436c7f4a19e9143220c2c75cc790e31b4d424cbe87b63fb1f97b8e&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/682219119.jpg?k=8807d2608bd20cf324093dceeafdee3683c44c3ddbb2264569c2b5a3d8adf7cd&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/210022386.jpg?k=bd288648d62b0fc304c7558a03c546032ef3291402d184e7712c194710b5d227&o="
+     ],
+     "details": {
+      "rating": 8.6,
+      "reviews": 5123,
+      "rating_note": "Booking.com, Nov",
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 877,
+        "note": "room not confirmed"
+       },
+       {
+        "channel": "Fliggy",
+        "total": 896,
+        "note": "cancellation terms not read"
+       },
+       {
+        "channel": "Booking.com",
+        "total": 916,
+        "note": "non-refundable"
+       },
+       {
+        "channel": "Booking.com",
+        "total": 1018,
+        "note": "free cancel before 30 Dec"
+       },
+       {
+        "channel": "Trip.com",
+        "total": 1019,
+        "note": "free cancel until 18:00, 30 Dec"
+       }
+      ],
+      "cancel": "Non-refundable at this price",
+      "facts": [
+       [
+        "From our arrival station",
+        "~22 min walk or 5 min by taxi"
+       ]
+      ],
+      "good": [
+       "Rooftop pool, gym and food hall",
+       "Very clean, helpful staff"
+      ],
+      "watch": [
+       "Small cabin-style rooms",
+       "HK$500 a night deposit held"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Non-refundable"
+    },
+    {
+     "id": "hk-leprabelle",
+     "code": "75f5",
+     "src": "shortlist",
+     "name": "Le Prabelle",
+     "full": "Le Prabelle Hotel, Mong Kok",
+     "opts": {
+      "couple": {
+       "total": 925,
+       "couple": 925,
+       "casper": 0,
+       "sel": "1 × Superior Double Room",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Booking.com",
+       "link": "https://www.booking.com/hotel/hk/le-prabelle.en-gb.html?checkin=2027-01-02&checkout=2027-01-05&group_adults=2&no_rooms=1&selected_currency=NZD",
+       "refundable": false,
+       "beds": "1 double",
+       "spec": {
+        "layout": "1 room",
+        "size": "–",
+        "beds": "Double",
+        "baths": "Own",
+        "metro": "–",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [],
+     "details": {
+      "other": [
+       {
+        "channel": "Hopegoo",
+        "total": 601,
+        "note": "room not confirmed"
+       },
+       {
+        "channel": "Trip.com",
+        "total": 1003,
+        "note": "non-refundable"
+       },
+       {
+        "channel": "Booking.com",
+        "total": 1157,
+        "note": "free cancel before 30 Dec"
+       },
+       {
+        "channel": "Trip.com",
+        "total": 1256,
+        "note": "free cancel until 18:00, 30 Dec"
+       }
+      ],
+      "cancel": "Non-refundable at this price",
+      "facts": []
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Non-refundable"
+    },
+    {
+     "id": "hk-homy",
+     "code": "7ab7",
+     "src": "new",
+     "name": "Homy",
+     "full": "Homy Residence",
+     "opts": {
+      "couple": {
+       "total": 1025,
+       "couple": 1025,
+       "casper": 0,
+       "sel": "1 Bedroom Suite",
+       "rooms": 1,
+       "adults": 2,
+       "mode": "couple",
+       "privacy": "Your own room",
+       "tier": 1,
+       "baths": "Own",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=46052696&checkIn=2027-01-02&checkOut=2027-01-05&adult=2&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "35 m²",
+       "spec": {
+        "layout": "1-bed suite",
+        "size": "35 m²",
+        "beds": "Queen + sofa bed",
+        "baths": "Own",
+        "metro": "5 min",
+        "centre": "Central"
+       }
+      },
+      "all": {
+       "total": 1592,
+       "couple": 1061,
+       "casper": 531,
+       "sel": "Two Bedrooms Suite",
+       "rooms": 1,
+       "adults": 3,
+       "mode": "flat",
+       "privacy": "Flat · 2 bed, 1 bath",
+       "tier": 2,
+       "baths": "1",
+       "channel": "Trip.com",
+       "link": "https://www.trip.com/hotels/detail/?cityId=58&hotelId=46052696&checkIn=2027-01-02&checkOut=2027-01-05&adult=3&children=0&crn=1&curr=NZD&locale=en-XX",
+       "refundable": false,
+       "size": "38 m²",
+       "spec": {
+        "layout": "Flat, 2 bedrooms",
+        "size": "38 m² in all",
+        "beds": "Queen + double",
+        "baths": "1 shared",
+        "metro": "5 min",
+        "centre": "Central"
+       }
+      }
+     },
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0222d12000lxi1vhk5068_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0220212000lxjl4wm4F96_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/220312000000syxzt442E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0585512000cg1450w9C98_R_960_660_R5_D.jpg"
+     ],
+     "details": {
+      "rating": 8.8,
+      "reviews": 251,
+      "cancel": "Non-refundable",
+      "facts": [],
+      "good": [
+       "Real two-bedroom flat with a kitchenette",
+       "5 min walk to the metro"
+      ],
+      "watch": [
+       "About $900 more than two guesthouse rooms",
+       "One bathroom"
+      ]
+     },
+     "checked": "6 Dec 2026",
+     "caution": "Non-refundable"
+    }
+   ]
+  }
+ ],
+ "transport": {
+  "legs": [
+   {
+    "id": "sel-pek",
+    "title": "Seoul → Beijing",
+    "date": "Wed 23 Dec",
+    "who": "Oscar & Ina",
+    "note": "Casper is booked on CA138.",
+    "opts": [
+     {
+      "id": "ca138",
+      "name": "With Casper on CA138",
+      "times": "Seoul 14:25 → Beijing 15:45",
+      "pp": 444,
+      "pax": 2,
+      "chips": [
+       "Air China",
+       "Bag included"
+      ],
+      "caution": "Up $160 each since 15 Nov"
+     },
+     {
+      "id": "am",
+      "name": "Morning flight",
+      "times": "Seoul 08:35 → Beijing 09:45",
+      "pp": 259,
+      "pax": 2,
+      "chips": [
+       "Korean Air",
+       "Bag included"
+      ],
+      "caution": "Flight number shows at checkout"
+     }
+    ],
+    "book": {
+     "label": "Search flights",
+     "link": "https://www.google.com/travel/flights?q=Flights%20from%20GMP%20to%20PEK%20on%202026-12-23%20one%20way&curr=NZD",
+     "channel": "Trip.com or Google Flights",
+     "search": "Seoul Gimpo (GMP) → Beijing Capital (PEK)"
+    },
+    "deadline": {
+     "iso": null,
+     "text": "Fares are rising: book soon"
+    }
+   },
+   {
+    "id": "pek-sha",
+    "title": "Beijing → Shanghai",
+    "date": "Sun 27 Dec",
+    "who": "All three",
+    "opts": [
+     {
+      "id": "g7",
+      "name": "G7, second class",
+      "times": "Beijing 09:00 → Shanghai 13:37",
+      "pp": 193,
+      "pax": 3,
+      "chips": [
+       "4 h 37",
+       "Plenty of seats"
+      ],
+      "also": "If G7 is full: G9 10:00, G11 10:03 or G1 06:30."
+     }
+    ],
+    "book": {
+     "label": "Open 12306",
+     "link": "https://www.12306.cn/en/index.html",
+     "channel": "12306",
+     "search": "Beijing South → Shanghai Hongqiao"
+    },
+    "sale": {
+     "iso": "2026-12-13T17:30:00+13:00",
+     "nz": "Sun 13 Dec, 5:30 pm",
+     "china": "12:30 China time"
+    }
+   },
+   {
+    "id": "sha-sz",
+    "title": "Shanghai → Suzhou",
+    "date": "Wed 30 Dec",
+    "who": "All three",
+    "opts": [
+     {
+      "id": "any",
+      "name": "Any 9–10:30 am train",
+      "times": "25–40 min ride",
+      "pp": 11.4,
+      "pax": 3,
+      "chips": [
+       "Every 5–15 min"
+      ]
+     }
+    ],
+    "book": {
+     "label": "Open 12306",
+     "link": "https://www.12306.cn/en/index.html",
+     "channel": "12306",
+     "search": "Shanghai or Shanghai Hongqiao → Suzhou"
+    },
+    "sale": {
+     "iso": "2026-12-16T18:30:00+13:00",
+     "nz": "Wed 16 Dec, 6:30 pm",
+     "china": "13:30 China time; Shanghai station trains from 7:30 pm NZ"
+    }
+   },
+   {
+    "id": "sz-hk",
+    "title": "Suzhou → Hong Kong",
+    "date": "Sat 2 Jan",
+    "who": "Oscar & Ina",
+    "hk": true,
+    "opts": [
+     {
+      "id": "g901",
+      "name": "Direct train G901",
+      "times": "Suzhou 14:18 → Hong Kong 21:56",
+      "pp": 250,
+      "pax": 2,
+      "chips": [
+       "One ticket",
+       "About 9½ h door to door"
+      ],
+      "caution": "Only one a day, holiday weekend"
+     },
+     {
+      "id": "fly",
+      "name": "Train, fly, train",
+      "times": "Train to Shanghai airport, fly to Shenzhen, train to Hong Kong",
+      "pp": 216,
+      "pax": 2,
+      "chips": [
+       "10–11 h door to door",
+       "Many flights"
+      ],
+      "caution": "Three bookings and an airport"
+     },
+     {
+      "id": "g384",
+      "name": "Morning direct G384",
+      "times": "Early train to Shanghai, then 08:47 → Hong Kong 17:52",
+      "pp": 323,
+      "pax": 2,
+      "chips": [
+       "Arrives 17:52",
+       "Leave hotel about 05:45"
+      ]
+     }
+    ],
+    "book": {
+     "label": "Open 12306",
+     "link": "https://www.12306.cn/en/index.html",
+     "channel": "12306",
+     "search": "Suzhou South → Hong Kong West Kowloon (G901)"
+    },
+    "sale": {
+     "iso": "2026-12-19T18:30:00+13:00",
+     "nz": "Sat 19 Dec, 6:30 pm",
+     "china": "Hongqiao release; from Suzhou 9:00 pm NZ, Shenzhen North 2:00 pm NZ"
+    }
+   }
+  ],
+  "booked": [
+   {
+    "who": "Oscar & Ina",
+    "what": "Auckland → Seoul",
+    "when": "Wed 16 Dec",
+    "detail": "Jetstar via Sydney, lands Incheon 20:15"
+   },
+   {
+    "who": "Casper",
+    "what": "Auckland → Seoul",
+    "when": "Wed 16 Dec",
+    "detail": "KE412, 11:45 → 19:40"
+   },
+   {
+    "who": "Casper",
+    "what": "Seoul → Beijing",
+    "when": "Wed 23 Dec",
+    "detail": "CA138, Gimpo 14:25 → Beijing T3 15:45"
+   },
+   {
+    "who": "Casper",
+    "what": "Shanghai → Chengdu",
+    "when": "Sat 2 Jan",
+    "detail": "9C6747, Hongqiao 13:00 → 16:25"
+   },
+   {
+    "who": "Oscar & Ina",
+    "what": "Hong Kong → Auckland",
+    "when": "Tue 5 Jan",
+    "detail": "Fiji Airways via Nadi, 16:10"
+   }
+  ],
+  "todos": [
+   {
+    "id": "12306",
+    "text": "Register on 12306 with your passport",
+    "each": true,
+    "detail": "12306 app or english.12306.cn, sign up with passport, click the email link, wait for 'Verified'. If it stalls, any station window can verify you.",
+    "link": "https://www.12306.cn/en/index.html"
+   },
+   {
+    "id": "casper-order",
+    "text": "Casper: share your Trip.com train order",
+    "each": false,
+    "owner": "C",
+    "detail": "Which trains and dates it covers, so Oscar and Ina can book the same train numbers."
+   }
+  ],
+  "checked": "6 Dec 2026"
+ },
+ "dropped": [
+  "bj-yihe-xizhimen",
+  "sz-vchill-shantang"
+ ]
+}
