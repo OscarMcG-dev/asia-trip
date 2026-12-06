@@ -492,6 +492,15 @@ function stayCard(city, s, { front, mode }) {
     keep.setAttribute('aria-label', `Keep ${s.name}`);
     keep.setAttribute('aria-pressed', st === 1); keep.onclick = act(() => { setStay(s.code, mine().s[s.code] === 1 ? 0 : 1); render(); });
     acts.append(no, keep); body.append(acts);
+  } else if (mode === 'final') { // down to the last few: each card can be chosen outright
+    const acts = $('div', 'acts');
+    const no = $('button', 'btn', 'Not this'); no.type = 'button'; no.dataset.fk = 'no:' + s.code;
+    no.setAttribute('aria-label', `Not ${s.name}`);
+    no.onclick = act(() => cull(city, s, card));
+    const ch = $('button', 'btn primary', 'Choose this'); ch.type = 'button'; ch.dataset.fk = 'choose:' + s.code;
+    ch.setAttribute('aria-label', `Choose ${s.name}`);
+    ch.onclick = act(() => { choose(city.id, s.code); render(); });
+    acts.append(no, ch); body.append(acts);
   } else if (mode === 'one') {
     const acts = $('div', 'acts'); acts.style.gridTemplateColumns = '1fr';
     const ch = $('button', 'btn primary', 'Choose this'); ch.type = 'button'; ch.dataset.fk = 'choose:' + s.code;
@@ -537,8 +546,7 @@ function renderCity(city) {
   const kept = remaining.filter(s => m.s[s.code] === 1);
   const front = frontRunner(city, remaining);
   let set = null;
-  if (remaining.length >= 2 && remaining.length <= 3) set = remaining;
-  else if (S.open['cmp:' + city.id] && kept.length >= 2) set = kept;
+  if (S.open['cmp:' + city.id] && kept.length >= 2) set = kept;
   if (set) {
     wrap.append(compareView(city, set, front));
     wrap.append(aboutEach(city, set));
@@ -555,7 +563,7 @@ function renderCity(city) {
       wrap.append(b);
     }
     const g = $('div', 'cards');
-    for (const s of remaining) g.append(stayCard(city, s, { front, mode: 'cull' }));
+    for (const s of remaining) g.append(stayCard(city, s, { front, mode: remaining.length <= 3 ? 'final' : 'cull' }));
     wrap.append(g);
   }
   if (hidden.length) wrap.append(hiddenRow(city, hidden, !remaining.length));
