@@ -3131,6 +3131,28 @@
     "text": "Register on 12306 with your passport",
     "each": true,
     "detail": "12306 app or english.12306.cn, sign up with passport, click the email link, wait for 'Verified'. If it stalls, any station window can verify you.",
+    "info": [
+     [
+      "What 12306 is",
+      "China's official train ticket website and app"
+     ],
+     [
+      "Why first",
+      "Each of us must register a passport before any train ticket can be bought"
+     ],
+     [
+      "When tickets sell",
+      "15 days before the train, at a set time"
+     ],
+     [
+      "How",
+      "Sign up in the 12306 app or website with your passport, click the link in the email, wait until it shows Verified"
+     ],
+     [
+      "If it stalls",
+      "Any railway station ticket window in China can verify you"
+     ]
+    ],
     "link": "https://www.12306.cn/en/index.html"
    },
    {
@@ -3138,9 +3160,23 @@
     "text": "Casper: share your Trip.com train order",
     "each": false,
     "owner": "C",
-    "detail": "Which trains and dates it covers, so Oscar and Ina can book the same train numbers."
+    "detail": "Which trains and dates it covers, so Oscar and Ina can book the same train numbers.",
+    "info": [
+     [
+      "What",
+      "Which trains and dates Casper's Trip.com order covers"
+     ],
+     [
+      "Why",
+      "So Oscar and Ina can book the same trains"
+     ]
+    ]
    }
   ],
+  "explain": {
+   "12306": "China's official train ticket website and app",
+   "sale": "Tickets go on sale 15 days before the train"
+  },
   "checked": "6 Dec 2026"
  },
  "dropped": [

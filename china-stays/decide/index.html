@@ -68,25 +68,47 @@ a{color:inherit}
 .me:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
 .sumrow .btn{flex:none;padding:8px 14px}
 
-/* next up */
-.next{margin-top:12px;display:grid;gap:6px}
-.next button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;min-height:44px;padding:6px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--amber);font-size:14px}
-.next button:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
-.next .when{font:500 11.5px var(--mono);color:var(--amber);white-space:nowrap}
-.next .what{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
-.next{margin-top:10px}
+/* one disclosure idiom for the whole page: native <details>, whole summary row is the target,
+   round chevron on the right that turns over when open */
+summary{list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible,.disc:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:12px}
+.chev{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--raised);color:var(--muted);transition:transform var(--t)}
+.chev::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+details[open]>summary .chev,.disc[aria-expanded="true"] .chev{transform:rotate(180deg)}
+summary:hover .chev,.disc:hover .chev{color:var(--fg)}
+.disc{all:unset;box-sizing:border-box;cursor:pointer;width:100%}
+.cnt{font:500 11px var(--mono);padding:2px 7px;border-radius:999px;background:var(--raised);color:var(--muted);white-space:nowrap}
+.bdg{font:500 11px var(--mono);padding:2px 7px;border-radius:999px;white-space:nowrap}
+.bdg.good{background:var(--jade-soft);color:var(--jade)} .bdg.watch{background:var(--amber-soft);color:var(--amber)}
+
+/* to do strip */
+.next{margin-top:12px;display:grid;gap:10px}
+.next .panel h4 .cnt{margin-left:auto;background:var(--surface)}
+.tasks{display:grid;gap:4px}
+.task{background:var(--surface);border-radius:11px}
+.task>summary,.task>.disc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;min-height:52px;padding:7px 8px 7px 12px}
+.task .when{display:inline-block;vertical-align:1px;margin-right:6px;font:500 11px var(--mono);color:var(--amber);background:var(--amber-soft);padding:2px 7px;border-radius:999px;white-space:nowrap}
+.task .what{font-size:14px;font-weight:600;line-height:1.25;min-width:0}
+.task .meta{display:block;font-size:12.5px;line-height:1.3;color:var(--muted);font-weight:500;margin-top:2px}
+.task .tbody{padding:0 8px 8px;display:grid;gap:8px}
+.task .tbody .acts{margin-top:0}
+.task.more>.disc{grid-template-columns:minmax(0,1fr) auto;min-height:44px;color:var(--muted);font-weight:600;font-size:14px}
+.whogrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.flash{box-shadow:0 0 0 3px var(--amber),var(--shadow)!important;transition:box-shadow var(--t)}
 
 /* city head */
 .cityhd{margin:20px 0 12px;display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .cityhd h2{font-size:28px;font-weight:700;letter-spacing:-.02em}
 .cityhd small{display:block;font:500 12px var(--mono);letter-spacing:.04em;color:var(--muted);margin-top:4px;text-transform:uppercase}
-.seg{display:flex;align-items:center;gap:8px;padding:4px 4px 4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px}
-.seg button{all:unset;cursor:pointer;min-height:36px;min-width:52px;padding:0 12px;border-radius:999px;text-align:center;font-weight:600;font-size:14px;box-sizing:border-box;display:grid;place-items:center}
+.seg{display:flex;align-items:center;gap:6px;padding:2px 2px 2px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px}
+.seg button{all:unset;cursor:pointer;min-height:44px;min-width:52px;padding:0 12px;border-radius:999px;text-align:center;font-weight:600;font-size:14px;box-sizing:border-box;display:grid;place-items:center}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 .seg button:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
 
 /* cards */
-.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));align-items:stretch}
+/* align-items:start: opening Details grows only that card; its row-mates keep their height */
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));align-items:start}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:opacity var(--t),transform var(--t),border-color var(--t),box-shadow var(--t)}
 .card.kept{border-color:var(--jade)}
 .card.chosen{border-color:var(--jade);box-shadow:0 0 0 2px var(--jade),var(--shadow)}
@@ -136,10 +158,14 @@ a{color:inherit}
 .who .c{background:var(--jade);border-color:var(--jade);color:var(--bg)}
 .who .x{text-decoration:line-through;opacity:.6}
 details.more{border-top:1px solid var(--line);margin:2px -14px -14px;padding:0 14px}
-details.more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;font-size:13.5px;font-weight:600;color:var(--muted);list-style:none}
-details.more summary::-webkit-details-marker{display:none}
-details.more summary::after{content:"+";font-family:var(--mono)}
-details.more[open] summary::after{content:"–"}
+details.more>summary,.hidden-row>summary{min-height:48px;display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--muted)}
+.dlab{flex:1;min-width:0;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.about{display:grid;gap:8px}
+.about h3{font-size:17px;font-weight:650;margin:4px 2px 0}
+.cmp-more{margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:0 14px}
+.cmp-more>summary{min-height:52px;display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600}
+.cmp-more .about+.about{margin-top:6px}
+.cmp-more>.wrap{display:grid;gap:12px;padding-bottom:14px}
 .panels{display:grid;gap:10px;padding-bottom:14px}
 .panel{border-radius:14px;padding:8px;background:var(--raised)}
 .panel h4{margin:2px 4px 8px;font:500 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:6px}
@@ -163,8 +189,7 @@ details.more[open] summary::after{content:"–"}
 /* bar above the stack */
 .lead-act{margin:0 0 12px}
 .hidden-row{margin-top:12px;border:1px dashed var(--line);border-radius:14px;background:transparent}
-.hidden-row>button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;min-height:48px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-weight:600;font-size:14px}
-.hidden-row>button:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:14px}
+.hidden-row>summary{padding:4px 10px 4px 14px;font-size:14px}
 .hidden-list{display:grid;gap:6px;padding:0 10px 10px}
 .hidden-list div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:4px 4px 4px 10px;border-radius:10px;background:var(--surface);border:1px solid var(--line);opacity:.8}
 .hidden-list span{font-weight:600;font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -227,11 +252,15 @@ details.more[open] summary::after{content:"–"}
 .todo .tline{font-weight:600;font-size:14.5px}
 .todo .people{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
 .todo .people .btn{padding:8px 6px;font-size:13.5px}
-.todo .people .btn[disabled]{cursor:default;opacity:.85}
+.people .chip{min-height:44px;display:grid;place-items:center;border-radius:999px;background:var(--surface);color:var(--muted);font-size:13.5px;font-weight:600}
+.people .chip.on{background:var(--jade-soft);color:var(--jade)}
+.task .people{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.task .people .btn{padding:8px 6px;font-size:13.5px}
 
 /* overlays */
-.veil{position:fixed;inset:0;z-index:30;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:16px}
-.whobox{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:20px;width:min(100%,360px);display:grid;gap:10px}
+dialog.whobox{background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:0;width:min(calc(100% - 32px),360px)}
+dialog.whobox::backdrop{background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.whobox .in{padding:20px;display:grid;gap:10px}
 .whobox h2{font-size:24px;margin-bottom:4px}
 .toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--bg);border-radius:999px;padding:6px 6px 6px 16px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;box-shadow:var(--shadow);max-width:calc(100% - 32px)}
 .toast .btn{min-height:36px;padding:6px 12px;background:transparent;border-color:color-mix(in srgb,var(--bg) 40%,transparent);color:var(--bg)}
@@ -257,14 +286,15 @@ details.more[open] summary::after{content:"–"}
   </div>
 </div></header>
 <div class="page">
-  <div class="next" id="next" aria-label="Next up"></div>
+  <div class="next" id="next"></div>
   <main id="main"></main>
   <p class="stamp" id="stamp"></p>
 </div>
-<div class="veil" id="veil" hidden><div class="whobox" role="dialog" aria-modal="true" aria-labelledby="whoT">
+<dialog class="whobox" id="whoDlg" aria-labelledby="whoT"><div class="in">
   <h2 id="whoT">Who are you?</h2>
   <div id="whoBtns" style="display:grid;gap:8px"></div>
-</div></div>
+  <button class="btn quiet" id="whoX" type="button">Not now</button>
+</div></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="toastT"></span><button class="btn" id="toastB" type="button" hidden>Undo</button></div>
 
 <script>
@@ -282,8 +312,9 @@ const S = {
   group: ls.get('group', { b: {}, lb: {} }), // booked stays/legs: id -> [value, time]; newest wins
   hk: ls.get('hk', null),               // Casper in Hong Kong?
   view: ls.get('view', null),           // current step id
-  open: {},                             // UI only: compare-kept per city, hidden list open
+  open: (o => o && typeof o === 'object' && !Array.isArray(o) ? o : {})(ls.get('ui', {})), // UI only, this device: open disclosures + compare mode
 };
+const saveUI = () => ls.set('ui', S.open);
 const mine = () => S.who ? (S.people[S.who] ||= blank()) : blank();
 function touch() { mine().t = Date.now(); save(); }
 function save() { ls.set('who', S.who); ls.set('people', S.people); ls.set('group', S.group); ls.set('hk', S.hk); ls.set('view', S.view); }
@@ -319,6 +350,26 @@ let D, BY = {};
 const $ = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const money = n => '$' + Math.round(n).toLocaleString('en-NZ');
+const chev = () => { const c = $('span', 'chev'); c.setAttribute('aria-hidden', 'true'); return c; };
+// Every expandable thing is built here: native <details>, open state kept in S.open (survives
+// re-renders and reloads), content built on first open. forced = open now, without saving it.
+function disc(key, cls, summaryHTML, fill, forced) {
+  const d = $('details', cls), sm = $('summary', '', summaryHTML);
+  sm.dataset.fk = key; sm.append(chev()); d.append(sm);
+  let filled = false;
+  const ensure = () => { if (!filled) { filled = true; d.append(fill()); } };
+  sm.addEventListener('click', ensure); // build before the browser opens it: no empty first frame
+  if (forced || S.open[key]) { ensure(); d.open = true; }
+  d.addEventListener('toggle', () => {
+    if (d.open) ensure();
+    if (forced && d.open) return;
+    if (d.open) S.open[key] = 1; else delete S.open[key];
+    saveUI();
+  });
+  return d;
+}
+// actions that record a vote need to know who is voting
+const act = fn => (...a) => S.who ? fn(...a) : askWho(() => fn(...a));
 const NAME = { O: 'Oscar', I: 'Ina', C: 'Casper' };
 const ORDER = ['O', 'I', 'C'];
 const scen = city => city.id === 'hongkong' && !hkOn() ? 'couple' : 'all';
@@ -433,21 +484,29 @@ function stayCard(city, s, { front, mode }) {
   body.append(pr, splitBox(o), specGrid(o));
   if (mode === 'cull') {
     const acts = $('div', 'acts');
-    const no = $('button', 'btn', 'Not this'); no.type = 'button';
-    no.onclick = () => cull(city, s, card);
-    const keep = $('button', 'btn' + (st === 1 ? ' on' : ''), st === 1 ? 'Kept' : 'Keep'); keep.type = 'button';
-    keep.setAttribute('aria-pressed', st === 1); keep.onclick = () => { setStay(s.code, st === 1 ? 0 : 1); render(); };
+    const no = $('button', 'btn', 'Not this'); no.type = 'button'; no.dataset.fk = 'no:' + s.code;
+    no.setAttribute('aria-label', `Not ${s.name}`);
+    no.onclick = act(() => cull(city, s, card));
+    const keep = $('button', 'btn' + (st === 1 ? ' on' : ''), st === 1 ? 'Kept' : 'Keep'); keep.type = 'button'; keep.dataset.fk = 'keep:' + s.code;
+    keep.setAttribute('aria-label', `Keep ${s.name}`);
+    keep.setAttribute('aria-pressed', st === 1); keep.onclick = act(() => { setStay(s.code, mine().s[s.code] === 1 ? 0 : 1); render(); });
     acts.append(no, keep); body.append(acts);
   } else if (mode === 'one') {
     const acts = $('div', 'acts'); acts.style.gridTemplateColumns = '1fr';
-    const ch = $('button', 'btn primary', 'Choose this'); ch.type = 'button'; ch.onclick = () => { choose(city.id, s.code); render(); };
+    const ch = $('button', 'btn primary', 'Choose this'); ch.type = 'button'; ch.dataset.fk = 'choose:' + s.code;
+    ch.onclick = act(() => { choose(city.id, s.code); render(); });
     acts.append(ch); body.append(acts);
   }
-  const det = $('details', 'more'); det.append($('summary', '', 'Details'));
-  det.addEventListener('toggle', () => { if (det.open && !det.querySelector('.panels')) det.append(detailPanels(city, s, o)); });
-  body.append(det);
+  body.append(detailsDisc(city, s, o));
   card.append(body);
   return card;
+}
+function detailsSummary(s) {
+  const d = s.details, g = (d.good || []).length, w = (d.watch || []).length;
+  return `<span class="dlab">Details${g ? ` <span class="bdg good">${g} good</span>` : ''}${w ? ` <span class="bdg watch">${w} to know</span>` : ''}</span>`;
+}
+function detailsDisc(city, s, o) { // keyed by stay, so it stays open across cull, compare and booking views
+  return disc('det:' + s.code, 'more', detailsSummary(s), () => detailPanels(city, s, o));
 }
 function cull(city, s, card) {
   card.classList.add('leaving');
@@ -459,9 +518,9 @@ function cityHead(city) {
   const h = $('div', 'cityhd');
   h.append($('div', '', `<h2>${city.name}</h2><small>${city.dates} · ${city.nights} nights</small>`));
   if (city.id === 'hongkong') {
-    const seg = $('div', 'seg'); seg.append($('span', '', 'Casper in Hong Kong?'));
+    const seg = $('div', 'seg'); seg.setAttribute('role', 'group'); seg.setAttribute('aria-label', 'Casper in Hong Kong?'); seg.append($('span', '', 'Casper in Hong Kong?'));
     for (const [label, v] of [['No', false], ['Yes', true]]) {
-      const b = $('button', '', label); b.type = 'button'; b.setAttribute('aria-pressed', hkOn() === v);
+      const b = $('button', '', label); b.type = 'button'; b.setAttribute('aria-pressed', hkOn() === v); b.dataset.fk = 'hk:' + label;
       b.onclick = () => { S.hk = v; save(); render(); }; seg.append(b);
     }
     h.append(seg);
@@ -481,39 +540,45 @@ function renderCity(city) {
   else if (S.open['cmp:' + city.id] && kept.length >= 2) set = kept;
   if (set) {
     wrap.append(compareView(city, set, front));
-    if (set === kept) { const b = $('button', 'btn quiet back', `Back to all ${remaining.length}`); b.type = 'button'; b.onclick = () => { S.open['cmp:' + city.id] = false; render(); }; wrap.append(b); }
+    wrap.append(aboutEach(city, set));
+    if (set === kept) { const b = $('button', 'btn quiet back', `Back to all ${remaining.length}`); b.type = 'button'; b.dataset.fk = 'cmpback';
+      b.onclick = () => { delete S.open['cmp:' + city.id]; saveUI(); render(); }; wrap.append(b); }
   } else if (remaining.length === 1) {
     const g = $('div', 'cards'); g.append(stayCard(city, remaining[0], { front: null, mode: 'one' })); wrap.append(g);
   } else if (!remaining.length) {
-    wrap.append($('div', 'empty', 'All hidden. Bring one back below.'));
+    wrap.append($('div', 'empty', 'All hidden'));
   } else {
     if (kept.length >= 2) {
       const b = $('button', 'btn primary wide lead-act', `Compare the ${kept.length} you kept`); b.type = 'button';
-      b.onclick = () => { S.open['cmp:' + city.id] = true; render(); window.scrollTo({ top: 0, behavior: reduced() ? 'auto' : 'smooth' }); };
+      b.onclick = () => { S.open['cmp:' + city.id] = 1; saveUI(); render(); window.scrollTo({ top: 0, behavior: reduced() ? 'auto' : 'smooth' }); };
       wrap.append(b);
     }
     const g = $('div', 'cards');
     for (const s of remaining) g.append(stayCard(city, s, { front, mode: 'cull' }));
     wrap.append(g);
   }
-  if (hidden.length) wrap.append(hiddenRow(city, hidden));
+  if (hidden.length) wrap.append(hiddenRow(city, hidden, !remaining.length));
   return wrap;
 }
-function hiddenRow(city, hidden) {
-  const box = $('div', 'hidden-row'), key = 'hid:' + city.id, open = !!S.open[key];
-  const b = $('button', '', `<span>${hidden.length} hidden</span><span class="num">${open ? '–' : '+'}</span>`); b.type = 'button';
-  b.setAttribute('aria-expanded', open); b.onclick = () => { S.open[key] = !open; render(); };
-  box.append(b);
-  if (open) {
+function hiddenRow(city, hidden, forced) {
+  return disc('hid:' + city.id, 'hidden-row', `<span class="dlab">Hidden stays <span class="cnt">${hidden.length}</span></span>`, () => {
     const list = $('div', 'hidden-list');
     for (const s of hidden) {
       const row = $('div'); row.append($('span', '', `${esc(s.name)}<small>${money(opt(city, s).total)}</small>`));
-      const back = $('button', 'btn quiet', 'Bring back'); back.type = 'button'; back.onclick = () => { setStay(s.code, 0); render(); };
+      const back = $('button', 'btn quiet', 'Bring back'); back.type = 'button'; back.setAttribute('aria-label', `Bring back ${s.name}`);
+      back.onclick = () => { setStay(s.code, 0); render(); };
       row.append(back); list.append(row);
     }
-    box.append(list);
-  }
-  return box;
+    return list;
+  }, forced);
+}
+function aboutEach(city, set) { // compare view has no cards, so the Details of each stay live here
+  const n = set.reduce((a, s) => a + (s.details.watch || []).length, 0);
+  return disc('about:' + city.id, 'cmp-more', `<span class="dlab">Details of each${n ? ` <span class="bdg watch">${n} to know</span>` : ''}</span>`, () => {
+    const w = $('div', 'wrap');
+    for (const s of set) { const a = $('section', 'about'); a.append($('h3', '', esc(s.name)), detailPanels(city, s, opt(city, s))); w.append(a); }
+    return w;
+  });
 }
 function compareView(city, set, front) {
   const os = set.map(s => opt(city, s));
@@ -552,9 +617,9 @@ function compareView(city, set, front) {
   t.append(body);
   const foot = $('tfoot'), fr = $('tr');
   set.forEach(s => { const td = $('td'); const b = $('button', 'btn primary', 'Choose this'); b.type = 'button';
-    b.setAttribute('aria-label', `Choose ${s.name}`); b.onclick = () => { choose(city.id, s.code); render(); }; td.append(b);
+    b.setAttribute('aria-label', `Choose ${s.name}`); b.dataset.fk = 'choose:' + s.code; b.onclick = act(() => { choose(city.id, s.code); render(); }); td.append(b);
     if (set.length > 1) { const n = $('button', 'btn quiet', 'Not this'); n.type = 'button'; n.setAttribute('aria-label', `Not ${s.name}`);
-      n.onclick = () => { setStay(s.code, 2); render(); toast(`${s.name} hidden`, () => { setStay(s.code, 0); render(); }); }; td.append(n); }
+      n.onclick = act(() => { setStay(s.code, 2); render(); toast(`${s.name} hidden`, () => { setStay(s.code, 0); render(); }); }); td.append(n); }
     fr.append(td); });
   foot.append(fr); t.append(foot); box.append(t);
   return box;
@@ -581,13 +646,11 @@ function bookView(city) {
   const acts = $('div', 'acts');
   const go = $('a', 'btn ' + (isBooked ? '' : 'primary'), `Open ${o.channel}`); go.href = o.link; go.target = '_blank'; go.rel = 'noopener noreferrer';
   const tick = $('button', 'btn' + (isBooked ? ' on' : ''), isBooked ? 'Booked ✓' : 'Mark as booked'); tick.type = 'button';
-  tick.setAttribute('aria-pressed', isBooked);
-  tick.onclick = () => { setBooked('b', city.id, isBooked ? null : code); if (!isBooked) choose(city.id, code); render(); if (!isBooked) toast(`${s.name} booked`, () => { setBooked('b', city.id, null); render(); }); };
+  tick.setAttribute('aria-pressed', isBooked); tick.dataset.fk = 'book:' + city.id;
+  tick.onclick = act(() => { setBooked('b', city.id, isBooked ? null : code); if (!isBooked) choose(city.id, code); render(); if (!isBooked) toast(`${s.name} booked`, () => { setBooked('b', city.id, null); render(); }); });
   acts.append(go, tick); body.append(acts);
-  if (!isBooked) { const ch = $('button', 'btn quiet', 'Change my choice'); ch.type = 'button'; ch.onclick = () => { choose(city.id, null); render(); }; body.append(ch); }
-  const det = $('details', 'more'); det.append($('summary', '', 'Details'));
-  det.addEventListener('toggle', () => { if (det.open && !det.querySelector('.panels')) det.append(detailPanels(city, s, o)); });
-  body.append(det);
+  if (!isBooked) { const ch = $('button', 'btn quiet', 'Change my choice'); ch.type = 'button'; ch.onclick = act(() => { choose(city.id, null); render(); }); body.append(ch); }
+  body.append(detailsDisc(city, s, o));
   card.append(body); wrap.append(card);
   if (isBooked) {
     const i = D.cities.indexOf(city), nxt = D.cities[i + 1];
@@ -605,21 +668,12 @@ function renderTransport() {
   const grid = $('div', 'tgrid');
   for (const leg of T.legs) grid.append(legCard(leg));
   // to-dos
-  const td = $('div', 'leg'); td.append($('h3', '', 'To do'));
+  const td = $('div', 'leg'); td.id = 'todo'; td.append($('h3', '', 'To do'));
   for (const t of T.todos) {
-    const box = $('section', 'todo panel bookp'); box.append($('h4', '', esc(t.text)));
-    if (t.detail) box.append($('div', 'tile', esc(t.detail)));
-    const ppl = $('div', 'people'); if (!t.each) ppl.style.gridTemplateColumns = '1fr';
-    for (const w of (t.each ? ORDER : [t.owner])) {
-      const done = !!((S.people[w] || {}).d || {})[t.id], me = w === S.who;
-      const b = $('button', 'btn' + (done ? ' on' : ''), `${NAME[w]}${done ? ' ✓' : ''}`); b.type = 'button';
-      b.setAttribute('aria-pressed', done);
-      if (me) b.onclick = () => { const d = mine().d; if (d[t.id]) delete d[t.id]; else d[t.id] = 1; touch(); render(); };
-      else { b.disabled = true; b.setAttribute('aria-label', `${NAME[w]}: ${done ? 'done' : 'not yet'}`); }
-      ppl.append(b);
-    }
-    box.append(ppl);
-    if (t.link) { const a = $('a', 'btn', 'Open 12306'); a.href = t.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; box.append(a); }
+    const box = $('section', 'todo panel bookp'); box.id = 'todo-' + t.id; box.append($('h4', '', esc(t.text)));
+    if (t.info) box.append(infoRows(t.info)); else if (t.detail) box.append($('div', 'tile', esc(t.detail)));
+    box.append(donePeople(t, 'tv'));
+    if (t.link) box.append(linkBtn(t.link, 'Open 12306', false));
     td.append(box);
   }
   grid.append(td);
@@ -632,9 +686,30 @@ function renderTransport() {
   wrap.append(grid);
   return wrap;
 }
+const infoRows = arr => $('dl', 'rows', arr.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join(''));
+function linkBtn(href, label, primary) {
+  const a = $('a', 'btn' + (primary ? ' primary' : ''), esc(label)); a.href = href; a.target = '_blank'; a.rel = 'noopener noreferrer'; return a;
+}
+const isDone = (w, id) => !!((S.people[w] || {}).d || {})[id];
+function donePeople(t, ctx) { // my own tick is a button; everyone else's is a status chip, not tappable
+  const ppl = $('div', 'people'); if (!t.each) ppl.style.gridTemplateColumns = '1fr';
+  for (const w of (t.each ? ORDER : [t.owner])) {
+    const done = isDone(w, t.id), label = `${NAME[w]}${done ? ' ✓' : ''}`;
+    if (w === S.who) {
+      const b = $('button', 'btn' + (done ? ' on' : ''), label); b.type = 'button'; b.dataset.fk = `done:${ctx}:${t.id}`;
+      b.setAttribute('aria-pressed', done); b.setAttribute('aria-label', `${NAME[w]} (you): done`);
+      b.onclick = () => { const d = mine().d, was = !!d[t.id]; if (was) delete d[t.id]; else d[t.id] = 1; touch(); render();
+        if (!was) toast('Marked as done', () => { delete mine().d[t.id]; touch(); render(); }); };
+      ppl.append(b);
+    } else {
+      const c = $('span', 'chip' + (done ? ' on' : ''), label); c.setAttribute('aria-label', `${NAME[w]}: ${done ? 'done' : 'not yet'}`); ppl.append(c);
+    }
+  }
+  return ppl;
+}
 function legCard(leg) {
   const isB = booked('lb', leg.id), pax = legPax(leg);
-  const card = $('article', 'leg' + (isB ? ' booked' : ''));
+  const card = $('article', 'leg' + (isB ? ' booked' : '')); card.id = 'leg-' + leg.id;
   const top = $('div', 'top'); top.append($('span', 'tag' + (isB ? ' done' : ''), isB ? 'Booked' : esc(leg.date)), $('span', 'rate', esc(leg.hk && hkOn() ? 'All three' : leg.who)));
   card.append(top, $('h3', '', esc(leg.title)));
   if (leg.note) card.append($('div', 'panel', `<div class="tile">${esc(leg.note)}</div>`));
@@ -642,7 +717,8 @@ function legCard(leg) {
   for (const o of leg.opts) {
     const multi = leg.opts.length > 1;
     const b = $(multi ? 'button' : 'div', 'opt' + (multi ? '' : ' static'));
-    if (multi) { b.type = 'button'; b.setAttribute('aria-pressed', picked === o.id); b.onclick = () => { const l = mine().l; if (l[leg.id] === o.id) delete l[leg.id]; else l[leg.id] = o.id; touch(); render(); }; }
+    if (multi) { b.type = 'button'; b.setAttribute('aria-pressed', picked === o.id); b.dataset.fk = `opt:${leg.id}:${o.id}`;
+      b.onclick = act(() => { const l = mine().l; if (l[leg.id] === o.id) delete l[leg.id]; else l[leg.id] = o.id; touch(); render(); }); }
     b.append($('div', 'l1', `<b>${esc(o.name)}</b><span class="num">${money(o.pp)} each</span>`));
     b.append($('div', 'l2', esc(o.times)));
     if (o.chips && o.chips.length) b.append($('div', 'facts', o.chips.map(c => `<span>${esc(c)}</span>`).join('')));
@@ -658,14 +734,15 @@ function legCard(leg) {
   if (leg.sale) rows.push(['On sale', `${leg.sale.nz} NZ time`], ['China time', leg.sale.china]);
   if (leg.deadline) rows.push(['When', leg.deadline.text]);
   if (leg.book.search) rows.push(['Search', leg.book.search]);
-  rows.push(['Where', leg.book.channel]);
+  rows.push(['Where', where(leg)]);
   const p = $('section', 'panel bookp'); p.append($('h4', '', 'When booking'));
-  p.append($('dl', 'rows', rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')));
+  p.append(infoRows(rows));
   card.append(p);
   const acts = $('div', 'acts');
-  const go = $('a', 'btn' + (isB ? '' : ' primary'), esc(leg.book.label)); go.href = leg.book.link; go.target = '_blank'; go.rel = 'noopener noreferrer';
+  const go = linkBtn(leg.book.link, leg.book.label, !isB);
   const tick = $('button', 'btn' + (isB ? ' on' : ''), isB ? 'Booked ✓' : 'Mark as booked'); tick.type = 'button'; tick.setAttribute('aria-pressed', !!isB);
-  tick.onclick = () => { setBooked('lb', leg.id, isB ? null : (picked || '1')); render(); };
+  tick.dataset.fk = 'lb:' + leg.id; tick.setAttribute('aria-label', `${leg.title}: ${isB ? 'booked' : 'mark as booked'}`);
+  tick.onclick = act(() => { setBooked('lb', leg.id, isB ? null : (picked || '1')); render(); });
   acts.append(go, tick); card.append(acts);
   return card;
 }
@@ -683,12 +760,12 @@ function renderHeader() {
   for (const c of D.cities) {
     const st = cityStatus(c), b = $('button', 'step ' + (st === 'booked' ? 'done' : st === 'chosen' ? 'chosen' : ''));
     b.type = 'button'; b.innerHTML = `<b>${short[c.id] || c.name}</b><i>${st === 'booked' ? 'Booked' : st === 'chosen' ? 'Chosen' : c.dates.replace(/ Dec| Jan/g, '').replace(' – ', '–')}</i>`;
-    b.setAttribute('aria-current', S.view === c.id); b.onclick = () => go2(c.id); steps.append(b);
+    b.setAttribute('aria-current', S.view === c.id); b.dataset.fk = 'step:' + c.id; b.onclick = () => go2(c.id); steps.append(b);
   }
   const legsDone = D.transport.legs.filter(l => booked('lb', l.id)).length;
   const tb = $('button', 'step ' + (legsDone === D.transport.legs.length ? 'done' : ''));
   tb.type = 'button'; tb.innerHTML = `<b>Travel</b><i>${legsDone}/${D.transport.legs.length}</i>`;
-  tb.setAttribute('aria-current', S.view === 'transport'); tb.onclick = () => go2('transport'); steps.append(tb);
+  tb.setAttribute('aria-current', S.view === 'transport'); tb.dataset.fk = 'step:transport'; tb.onclick = () => go2('transport'); steps.append(tb);
   let total = 0, co = 0, ca = 0, n = 0;
   for (const c of D.cities) { const s = settled(c); if (!s) continue; const o = opt(c, s); if (!o) continue; total += o.total; co += o.couple; ca += o.casper; n++; }
   document.getElementById('sum').innerHTML = n
@@ -697,44 +774,139 @@ function renderHeader() {
   const me = document.getElementById('me'); me.textContent = S.who || '?';
   me.setAttribute('aria-label', S.who ? `You are ${NAME[S.who]}. Change` : 'Choose who you are');
 }
-function nextUp() {
+/* to do strip: each task opens in place to the next level of detail (one level, no nesting) */
+const where = leg => leg.book.channel === '12306' ? `12306 (${D.transport.explain['12306']})` : leg.book.channel;
+function showBtn(label, view, anchor) {
+  const b = $('button', 'btn', esc(label)); b.type = 'button'; b.onclick = () => go2(view, anchor); return b;
+}
+function taskActs(...btns) { const a = $('div', 'acts'); if (btns.length === 1) a.style.gridTemplateColumns = '1fr'; a.append(...btns); return a; }
+function todoBody(t) {
+  const w = $('div', 'tbody');
+  const p = $('section', 'panel move'); p.append($('h4', '', t.id === '12306' ? '12306' : 'What and why'), infoRows(t.info || [['What', t.detail]])); w.append(p);
+  const d = $('section', 'panel'); d.append($('h4', '', 'Done'), donePeople(t, 'strip')); w.append(d);
+  if (t.link) w.append(taskActs(linkBtn(t.link, 'Open 12306', true), showBtn('Show on Travel', 'transport', 'todo-' + t.id)));
+  return w;
+}
+function legBody(l) {
+  const w = $('div', 'tbody'), T = D.transport, pax = legPax(l), rows = [];
+  if (l.sale) rows.push(['On sale, NZ time', l.sale.nz], ['China time', l.sale.china]);
+  if (l.deadline) rows.push(['Why now', l.deadline.text]);
+  for (const o of l.opts) rows.push([o.name, `${o.times} · ${money(o.pp)} each, ${money(o.pp * pax)} for ${pax}`]);
+  rows.push(['Where', where(l)]);
+  if (l.sale && l.book.channel === '12306') {
+    const left = ORDER.filter(x => !isDone(x, '12306')).map(x => NAME[x]);
+    rows.push(['Registered on 12306', left.length ? `Not yet: ${left.join(', ')}` : 'All three']);
+  }
+  const p = $('section', 'panel move'); p.append($('h4', '', l.sale ? 'Train' : 'Flight'), infoRows(rows)); w.append(p);
+  w.append(taskActs(linkBtn(l.book.link, l.book.label, true), showBtn('Show on Travel', 'transport', 'leg-' + l.id)));
+  return w;
+}
+function cancelBody(c, s, o) {
+  const w = $('div', 'tbody');
+  const p = $('section', 'panel watch'); p.append($('h4', '', 'Free cancellation'), infoRows([['Stay', s.name], ['Free until', cancelText(o, c).replace(/^Free until /, '')], ['Price', money(o.total)]])); w.append(p);
+  w.append(taskActs(showBtn(`Show ${c.name} stay`, c.id)));
+  return w;
+}
+function taskItems() {
   const items = [], now = Date.now(), T = D.transport;
-  if (S.who && !mine().d['12306']) items.push({ when: 'Now', text: 'Register on 12306', to: 'transport', t: 0 });
+  const reg = T.todos.find(t => t.id === '12306');
+  if (reg && !mine().d['12306']) {
+    const n = ORDER.filter(w => isDone(w, '12306')).length;
+    items.push({ key: 'task:12306', when: 'Now', t: 0, title: reg.text, meta: `${T.explain['12306']} · ${n} of 3 done`, body: () => todoBody(reg) });
+  }
   for (const l of T.legs) {
     if (booked('lb', l.id)) continue;
-    if (l.deadline && !l.sale) items.push({ when: 'Now', text: `Book ${l.title}`, to: 'transport', t: 1 });
-    if (l.sale) { const t = Date.parse(l.sale.iso); if (t > now - 864e5 * 2) items.push({ when: l.sale.nz.replace(/^\w+ /, '').replace(',', ''), text: `${l.title} tickets on sale`, to: 'transport', t }); }
+    const from = money(Math.min(...l.opts.map(o => o.pp)));
+    const who = l.hk && hkOn() ? 'All three' : l.who;
+    if (l.deadline && !l.sale) items.push({ key: 'task:' + l.id, when: 'Now', t: 1, title: `Book ${l.title}`, meta: `Flight · ${who} · from ${from} each`, body: () => legBody(l) });
+    if (l.sale) { const t = Date.parse(l.sale.iso); if (t > now - 864e5 * 2)
+      items.push({ key: 'task:' + l.id, when: l.sale.nz.replace(/^\w+ /, '').replace(',', ''), t, title: `${l.title} train tickets go on sale`, meta: `On 12306 · ${who} · ${from} each`, body: () => legBody(l) }); }
   }
   for (const c of D.cities) {
-    const code = booked('b', c.id); if (!code) continue; const o = opt(c, BY[code]);
-    if (o && o.cancel) { const t = Date.parse(o.cancel.iso); if (t > now) items.push({ when: o.cancel.text, text: `Free cancel ends: ${BY[code].name}`, to: c.id, t }); }
+    const code = booked('b', c.id); if (!code) continue; const s = BY[code], o = opt(c, s);
+    if (o && o.cancel) { const t = Date.parse(o.cancel.iso); if (t > now)
+      items.push({ key: 'task:cancel:' + c.id, when: o.cancel.text, t, title: `Free cancel ends: ${s.name}`, meta: `${c.name} · ${money(o.total)}`, body: () => cancelBody(c, s, o) }); }
   }
-  items.sort((a, b) => a.t - b.t);
-  const box = document.getElementById('next'); box.innerHTML = '';
-  for (const it of items.slice(0, 3)) {
-    const b = $('button', '', `<span class="when">${esc(it.when)}</span><span class="what">${esc(it.text)}</span>`); b.type = 'button';
-    b.onclick = () => go2(it.to); box.append(b);
-  }
+  return items.sort((a, b) => a.t - b.t);
 }
-function go2(id) { S.view = id; save(); render(); window.scrollTo({ top: 0, behavior: reduced() ? 'auto' : 'smooth' }); }
+function taskRow(it) {
+  return disc(it.key, 'task', `<span class="what"><span class="when">${esc(it.when)}</span>${esc(it.title)}<span class="meta">${esc(it.meta)}</span></span>`, it.body);
+}
+function nextUp() {
+  const box = document.getElementById('next'); box.innerHTML = '';
+  if (!S.who) {
+    const p = $('section', 'panel bookp'); p.append($('h4', '', 'Who are you?'));
+    const g = $('div', 'whogrid');
+    for (const x of D.people) { const b = $('button', 'btn', esc(x.name)); b.type = 'button'; b.onclick = () => setWho(x.id); g.append(b); }
+    p.append(g); box.append(p);
+  }
+  const items = taskItems(); if (!items.length) return;
+  const p = $('section', 'panel watch'); p.setAttribute('aria-label', 'To do');
+  p.append($('h4', '', `To do <span class="cnt">${items.length}</span>`));
+  const list = $('div', 'tasks');
+  const SHOW = 3, more = items.length > SHOW && !!S.open['tasks:more'];
+  items.slice(0, SHOW).forEach(it => list.append(taskRow(it)));
+  if (items.length > SHOW) { // the rest stay siblings, not a disclosure inside a disclosure
+    const extra = items.slice(SHOW), ids = 'tasks-extra';
+    const row = $('div', 'task more'), b = $('button', 'disc', `<span>${more ? 'Fewer' : `${extra.length} more`}</span>`);
+    b.type = 'button'; b.dataset.fk = 'tasks:more'; b.setAttribute('aria-expanded', more); b.setAttribute('aria-controls', ids); b.append(chev());
+    b.onclick = () => { if (more) delete S.open['tasks:more']; else S.open['tasks:more'] = 1; saveUI(); render(); };
+    const ex = $('div', 'tasks'); ex.id = ids; ex.hidden = !more; extra.forEach(it => ex.append(taskRow(it)));
+    row.append(b); list.append(ex, row);
+  }
+  p.append(list); box.append(p);
+}
+function go2(id, anchor) {
+  S.view = id; save(); render();
+  const el = anchor && document.getElementById(anchor), behavior = reduced() ? 'auto' : 'smooth';
+  if (!el) return window.scrollTo({ top: 0, behavior });
+  const top = el.getBoundingClientRect().top + scrollY - document.querySelector('.hd').offsetHeight - 12;
+  window.scrollTo({ top: Math.max(0, top), behavior });
+  el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1600);
+  el.tabIndex = -1; el.focus({ preventScroll: true });
+}
 function defaultView() {
   const c = D.cities.find(c => cityStatus(c) !== 'booked');
   return c ? c.id : 'transport';
 }
+// The page is rebuilt from state; keep the reader's place: scroll position, and keyboard focus
+// (elements that matter carry data-fk). Disclosures reopen from S.open.
 function render() {
   if (!S.view || !(S.view === 'transport' || D.cities.some(c => c.id === S.view))) S.view = defaultView();
+  const ae = document.activeElement, fk = ae && ae.dataset ? ae.dataset.fk : null, y = window.scrollY;
   renderHeader(); nextUp();
   main.innerHTML = '';
   main.append(S.view === 'transport' ? renderTransport() : renderCity(D.cities.find(c => c.id === S.view)));
+  if (window.scrollY !== y) window.scrollTo(0, y);
+  if (fk) { const el = document.querySelector(`[data-fk="${CSS.escape(fk)}"]`); if (el && el !== document.activeElement) el.focus({ preventScroll: true }); }
 }
 
 /* who, toast, share */
-function askWho() {
-  const veil = document.getElementById('veil'), btns = document.getElementById('whoBtns'); btns.innerHTML = '';
-  for (const p of D.people) { const b = $('button', 'btn wide' + (S.who === p.id ? ' on' : ''), p.name); b.type = 'button';
-    b.onclick = () => { S.who = p.id; mine(); save(); veil.hidden = true; render(); }; btns.append(b); }
-  veil.hidden = false; btns.firstChild.focus();
+const dlg = document.getElementById('whoDlg');
+let whoAfter = null, whoFrom = null;
+function setWho(id) {
+  S.who = id; mine(); save();
+  const after = whoAfter; whoAfter = null;
+  if (dlg.open) dlg.close();
+  render();
+  if (after) after();
 }
+function askWho(after) { // small dialog: Esc, backdrop or "Not now" closes it; focus is trapped by showModal
+  whoAfter = typeof after === 'function' ? after : null; whoFrom = document.activeElement;
+  const btns = document.getElementById('whoBtns'); btns.innerHTML = '';
+  for (const p of D.people) { const b = $('button', 'btn wide' + (S.who === p.id ? ' on' : ''), esc(p.name)); b.type = 'button';
+    b.setAttribute('aria-pressed', S.who === p.id); b.onclick = () => setWho(p.id); btns.append(b); }
+  if (!dlg.open) dlg.showModal();
+  (btns.querySelector('.on') || btns.firstChild).focus();
+}
+dlg.addEventListener('close', () => {
+  whoAfter = null;
+  let el = whoFrom; if (el && !el.isConnected) el = el.dataset && el.dataset.fk ? document.querySelector(`[data-fk="${CSS.escape(el.dataset.fk)}"]`) : null;
+  if (el && document.activeElement !== el && (!document.activeElement || document.activeElement === document.body || !document.activeElement.isConnected)) el.focus({ preventScroll: true });
+  whoFrom = null;
+});
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); }); // backdrop
+document.getElementById('whoX').onclick = () => dlg.close();
 let toastTimer;
 function toast(text, undo) {
   const el = document.getElementById('toast'), b = document.getElementById('toastB');
@@ -742,15 +914,14 @@ function toast(text, undo) {
   b.onclick = () => { el.hidden = true; undo && undo(); };
   el.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => el.hidden = true, 5000);
 }
-document.getElementById('me').onclick = askWho;
-document.getElementById('send').onclick = async () => {
-  if (!S.who) return askWho();
+document.getElementById('me').onclick = () => askWho();
+document.getElementById('send').onclick = act(async () => {
   if (!mine().t) touch();
   const url = shareUrl(), text = `${NAME[S.who]}'s picks for the trip`;
   try { if (navigator.share) { await navigator.share({ title: text, text, url }); return; } } catch (e) { if (e.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(url); toast('Link copied: paste it in the chat'); }
   catch { window.prompt('Copy this link', url); }
-};
+});
 
 /* boot */
 fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).then(data => {
@@ -760,8 +931,7 @@ fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).then(data => {
   const q = new URLSearchParams(location.search).get('s');
   let added = [];
   if (q) { try { added = merge(JSON.parse(b64d(q))); } catch {} history.replaceState(null, '', location.pathname); }
-  if (!S.who) askWho(); else render();
-  if (!S.who) render();
+  render(); // no blocking prompt: if we don't know who this is, the page asks inline at the top
   if (added.length) toast(`Added ${added.map(w => NAME[w]).join(' and ')}’s picks`);
 }).catch(() => { main.innerHTML = '<div class="empty">Could not load the options. Try reloading.</div>'; });
 </script>
@@ -776,14 +946,19 @@ fetch('data.json', { cache: 'no-cache' }).then(r => r.json()).then(data => {
     n.textContent = set.length > 1 ? (i + 1) + ' / ' + set.length : '';
     lb.querySelector('.pv').hidden = lb.querySelector('.nx').hidden = set.length < 2; };
   const go = d => { i = (i + d + set.length) % set.length; show(); };
-  const close = () => { lb.hidden = true; big.removeAttribute('src'); document.documentElement.style.overflow = ''; };
+  lb.setAttribute('aria-modal', 'true'); let from = null;
+  const close = () => { lb.hidden = true; big.removeAttribute('src'); document.documentElement.style.overflow = '';
+    if (from && from.isConnected) from.focus({ preventScroll: true }); from = null; };
   document.addEventListener('click', e => {
     const im = e.target.closest && e.target.closest('.shots img, .cmp .ph img'); if (!im) return;
     const box = im.closest('.shots') || im.parentNode; set = [...box.querySelectorAll('img')].map(x => x.src); i = Math.max(0, set.indexOf(im.src));
+    from = im.closest('.shots') || document.activeElement;
     big.referrerPolicy = 'no-referrer'; lb.hidden = false; document.documentElement.style.overflow = 'hidden'; show(); lb.querySelector('.x').focus();
   });
   lb.addEventListener('click', e => { if (e.target.closest('.pv')) go(-1); else if (e.target.closest('.nx')) go(1); else close(); });
-  document.addEventListener('keydown', e => { if (lb.hidden) return; if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') go(-1); else if (e.key === 'ArrowRight') go(1); });
+  document.addEventListener('keydown', e => { if (lb.hidden) return; if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') go(-1); else if (e.key === 'ArrowRight') go(1);
+    else if (e.key === 'Tab') { const bs = [...lb.querySelectorAll('button')].filter(b => !b.hidden); const k = bs.indexOf(document.activeElement);
+      e.preventDefault(); bs[(k + (e.shiftKey ? -1 : 1) + bs.length) % bs.length].focus(); } });
   lb.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
   lb.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 50 && set.length > 1) { go(dx < 0 ? 1 : -1); e.preventDefault(); } });
 })();
