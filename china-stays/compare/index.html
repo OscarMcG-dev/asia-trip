@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Central or a bit further out?</title>
+<meta name="description" content="Beijing, Shanghai and Suzhou: our front-runner against the cheaper option a little further out.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3f4f2; --surface:#fff; --raised:#eef0ed; --fg:#14202b; --muted:#5d6872; --line:#dde1dc; --ink:#14202b;
+  --jade:#0f7a68; --jade-soft:#dcf1ec; --indigo:#3446c9; --amber:#8a5a00; --amber-soft:#fbefd6;
+  --shadow:0 1px 3px rgba(20,32,43,.06),0 10px 28px rgba(20,32,43,.09);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0a0e12; --surface:#131a21; --raised:#1a232c; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --amber:#f0b95a; --amber-soft:#2e2412;
+  --shadow:0 1px 3px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.4); color-scheme:dark}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:8px}
+.page{max-width:860px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top,0px)) 16px calc(120px + env(safe-area-inset-bottom,0px))}
+header h1{font-size:30px;font-weight:750;letter-spacing:-.02em}
+.stamp{font:500 12px var(--mono);letter-spacing:.04em;color:var(--muted);margin-top:8px}
+
+nav{position:sticky;top:0;z-index:5;margin:14px -16px 0;padding:10px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);display:flex;gap:8px}
+nav a{flex:1;text-align:center;text-decoration:none;color:var(--fg);padding:8px 6px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:14px;min-width:0}
+nav a.done{border-color:var(--jade);background:var(--jade-soft);color:var(--jade)}
+nav a.done::before{content:"✓ "}
+
+section{margin-top:26px}
+section>h2{font-size:24px;font-weight:650;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+section>h2 small{font:500 12px var(--mono);letter-spacing:.04em;color:var(--muted)}
+.cards{display:grid;gap:12px;margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:border-color .15s,opacity .15s}
+.card.picked{border-color:var(--jade);box-shadow:0 0 0 2px var(--jade),var(--shadow)}
+.cards.has-pick .card:not(.picked){opacity:.62}
+.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:16/10;background:var(--raised)}
+.shots::-webkit-scrollbar{display:none}
+.shots img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.body{padding:14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.card h3{font-size:19px;font-weight:650}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font:500 28px var(--mono);letter-spacing:-.02em}
+.save{font:500 12.5px var(--mono);color:var(--jade);background:var(--jade-soft);padding:3px 8px;border-radius:999px}
+.split{font-size:13px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:4px 9px;border-radius:999px;background:var(--raised);white-space:nowrap}
+.chips .warn{background:var(--amber-soft);color:var(--amber)}
+.acts{display:flex;gap:8px;margin-top:auto}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;flex:1;text-align:center;padding:10px 12px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:600}
+.btn:hover{background:var(--raised)}
+.btn.pick[aria-pressed="true"]{background:var(--jade);border-color:var(--jade);color:var(--bg)}
+.btn.book{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.book:hover{opacity:.9;background:var(--ink)}
+details{border-top:1px solid var(--line);margin:2px -14px -14px;padding:0 14px}
+summary{cursor:pointer;padding:11px 0;font-size:13.5px;font-weight:600;color:var(--muted);list-style:none;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--mono)}
+details[open] summary::after{content:"–"}
+dl{margin:0 0 12px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13.5px}
+dt{color:var(--muted)} dd{margin:0}
+ul{margin:0 0 12px;padding:0;list-style:none;font-size:13.5px;display:grid;gap:5px}
+li{padding-left:18px;position:relative}
+li::before{position:absolute;left:0;font-family:var(--mono)}
+li.g::before{content:"+";color:var(--jade)} li.w::before{content:"!";color:var(--amber)}
+
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.bar .in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.bar .sum{flex:1;min-width:0}
+.bar .sum b{font:500 20px var(--mono)}
+.bar .sum small{display:block;color:var(--muted);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .btn{flex:none;padding:10px 18px}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Central, or a bit further out?</h1>
+    <div class="stamp">TOTALS FOR THE THREE OF US · NZD · TRIP.COM, 6 DEC</div>
+  </header>
+  <nav id="nav"></nav>
+  <main id="main"></main>
+</div>
+<div class="bar" id="bar" hidden><div class="in">
+  <div class="sum"><b class="num" id="sumTotal"></b><small id="sumLine"></small></div>
+  <button class="btn book" id="send">Send picks</button>
+</div></div>
+
+<script>
+const IMG = s => `https://ak-d.tripcdn.com/images/${s}_R_960_660_R5_D.jpg`;
+const TRIP = (city, hotel, cin, cout, rooms) => `https://www.trip.com/hotels/detail/?cityId=${city}&hotelId=${hotel}&checkIn=${cin}&checkOut=${cout}&adult=3&children=0&crn=${rooms}&curr=NZD&locale=en-XX`;
+
+const CITIES = [
+ { id:'beijing', name:'Beijing', dates:'23–27 Dec', nights:4, stays:[
+  { id:'bj-guanyue', tag:'Front-runner', name:'Guanyue, Xizhimen', total:666, couple:333, casper:333,
+    chips:['Two rooms','45 m²','6 min to metro'],
+    url:TRIP(1,123066351,'2026-12-23','2026-12-27',2),
+    shots:['1mc5812000u19qhs815E5','1mc3n12000u19znsj5CC7','1mc2v12000tvs2st67058','1mc4e12000qjoq9t2499E','1mc1812000khf94d9244D'],
+    facts:[['Select','2 × Business Room River-View'],['Beds','Queen in each'],['Rated','9.5 · 4,211 reviews'],['Metro','Xizhimen · Lines 2, 4, 13'],['Old city','20–30 min'],['Beijing South','~25 min, Line 4 direct'],['Free cancel','until 18:00, 23 Dec']],
+    good:['Big rooms with windows','Service rated 9.7'], watch:['Haidian side, not the old city','Windowless pair is $626'] },
+  { id:'bj-hiinn', tag:'Further out', name:'Hi Inn, Puhuangyu', total:545, couple:273, casper:272,
+    chips:['Two rooms','16 m²','10 min to metro'],
+    url:TRIP(1,53815812,'2026-12-23','2026-12-27',2),
+    shots:['02001120008ctenk22748','0202x120008ctew214630','0203b120008cthiab9F40','02042120008cthk2t9F39','02059120008cthk5a78AF'],
+    facts:[['Select','2 × Stress-Relief Double Bed Room'],['Beds','Queen in each'],['Rated','9.5 · 575 reviews'],['Metro','Puhuangyu · Lines 5, 14'],['Dongsi','~22 min, no change'],['Beijing South','~25 min, Line 14'],['Free cancel','until 18:00, 22 Dec']],
+    good:['One stop from Temple of Heaven','Windows, 24-hour desk'], watch:['Small rooms, inside a residential compound','A few reviews mention ground-floor damp','The $447 headline room has no window'] } ]},
+ { id:'shanghai', name:'Shanghai', dates:'27–30 Dec', nights:3, stays:[
+  { id:'sh-yitel', tag:'Front-runner', name:'Yitel, Railway Station', total:488, couple:244, casper:244,
+    chips:['Two rooms','15–18 m²','8 min to metro'],
+    url:TRIP(2,48533183,'2026-12-27','2026-12-30',2),
+    shots:['20091900000173epuFA2F','20041900000170007C407','20061900000171nxrB822','20091900000173e3u7677','200g1900000171owt2992'],
+    facts:[['Select','2 × Business Queen Room (prepay rate)'],['Beds','Queen in each'],['Rated','9.2 · 4,677 reviews'],['Metro','Shanghai Railway Station · Lines 1, 3, 4'],['People’s Square','~15 min, Line 1'],['From Hongqiao','~45 min'],['Free cancel','until 23:59, 26 Dec']],
+    good:['Walk to the Suzhou train','Laundry room, 24-hour desk'], watch:['Busy station area','Pay-at-hotel rate is $605'] },
+  { id:'sh-daning', tag:'Further out', name:'Homeinn Selected, Daning', total:460, couple:230, casper:230,
+    chips:['Two rooms','25 m²','11 min to metro'],
+    url:TRIP(2,428135,'2026-12-27','2026-12-30',2),
+    shots:['0586412000smncn1v7814','02031120008awzmhy667A','1mc4z12000cm9yvz69CA9','1mc3r12000cm6kha7335E','0203v120008awzlub8171'],
+    facts:[['Select','2 × Business Queen Room'],['Beds','Double in each'],['Rated','9.5 · 3,236 reviews'],['Metro','North Xizang Road · Line 8'],['People’s Square','~20 min, no change'],['From Hongqiao','50+ min'],['Free cancel','until 18:00, 27 Dec']],
+    good:['Bigger rooms, higher rating','Mall next door'], watch:['Long ride to and from Hongqiao','Residential area north of the centre'] } ]},
+ { id:'suzhou', name:'Suzhou', dates:'30 Dec – 2 Jan', nights:3, stays:[
+  { id:'sz-whisper', tag:'Front-runner', name:'Whisper Terrace', total:375, couple:250, casper:125,
+    chips:['Flat · 2 bed, 2 bath','40–45 m²','Old town'],
+    url:TRIP(14,129257944,'2026-12-30','2027-01-02',1),
+    shots:['1mc2u12000rsczzwg0129','1mc2h12000rsd3pml2091','1mc5312000lalmuho5F2D','0201w12000lakqh6tD735','1mc4512000rsd42kgB1D0'],
+    facts:[['Select','Lin Yin Two-Bedroom Two-Bathroom Family Suite'],['Beds','Queen + single'],['Rated','9.5 · 349 reviews'],['Metro','Shantang Jie · Line 2, 11 min walk'],['Station','8 min taxi'],['Left','1 unit'],['Free cancel','until 12:00, 30 Dec']],
+    good:['Courtyard house with a terrace','Washer-dryer, quick host'], watch:['Single bed for Casper','Self check-in, no desk','Can be chilly'] },
+  { id:'sz-galory', tag:'Further out', name:'GALORY, Jiale Li', total:301, couple:151, casper:150,
+    chips:['Two rooms','15–20 m²','10 min to metro'],
+    url:TRIP(14,124751200,'2026-12-30','2027-01-02',2),
+    shots:['1mc1d12000pptnj1rEAA5','1mc2b12000qgomt25A8C7','1mc5w12000hbc0x4761A1','1mc3j12000ppuiyzm1385'],
+    warn:'Window not confirmed',
+    facts:[['Select','2 × Pingjiang Cozy Family Double Bed Room'],['Beds','Queen in each'],['Rated','9.4 · 438 reviews'],['Metro','Sanyuanfang · Line 4'],['Guanqian St','~25 min, metro or on foot'],['Free cancel','until 14:00, 30 Dec']],
+    good:['Queen bed each','Beside Suzhou Park, old-town south'], watch:['Listing says courtyard view, not “window”','Tight for luggage'] },
+  { id:'sz-hongfeng', tag:'Further out', name:'Hongfeng Apartment', total:275, couple:183, casper:92,
+    chips:['Flat · 2 bed, 1 bath','72–78 m²','Industrial Park'],
+    url:TRIP(14,119330789,'2026-12-30','2027-01-02',1),
+    shots:['1mc4u12000hm77466DD02','1mc3q12000hm8mc7s11B8','1mc6612000dzeaskb3A49','0201512000dthfo7l9DDC'],
+    facts:[['Select','Deluxe 2-bedroom And 1-living Room Suite'],['Beds','King + single'],['Rated','9.5 · 911 reviews'],['Metro','Suzhou Industrial Park station, 6 min walk'],['Left','1 unit'],['Free cancel','until 14:00, 30 Dec']],
+    good:['Biggest by far, with a living room','Floor 18, city view'], watch:['One bathroom between three','Outside the old town','Single bed for Casper'] } ]}
+];
+
+const $ = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const money = n => '$' + n.toLocaleString('en-NZ');
+const KEY = 'cs.compare.picks';
+let picks = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } })();
+const fromUrl = new URLSearchParams(location.search).get('p');
+if (fromUrl) fromUrl.split(',').forEach(id => { const c = CITIES.find(c => c.stays.some(s => s.id === id)); if (c) picks[c.id] = id; });
+
+const main = document.getElementById('main'), nav = document.getElementById('nav');
+for (const c of CITIES) {
+  const a = $('a', '', c.name); a.href = '#' + c.id; a.dataset.city = c.id; nav.append(a);
+  const sec = $('section'); sec.id = c.id;
+  sec.append($('h2', '', `${c.name} <small>${c.dates.toUpperCase()} · ${c.nights} NIGHTS</small>`));
+  const grid = $('div', 'cards'); grid.dataset.city = c.id;
+  const base = c.stays[0].total;
+  for (const s of c.stays) {
+    const card = $('article', 'card'); card.dataset.id = s.id;
+    const shots = $('div', 'shots');
+    s.shots.forEach((k, i) => { const im = new Image(); im.src = IMG(k); im.alt = i ? '' : s.name; im.loading = i ? 'lazy' : 'eager'; im.referrerPolicy = 'no-referrer'; im.onerror = () => im.remove(); shots.append(im); });
+    const body = $('div', 'body');
+    body.append($('div', 'tag', s.tag), $('h3', '', s.name));
+    const diff = base - s.total;
+    body.append($('div', 'price', `<b>${money(s.total)}</b>${diff > 0 ? `<span class="save">${money(diff)} less</span>` : ''}`));
+    body.append($('div', 'split', `Casper ${money(s.casper)} · Oscar &amp; Ina ${money(s.couple)}`));
+    body.append($('div', 'chips', s.chips.map(x => `<span>${x}</span>`).join('') + (s.warn ? `<span class="warn">${s.warn}</span>` : '')));
+    const acts = $('div', 'acts');
+    const pick = $('button', 'btn pick', 'Pick'); pick.type = 'button'; pick.onclick = () => { picks[c.id] = picks[c.id] === s.id ? undefined : s.id; save(); };
+    const book = $('a', 'btn book', 'Book'); book.href = s.url; book.target = '_blank'; book.rel = 'noopener';
+    acts.append(pick, book); body.append(acts);
+    const d = $('details');
+    d.append($('summary', '', 'Details'));
+    d.append($('dl', '', s.facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')));
+    d.append($('ul', '', s.good.map(x => `<li class="g">${x}</li>`).join('') + s.watch.map(x => `<li class="w">${x}</li>`).join('')));
+    body.append(d);
+    card.append(shots, body); grid.append(card);
+  }
+  sec.append(grid); main.append(sec);
+}
+
+function save() { try { localStorage.setItem(KEY, JSON.stringify(picks)); } catch {} render(); }
+function chosen() { return CITIES.map(c => [c, c.stays.find(s => s.id === picks[c.id])]).filter(x => x[1]); }
+function render() {
+  for (const c of CITIES) {
+    const grid = document.querySelector(`.cards[data-city="${c.id}"]`), id = picks[c.id];
+    grid.classList.toggle('has-pick', !!id);
+    grid.querySelectorAll('.card').forEach(el => { const on = el.dataset.id === id; el.classList.toggle('picked', on);
+      const b = el.querySelector('.pick'); b.setAttribute('aria-pressed', on); b.textContent = on ? 'Picked ✓' : 'Pick'; });
+    nav.querySelector(`[data-city="${c.id}"]`).classList.toggle('done', !!id);
+  }
+  const ch = chosen(), bar = document.getElementById('bar');
+  bar.hidden = !ch.length;
+  if (!ch.length) return;
+  const sum = k => ch.reduce((t, [, s]) => t + s[k], 0);
+  document.getElementById('sumTotal').textContent = money(sum('total'));
+  document.getElementById('sumLine').textContent = `${ch.length} of ${CITIES.length} picked · Casper ${money(sum('casper'))} · Oscar & Ina ${money(sum('couple'))}`;
+}
+document.getElementById('send').onclick = async () => {
+  const ch = chosen();
+  const url = location.origin + location.pathname + '?p=' + ch.map(([, s]) => s.id).join(',');
+  const text = 'My picks:\n' + ch.map(([c, s]) => `${c.name}: ${s.name} (${money(s.total)})`).join('\n');
+  const btn = document.getElementById('send');
+  try { if (navigator.share) { await navigator.share({ text, url }); return; } } catch (e) { if (e.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(text + '\n' + url); btn.textContent = 'Copied'; setTimeout(() => btn.textContent = 'Send picks', 1600); } catch {}
+};
+render();
+</script>
+</body>
+</html>
