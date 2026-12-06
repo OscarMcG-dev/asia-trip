@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Central or a bit further out?</title>
+<title>China Options</title>
 <meta name="description" content="Beijing, Shanghai and Suzhou: our front-runner against the cheaper option a little further out.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="../../icon.svg">
@@ -104,6 +104,21 @@ details[open] summary::after{content:"–"}
 .panel.move .rows dt{color:var(--move)}
 .rows dd{margin:0;font-weight:600}
 
+.who{display:flex;gap:6px;margin-top:12px}
+.who button{all:unset;box-sizing:border-box;cursor:pointer;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:13.5px;font-weight:600;color:var(--muted)}
+.who button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.who.ask button{border-color:var(--amber);color:var(--fg)}
+.thoughts{display:grid;gap:6px}
+.thoughts:empty{display:none}
+.say{display:grid;grid-template-columns:24px minmax(0,1fr);gap:9px;align-items:start;background:var(--raised);border-radius:12px;padding:9px 11px;font-size:13.5px;line-height:1.35}
+.say .av{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);font:600 12px var(--body)}
+.say .hd{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12.5px;font-weight:600}
+.say .pk{font:500 11px var(--mono);color:var(--jade);background:var(--jade-soft);padding:2px 7px;border-radius:999px}
+.say p{margin:2px 0 0;overflow-wrap:anywhere;white-space:pre-wrap}
+.say.mine{background:var(--surface);border:1px solid var(--line);cursor:text}
+.add{all:unset;box-sizing:border-box;cursor:pointer;width:100%;text-align:center;padding:8px;border-radius:12px;border:1px dashed var(--line);font-size:13px;font-weight:600;color:var(--muted)}
+.add:hover{background:var(--raised)}
+.thoughts textarea{box-sizing:border-box;width:100%;min-height:74px;resize:vertical;border-radius:12px;border:1px solid var(--indigo);background:var(--surface);color:var(--fg);font:15px/1.4 var(--body);padding:9px 11px}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:6;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
 .bar .in{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:12px}
 .bar .sum{flex:1;min-width:0}
@@ -115,15 +130,16 @@ details[open] summary::after{content:"–"}
 <body>
 <div class="page">
   <header>
-    <h1>Central, or a bit further out?</h1>
+    <h1>China Options</h1>
     <div class="stamp">TOTALS FOR THE THREE OF US · NZD · TRIP.COM, 6 DEC</div>
+    <div class="who" id="who" role="group" aria-label="Who is viewing"></div>
   </header>
   <nav id="nav"></nav>
   <main id="main"></main>
 </div>
 <div class="bar" id="bar" hidden><div class="in">
   <div class="sum"><b class="num" id="sumTotal"></b><small id="sumLine"></small></div>
-  <button class="btn book" id="send">Send picks</button>
+  <button class="btn book" id="send">Share</button>
 </div></div>
 
 <script>
@@ -184,12 +200,29 @@ const CITIES = [
 
 const $ = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
 const money = n => '$' + n.toLocaleString('en-NZ');
-const KEY = 'cs.compare.picks';
-let picks = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } })();
-const fromUrl = new URLSearchParams(location.search).get('p');
-if (fromUrl) fromUrl.split(',').forEach(id => { const c = CITIES.find(c => c.stays.some(s => s.id === id)); if (c) picks[c.id] = id; });
+const LS = { get(k, d) { try { const v = localStorage.getItem('cs.compare.' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+             set(k, v) { try { localStorage.setItem('cs.compare.' + k, JSON.stringify(v)); } catch {} } };
+const PEOPLE = ['Oscar', 'Ina', 'Casper'];
+const STAY_IDS = new Set(CITIES.flatMap(c => c.stays.map(s => s.id)));
+let me = LS.get('me', null), picks = LS.get('picks', {}), notes = LS.get('notes', {}), inbox = LS.get('inbox', {});
+if (!PEOPLE.includes(me)) me = null;
+let editing = null;
+const enc = o => btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const dec = t => { try { return JSON.parse(decodeURIComponent(escape(atob(t.replace(/-/g, '+').replace(/_/g, '/'))))); } catch { return null; } };
 
-const main = document.getElementById('main'), nav = document.getElementById('nav');
+(() => { // someone else's link: keep their picks and thoughts beside ours
+  const q = new URLSearchParams(location.search), d = q.get('d') && dec(q.get('d'));
+  if (d && PEOPLE.includes(d.w)) {
+    const p = (Array.isArray(d.p) ? d.p : []).filter(id => STAY_IDS.has(id)), n = {};
+    for (const [k, v] of Object.entries(d.n || {})) if (STAY_IDS.has(k) && typeof v === 'string' && v.trim()) n[k] = v.slice(0, 500);
+    inbox[d.w] = { p, n }; LS.set('inbox', inbox);
+  }
+  if (location.search) history.replaceState(null, '', location.pathname + location.hash);
+})();
+
+const main = document.getElementById('main'), nav = document.getElementById('nav'), who = document.getElementById('who');
+for (const name of PEOPLE) { const b = $('button', '', name); b.type = 'button'; b.onclick = () => { me = name; LS.set('me', me); who.classList.remove('ask'); render(); }; who.append(b); }
+
 for (const c of CITIES) {
   const a = $('a', '', c.name); a.href = '#' + c.id; a.dataset.city = c.id; nav.append(a);
   const sec = $('section'); sec.id = c.id;
@@ -210,9 +243,10 @@ for (const c of CITIES) {
     body.append($('dl', 'split', `<div><dt>Casper</dt><dd>${money(s.casper)}</dd></div><div><dt>Oscar &amp; Ina</dt><dd>${money(s.couple)}</dd></div>`));
     body.append($('dl', 'spec', s.spec.map((v, i) => `<div><dt>${SPEC[i]}</dt><dd>${v}</dd></div>`).join('')));
     const acts = $('div', 'acts');
-    const pick = $('button', 'btn pick', 'Pick'); pick.type = 'button'; pick.onclick = () => { picks[c.id] = picks[c.id] === s.id ? undefined : s.id; save(); };
+    const pick = $('button', 'btn pick', 'Pick'); pick.type = 'button'; pick.onclick = () => { if (picks[c.id] === s.id) delete picks[c.id]; else picks[c.id] = s.id; LS.set('picks', picks); render(); };
     const book = $('a', 'btn book', 'Book'); book.href = s.url; book.target = '_blank'; book.rel = 'noopener';
     acts.append(pick, book); body.append(acts);
+    const th = $('div', 'thoughts'); th.dataset.id = s.id; body.append(th);
     const d = $('details');
     d.append($('summary', '', 'Details'));
     const get = k => (s.facts.find(f => f[0] === k) || [])[1];
@@ -231,9 +265,49 @@ for (const c of CITIES) {
   sec.append(grid); main.append(sec);
 }
 
-function save() { try { localStorage.setItem(KEY, JSON.stringify(picks)); } catch {} render(); }
+function say(name, picked, text, mine) { // a thought tile; text set with textContent (it can come from a link)
+  const el = $('div', 'say' + (mine ? ' mine' : ''));
+  const av = $('span', 'av'); av.textContent = name ? name[0] : '·';
+  const box = $('div'), hd = $('div', 'hd'); hd.append(document.createTextNode(name || 'You'));
+  if (picked) hd.append($('span', 'pk', 'Picked'));
+  box.append(hd);
+  if (text) { const pp = $('p'); pp.textContent = text; box.append(pp); }
+  el.append(av, box); return el;
+}
+function renderThoughts(th) {
+  const id = th.dataset.id; th.textContent = '';
+  for (const name of PEOPLE) { if (name === me || !inbox[name]) continue;
+    const picked = inbox[name].p.includes(id), text = inbox[name].n[id];
+    if (picked || text) th.append(say(name, picked, text)); }
+  if (editing === id) {
+    const ta = $('textarea'); ta.maxLength = 500; ta.value = notes[id] || ''; ta.setAttribute('aria-label', 'Your thought');
+    ta.oninput = () => { if (ta.value.trim()) notes[id] = ta.value; else delete notes[id]; LS.set('notes', notes); renderBar(); };
+    ta.onblur = () => { editing = null; renderThoughts(th); };
+    th.append(ta); ta.focus();
+  } else if (notes[id]) {
+    const mine = say(me, false, notes[id], true); mine.tabIndex = 0; mine.setAttribute('role', 'button');
+    mine.onclick = () => { editing = id; renderThoughts(th); };
+    mine.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mine.onclick(); } };
+    th.append(mine);
+  } else {
+    const add = $('button', 'add', 'Add a thought'); add.type = 'button'; add.onclick = () => { editing = id; renderThoughts(th); };
+    th.append(add);
+  }
+}
 function chosen() { return CITIES.map(c => [c, c.stays.find(s => s.id === picks[c.id])]).filter(x => x[1]); }
+function renderBar() {
+  const ch = chosen(), n = Object.keys(notes).length, bar = document.getElementById('bar');
+  bar.hidden = !ch.length && !n;
+  if (bar.hidden) return;
+  const sum = k => ch.reduce((t, [, s]) => t + s[k], 0);
+  document.getElementById('sumTotal').textContent = ch.length ? money(sum('total')) : `${n} thought${n > 1 ? 's' : ''}`;
+  const parts = [];
+  if (ch.length) parts.push(`${ch.length} of ${CITIES.length} picked`, `Casper ${money(sum('casper'))}`, `Oscar & Ina ${money(sum('couple'))}`);
+  if (ch.length && n) parts.splice(1, 0, `${n} thought${n > 1 ? 's' : ''}`);
+  document.getElementById('sumLine').textContent = parts.join(' · ');
+}
 function render() {
+  who.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.textContent === me));
   for (const c of CITIES) {
     const grid = document.querySelector(`.cards[data-city="${c.id}"]`), id = picks[c.id];
     grid.classList.toggle('has-pick', !!id);
@@ -241,20 +315,19 @@ function render() {
       const b = el.querySelector('.pick'); b.setAttribute('aria-pressed', on); b.textContent = on ? 'Picked ✓' : 'Pick'; });
     nav.querySelector(`[data-city="${c.id}"]`).classList.toggle('done', !!id);
   }
-  const ch = chosen(), bar = document.getElementById('bar');
-  bar.hidden = !ch.length;
-  if (!ch.length) return;
-  const sum = k => ch.reduce((t, [, s]) => t + s[k], 0);
-  document.getElementById('sumTotal').textContent = money(sum('total'));
-  document.getElementById('sumLine').textContent = `${ch.length} of ${CITIES.length} picked · Casper ${money(sum('casper'))} · Oscar & Ina ${money(sum('couple'))}`;
+  document.querySelectorAll('.thoughts').forEach(renderThoughts);
+  renderBar();
 }
 document.getElementById('send').onclick = async () => {
-  const ch = chosen();
-  const url = location.origin + location.pathname + '?p=' + ch.map(([, s]) => s.id).join(',');
-  const text = 'My picks:\n' + ch.map(([c, s]) => `${c.name}: ${s.name} (${money(s.total)})`).join('\n');
-  const btn = document.getElementById('send');
+  if (!me) { who.classList.add('ask'); who.scrollIntoView({ block: 'center' }); return; }
+  const ch = chosen(), name = id => CITIES.flatMap(c => c.stays).find(s => s.id === id).name;
+  const url = location.origin + location.pathname + '?d=' + enc({ w: me, p: ch.map(([, s]) => s.id), n: notes });
+  const lines = [`${me} on China Options`];
+  ch.forEach(([c, s]) => lines.push(`${c.name}: ${s.name} (${money(s.total)})`));
+  Object.entries(notes).forEach(([id, t]) => lines.push(`${name(id)}: “${t}”`));
+  const text = lines.join('\n'), btn = document.getElementById('send');
   try { if (navigator.share) { await navigator.share({ text, url }); return; } } catch (e) { if (e.name === 'AbortError') return; }
-  try { await navigator.clipboard.writeText(text + '\n' + url); btn.textContent = 'Copied'; setTimeout(() => btn.textContent = 'Send picks', 1600); } catch {}
+  try { await navigator.clipboard.writeText(text + '\n' + url); btn.textContent = 'Copied'; setTimeout(() => btn.textContent = 'Share', 1600); } catch {}
 };
 render();
 </script>
