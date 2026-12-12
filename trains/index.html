@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<title>China train bookings</title>
+<meta name="description" content="Our four China train legs, 27 Dec – 2 Jan: when each goes on sale, which train, and how to book it.">
+<meta property="og:title" content="China train bookings 火车票">
+<meta property="og:description" content="Four legs, 27 Dec – 2 Jan: when each goes on sale and how to book it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f5f6f4; --surface:#ffffff; --raised:#eef0ed; --fg:#14202b; --muted:#5d6872; --line:#dde1dc; --ink:#14202b;
+  --jade:#0f7a68; --jade-soft:#dcf1ec; --indigo:#3446c9; --indigo-soft:#e3e7fb;
+  --cinnabar:#c23a22; --cinnabar-soft:#f8e3de; --amber:#8a5a00; --amber-soft:#fbefd6;
+  --plum:#7b3fa0; --plum-soft:#f1e6f8; --rail:#c8102e;
+  --shadow:0 1px 2px rgba(20,32,43,.06),0 8px 24px rgba(20,32,43,.08);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0c1116; --surface:#131a21; --raised:#18212a; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412;
+  --plum:#d7a3f5; --plum-soft:#2c1d38; --rail:#ff6b7f;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35); color-scheme:dark}}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);
+  padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+button,input{font:inherit;color:inherit}
+a{color:var(--indigo);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.12;text-wrap:balance}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:880px;margin:0 auto;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
+
+/* header */
+.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.top .wrap{padding-block:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.top h1{font-size:30px;font-weight:750;letter-spacing:-.015em}
+.top h1 span{color:var(--rail)}
+.top .sub{color:var(--muted);font-size:14px;margin-top:3px}
+.top .tools{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:2px}
+.seg button{all:unset;cursor:pointer;padding:5px 12px;border-radius:999px;font-size:13.5px;color:var(--muted);white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--indigo)}
+.seg.sm button{padding:3px 10px;font-size:12.5px}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:600;background:var(--surface);white-space:nowrap;text-align:center}
+.btn:hover{background:var(--raised)}
+.btn:focus-visible{outline:2px solid var(--indigo)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.primary:hover{opacity:.9}
+.btn.rail{background:var(--rail);border-color:var(--rail);color:#fff}
+.btn.sm{padding:4px 10px;font-size:12.5px}
+
+/* hero */
+.hero{margin-top:16px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:3px;align-content:start;min-width:0}
+.tile .k{font-size:11px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+.tile .v{font-family:var(--display);font-size:19px;font-weight:650;line-height:1.2}
+.tile .s{font-size:13px;color:var(--muted)}
+.tile.next{background:var(--amber-soft);border-color:transparent}
+.tile.next .k{color:var(--amber)}
+.tile.next.open{background:var(--jade-soft)} .tile.next.open .k{color:var(--jade)}
+.tile.next .cd{font-family:var(--mono);font-size:22px;font-weight:500;margin-top:2px}
+.tile.next .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tile.prog .k{color:var(--jade)} .tile.cost .k{color:var(--indigo)}
+.dots{display:flex;gap:5px;margin-top:4px}
+.dots i{width:22px;height:6px;border-radius:3px;background:var(--line)}
+.dots i.on{background:var(--jade)}
+
+/* legs */
+.legs{display:grid;gap:16px;margin:20px 0 10px}
+.leg{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.leg.done{border-color:color-mix(in srgb,var(--jade) 50%,var(--line))}
+.lhead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:14px 16px 0}
+.lhead .n{font:600 12px var(--mono);color:var(--bg);background:var(--ink);border-radius:6px;padding:2px 7px}
+.lhead .date{font-family:var(--display);font-weight:650;font-size:16px}
+.pill{font-size:12px;font-weight:650;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.pill.wait{background:var(--amber-soft);color:var(--amber)}
+.pill.now{background:var(--jade-soft);color:var(--jade)}
+.pill.booked{background:var(--jade);color:#fff}
+.bookbox{margin-left:auto;display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:650;cursor:pointer;padding:5px 12px 5px 9px;border-radius:999px;border:1.5px solid var(--line)}
+.bookbox input{width:18px;height:18px;margin:0;accent-color:var(--jade);cursor:pointer}
+.bookbox:has(input:checked){background:var(--jade);color:#fff;border-color:var(--jade)}
+.route{padding:12px 16px 4px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:4px 14px;align-items:end}
+.stn{min-width:0}
+.stn .t{font-family:var(--mono);font-size:26px;line-height:1;letter-spacing:-.02em}
+.stn .nm{font-weight:650;margin-top:5px;line-height:1.25}
+.stn .zh{font-size:13px;color:var(--muted)}
+.stn.r{text-align:right}
+.mid{display:grid;justify-items:center;gap:3px;padding-bottom:16px;min-width:90px}
+.mid .tn{font:600 13px var(--mono);color:#fff;background:var(--rail);padding:2px 8px;border-radius:5px}
+.mid .dur{font-size:12px;color:var(--muted)}
+.mid .line{width:100%;height:2px;background:var(--rail);position:relative}
+.mid .line::before,.mid .line::after{content:"";position:absolute;top:-3px;width:8px;height:8px;border-radius:50%;background:var(--rail)}
+.mid .line::before{left:0} .mid .line::after{right:0}
+
+/* fact cells */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:10px 16px 0}
+.fact{border-radius:12px;padding:9px 11px;display:grid;gap:1px;min-width:0}
+.fact .k{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.fact .v{font-weight:650;font-size:14.5px;line-height:1.25}
+.fact .s{font-size:12.5px;opacity:.85}
+.f-sale{background:var(--amber-soft)} .f-sale .k{color:var(--amber)}
+.f-who{background:var(--indigo-soft)} .f-who .k{color:var(--indigo)}
+.f-cost{background:var(--plum-soft)} .f-cost .k{color:var(--plum)}
+.f-seat{background:var(--jade-soft)} .f-seat .k{color:var(--jade)}
+.f-seat.bad{background:var(--cinnabar-soft)} .f-seat.bad .k{color:var(--cinnabar)}
+.alert{margin:10px 16px 0;padding:10px 12px;border-radius:12px;background:var(--cinnabar-soft);display:grid;gap:2px}
+.alert .k{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cinnabar)}
+.alert .v{font-size:14px;font-weight:600}
+.why{margin:10px 16px 0;padding:10px 12px;border-radius:12px;background:var(--raised);display:grid;gap:2px}
+.why .k{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.why .v{font-size:14px}
+
+/* book it */
+.book{margin:12px 16px 0;border:1.5px solid color-mix(in srgb,var(--rail) 35%,var(--line));border-radius:14px;overflow:hidden}
+.book .bh{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;background:color-mix(in srgb,var(--rail) 8%,var(--surface))}
+.book .bh .k{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rail)}
+.book .bh .acts{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line)}
+.step{background:var(--surface);padding:10px 12px;display:grid;gap:6px;align-content:start;min-width:0}
+.step .sk{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.step .sk b{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--rail);color:#fff;font-size:11px;letter-spacing:0}
+.cp{display:flex;align-items:center;gap:8px;justify-content:space-between;min-width:0}
+.cp .lv{min-width:0}
+.cp .l{font-size:11.5px;color:var(--muted);display:block}
+.cp .x{font-weight:650;font-size:15px}
+.cp .x[lang="zh"]{font-size:17px}
+.copy{all:unset;cursor:pointer;font-size:11.5px;font-weight:650;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);flex:none}
+.copy:hover{background:var(--raised)} .copy.ok{background:var(--jade);border-color:var(--jade);color:#fff}
+
+/* disclosures */
+details.more{border-top:1px solid var(--line);margin-top:14px}
+details.more+details.more{margin-top:0}
+details.more>summary{cursor:pointer;list-style:none;padding:12px 16px;display:flex;align-items:center;gap:10px;font-weight:650;font-size:14px}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:"";margin-left:auto;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+details.more[open]>summary::after{transform:rotate(-135deg)}
+details.more>summary .hint{font-weight:400;font-size:12.5px;color:var(--muted);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mbody{padding:0 16px 16px;display:grid;gap:10px;font-size:14px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:650;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap;background:var(--raised)}
+td{padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tbody tr{cursor:pointer}
+tbody tr:hover td{background:var(--raised)}
+tbody tr[aria-selected="true"] td{background:var(--indigo-soft)}
+td.r,th.r{text-align:right}
+td input[type=radio]{margin:0;accent-color:var(--ink)}
+.tn-s{font:600 12px var(--mono);color:var(--rail)}
+.tnote{font-size:12px;color:var(--muted)}
+.sb{font-size:11.5px;font-weight:650;padding:2px 7px;border-radius:999px}
+.sb.ok{background:var(--jade-soft);color:var(--jade)} .sb.low{background:var(--amber-soft);color:var(--amber)} .sb.out{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.tip{background:var(--raised);border-radius:12px;padding:9px 11px;display:grid;gap:2px}
+.tip .k{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--indigo)}
+.tip .v{font-size:13.5px}
+.refrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.refrow input{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:7px 10px;font-family:var(--mono);font-size:14px;width:200px;max-width:100%}
+
+/* guide */
+.guide{display:grid;gap:10px;margin:26px 0}
+.guide h2{font-size:22px;font-weight:700}
+.guide details{background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.guide details>summary{cursor:pointer;list-style:none;padding:13px 16px;font-weight:650;display:flex;align-items:center;gap:10px}
+.guide details>summary::-webkit-details-marker{display:none}
+.guide details>summary::after{content:"";margin-left:auto;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .15s}
+.guide details[open]>summary::after{transform:rotate(-135deg)}
+.guide .gbody{padding:0 16px 16px}
+.fine{font-size:12.5px;color:var(--muted);margin:10px 0 40px;max-width:80ch}
+
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:var(--shadow);z-index:9;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+
+@media (max-width:700px){
+  .top h1{font-size:25px}
+  .top .tools{margin-left:0;width:100%}
+  .top .tools .btn{flex:1}
+  .hero{grid-template-columns:1fr 1fr}
+  .hero .next{grid-column:1/-1}
+  .facts{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .stn .t{font-size:22px}
+  .route{gap:4px 8px}
+  .mid{min-width:64px}
+  .book .bh .acts{margin-left:0;width:100%}
+  .book .bh .acts .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div><h1>Train bookings <span lang="zh">火车票</span></h1>
+      <div class="sub">China, 27 Dec – 2 Jan · Oscar and Ina, with Casper on the first three</div></div>
+    <div class="tools">
+      <div class="seg" id="party" aria-label="Show costs for"><button data-v="two">Us two</button><button data-v="three">All three</button></div>
+      <button class="btn primary" id="share">Share with ticks ↗</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="hero" aria-label="Summary"></section>
+  <section class="legs" id="legs" aria-label="Train legs in order"></section>
+
+  <section class="guide" aria-labelledby="g-h">
+    <h2 id="g-h">Before and on the day</h2>
+    <details><summary>Set up the 12306 app once</summary><div class="gbody"><div class="tips">
+      <div class="tip"><span class="k">App</span><span class="v">Install <b>12306</b> (China Railway's official app, has English), or use Trip.com's Trains tab.</span></div>
+      <div class="tip"><span class="k">Account</span><span class="v">Register with your passport. The passport check is usually quick but can take a day.</span></div>
+      <div class="tip"><span class="k">Passengers</span><span class="v">Add the other travellers with names exactly as printed on their passports.</span></div>
+      <div class="tip"><span class="k">Payment</span><span class="v">Link a Visa or Mastercard. 12306 charges no booking fee; Trip.com may add one at checkout.</span></div>
+    </div></div></details>
+    <details><summary>When tickets go on sale</summary><div class="gbody"><div class="tips">
+      <div class="tip"><span class="k">Rule</span><span class="v">Tickets go on sale 15 days ahead, counting the travel day, at a set time for each departure station.</span></div>
+      <div class="tip"><span class="k">Time zone</span><span class="v">China is 5 hours behind New Zealand in December. Every time on this page is shown in NZ time too.</span></div>
+      <div class="tip"><span class="k">Trip.com</span><span class="v">Can take a booking before sales open and submit it the moment they do. Useful if you can't be online at that time.</span></div>
+      <div class="tip"><span class="k">Reminders</span><span class="v">Each leg has an <b>Add reminder</b> button that puts the opening time in your calendar.</span></div>
+    </div></div></details>
+    <details><summary>On the day</summary><div class="gbody"><div class="tips">
+      <div class="tip"><span class="k">Ticket</span><span class="v">Your <b>passport is your ticket</b>. Keep it out for the entrance check, security and the gates.</span></div>
+      <div class="tip"><span class="k">Arrive early</span><span class="v">Allow 30–45 minutes for the passport check and security, more at big stations on a holiday weekend.</span></div>
+      <div class="tip"><span class="k">Gates</span><span class="v">Gates close a few minutes before departure. Your gate shows on the boards and in the app.</span></div>
+      <div class="tip"><span class="k">Seats</span><span class="v">Book everyone on one order so the app seats you side by side.</span></div>
+    </div></div></details>
+    <details><summary>Leaving China on 2 Jan</summary><div class="gbody"><div class="tips">
+      <div class="tip"><span class="k">Deadline</span><span class="v">On 240-hour visa-free transit you must be out of mainland China by midnight on 2 Jan.</span></div>
+      <div class="tip"><span class="k">Border</span><span class="v">On the Shenzhen → Hong Kong train you clear China exit and Hong Kong entry at West Kowloon station when you arrive, so the arrival time is what counts.</span></div>
+      <div class="tip"><span class="k">Proof</span><span class="v">Airlines check for an onward ticket when you fly into China on 23 Dec. This train ticket is that proof, so book it on 19 Dec.</span></div>
+    </div></div></details>
+  </section>
+
+  <p class="fine" id="fine"></p>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const FX = 3.5897; // CNY per NZD, open.er-api.com, 12 Dec 2026
+const CHECKED = '12 Dec';
+/* Station facts. zh = name to type into 12306 / Trip.com search. */
+const ST = {
+  'Beijing South':{zh:'北京南', tc:'VNP', about:'Beijing\'s main high-speed station, south of the centre. Metro Lines 4 and 14.'},
+  'Shanghai Hongqiao':{zh:'上海虹桥', tc:'AOH', about:'Shanghai\'s big rail hub on the west side, joined to the domestic airport.'},
+  'Shanghai':{zh:'上海', tc:'SHH', about:'Shanghai\'s central station, just north of downtown. Metro Lines 1, 3 and 4.'},
+  'Suzhou':{zh:'苏州', tc:'SZH', about:'Suzhou\'s main station, just north of the old town.'},
+  'Suzhou North':{zh:'苏州北', tc:'OHH', about:'A newer station about 25 minutes north of the old town by metro.'},
+  'Shenzhen Futian':{zh:'福田', tc:'NZQ', about:'Underground in central Shenzhen. Metro Line 11 from the airport, about 40 min.'},
+  'Shenzhen North':{zh:'深圳北', tc:'IOQ', about:'Shenzhen\'s big high-speed station, north of the centre. Further from the airport.'},
+  'Hong Kong West Kowloon':{zh:'香港西九龙', tc:'XJA', about:'Hong Kong\'s high-speed station, on the Kowloon waterfront. Immigration is inside.'}
+};
+const TRIP = 'https://www.trip.com/trains/china/route/';
+const LEGS = [
+  {id:'bj-sh', date:'2026-12-27', opens:'2026-12-13', release:'12:30', releaseAt:'Beijing South', who:'three', proxy:'Sun 20 Dec',
+   from:'Beijing South', to:'Shanghai Hongqiao', pick:'G7', cls:'2nd', trip:'beijing-south-to-shanghai-hongqiao',
+   why:'Mid-morning start, and it reaches Shanghai about 13:40, which the Shanghai stays are planned around. The busiest leg of the trip, on a holiday-season Sunday, so book it the moment sales open.',
+   tips:[['Getting there','Allow about an hour from central Beijing on a Sunday morning, plus 30–45 minutes for the station checks.'],
+         ['Other arrival station','Trains to "Shanghai" rather than "Shanghai Hongqiao" (G3, G5) arrive at the central station, closer to the downtown stays.'],
+         ['Food','There\'s a dining car, and a trolley comes round. Station shops sell snacks and drinks after security.']],
+   trains:[
+     {n:'G531', f:'Beijing South', d:'06:08', t:'Shanghai Hongqiao', a:'12:04', p:{'2nd':498,'1st':836,'business':1744}, s:{'2nd':'有','1st':'无','business':'3'}, note:'Slower, more stops'},
+     {n:'G1',   f:'Beijing South', d:'06:30', t:'Shanghai Hongqiao', a:'11:24', p:{'2nd':598,'1st':1005,'business':1995}, s:{'2nd':'有','1st':'有','business':'2'}, note:'Fastest'},
+     {n:'G3',   f:'Beijing South', d:'06:52', t:'Shanghai', a:'11:33', p:{'2nd':632,'1st':1044,'business':2180}, s:{'2nd':'有','1st':'有','business':'3'}},
+     {n:'G37',  f:'Beijing South', d:'07:52', t:'Shanghai Hongqiao', a:'12:35', p:{'2nd':661,'1st':1058,'business':2315}, s:{'2nd':'有','1st':'有','business':'无'}},
+     {n:'G5',   f:'Beijing South', d:'07:59', t:'Shanghai', a:'12:32', p:{'2nd':632,'1st':1044,'business':2180}, s:{'2nd':'有','1st':'有','business':'无'}},
+     {n:'G7',   f:'Beijing South', d:'09:00', t:'Shanghai Hongqiao', a:'13:37', p:{'2nd':692,'1st':1107,'business':2420}, s:{'2nd':'有','1st':'有','business':'无'}, note:'The plan'},
+     {n:'G9',   f:'Beijing South', d:'10:00', t:'Shanghai Hongqiao', a:'14:35', p:{'2nd':692,'1st':1107,'business':2420}, s:{'2nd':'有','1st':'有','business':'无'}},
+     {n:'G11',  f:'Beijing South', d:'10:03', t:'Shanghai Hongqiao', a:'14:39', p:{'2nd':661,'1st':1058,'business':2315}, s:{'2nd':'有','1st':'有','business':'无'}}]},
+  {id:'sh-sz', date:'2026-12-30', opens:'2026-12-16', release:'14:30', releaseAt:'Shanghai station (Hongqiao opens an hour earlier)', who:'three', proxy:'Wed 23 Dec',
+   from:'Shanghai', to:'Suzhou', pick:'G7088', cls:'2nd', trip:'shanghai-to-suzhou',
+   why:'A 25-minute hop with trains every few minutes, so there\'s little risk. Pick a time that suits your hotel checkout; the Suzhou stays expect you about 11:00.',
+   tips:[['Which station','Leave from whichever Shanghai station is nearer your stay: the central station or Hongqiao. Both have frequent trains.'],
+         ['Which arrival','Prefer trains to "Suzhou", next to the old town. "Suzhou North" is further out.'],
+         ['Upgrade','First class on these short trains is only about NZ$7 more each.']],
+   trains:[
+     {n:'G7088', f:'Shanghai', d:'10:05', t:'Suzhou', a:'10:30', p:{'2nd':39,'1st':63,'business':138}, s:{'2nd':'有','1st':'1','business':'无'}, note:'The plan'},
+     {n:'G7136', f:'Shanghai Hongqiao', d:'10:20', t:'Suzhou', a:'10:49', p:{'2nd':39,'1st':63}, s:{'2nd':'9','1st':'无'}},
+     {n:'G3318', f:'Shanghai Hongqiao', d:'10:20', t:'Suzhou North', a:'10:43', p:{'2nd':40,'1st':68,'business':134}, s:{'2nd':'有','1st':'有','business':'无'}},
+     {n:'D5666', f:'Shanghai Hongqiao', d:'10:25', t:'Suzhou', a:'10:54', p:{'2nd':37,'1st':60}, s:{'2nd':'无','1st':'无'}}]},
+  {id:'sz-hq', date:'2027-01-02', opens:'2026-12-19', release:'16:00', releaseAt:'Suzhou', who:'three', proxy:'Sat 26 Dec',
+   from:'Suzhou', to:'Shanghai Hongqiao', pick:'G7389', cls:'2nd', trip:'suzhou-to-shanghai-hongqiao',
+   why:'Gets all three of you to Shanghai\'s domestic airport in good time for Casper\'s 13:00 flight to Chengdu and your 13:05 flight to Shenzhen, on a New Year holiday morning.',
+   flag:'On the 12 Dec check, second class on this train was already sold out for a Saturday two weeks out. Book at 9pm NZ on 19 Dec sharp. If second is gone, take first class on the same train (about NZ$7 more each) or the backup G7507.',
+   tips:[['Station to airport','Hongqiao station is joined to Terminal 2. If your airline uses Terminal 1, add 15–20 minutes on Metro Line 10.'],
+         ['Timing','Aim to be at the airport by about 10:30.'],
+         ['Backup','G7507 leaves Suzhou North at 09:39. Suzhou North is about 25 minutes from the old town, so leave earlier.']],
+   trains:[
+     {n:'G7389', f:'Suzhou', d:'09:08', t:'Shanghai Hongqiao', a:'09:43', p:{'2nd':39,'1st':63,'business':138}, s:{'2nd':'无','1st':'有','business':'18'}, note:'The plan'},
+     {n:'D5665', f:'Suzhou', d:'09:29', t:'Shanghai Hongqiao', a:'10:09', p:{'2nd':33,'1st':54}, s:{'2nd':'无','1st':'无'}},
+     {n:'G7507', f:'Suzhou North', d:'09:39', t:'Shanghai Hongqiao', a:'10:09', p:{'2nd':37,'1st':63,'business':117}, s:{'2nd':'有','1st':'有','business':'5'}, note:'Backup'},
+     {n:'G3379', f:'Suzhou', d:'09:59', t:'Shanghai Hongqiao', a:'10:31', p:{'2nd':41,'1st':67}, s:{'2nd':'无','1st':'无'}},
+     {n:'G7147', f:'Suzhou', d:'10:24', t:'Shanghai Hongqiao', a:'10:50', p:{'2nd':46,'1st':74}, s:{'2nd':'有','1st':'有'}, note:'Cutting it fine'},
+     {n:'G7599', f:'Suzhou North', d:'10:25', t:'Shanghai Hongqiao', a:'10:48', p:{'2nd':38,'1st':65,'business':126}, s:{'2nd':'有','1st':'有','business':'7'}, note:'Cutting it fine'}]},
+  {id:'ft-wk', date:'2027-01-02', opens:'2026-12-19', release:'09:00', releaseAt:'Shenzhen stations (Futian isn\'t on 12306\'s list; Shenzhen North is 09:00)', who:'two', proxy:'Sat 26 Dec',
+   from:'Shenzhen Futian', to:'Hong Kong West Kowloon', pick:'G5813', cls:'2nd', trip:'futian-to-hong-kong-west-kowloon',
+   why:'Your way out of mainland China. Your flight lands in Shenzhen at 15:50, then it\'s about 40 minutes by metro to Futian, so a train from about 17:30 leaves room for a late flight.',
+   flag:'Book on 19 Dec: you need this ticket before you fly into China on 23 Dec, and you must reach Hong Kong by midnight on 2 Jan.',
+   tips:[['From the airport','Metro Line 11 runs from Shenzhen airport to Futian in about 40 minutes. The train station is underneath the metro station.'],
+         ['Frequency','Trains run every 10–30 minutes and take 14 minutes. If you miss yours, change it in the app.'],
+         ['Arrival','You clear China exit and Hong Kong entry inside West Kowloon station.']],
+   trains:[
+     {n:'G5813', f:'Shenzhen Futian', d:'17:45', t:'Hong Kong West Kowloon', a:'17:59', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}, note:'The plan'},
+     {n:'G5829', f:'Shenzhen Futian', d:'17:53', t:'Hong Kong West Kowloon', a:'18:07', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}},
+     {n:'G5851', f:'Shenzhen Futian', d:'18:28', t:'Hong Kong West Kowloon', a:'18:42', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}},
+     {n:'G5861', f:'Shenzhen Futian', d:'18:53', t:'Hong Kong West Kowloon', a:'19:07', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}, note:'Late-flight backup'},
+     {n:'G5831', f:'Shenzhen Futian', d:'19:20', t:'Hong Kong West Kowloon', a:'19:34', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}},
+     {n:'G381',  f:'Shenzhen North', d:'17:54', t:'Hong Kong West Kowloon', a:'18:12', p:{'2nd':75,'1st':120,'business':226}, s:{'2nd':'4','1st':'1','business':'无'}, note:'Only if you\'re near Shenzhen North'}]}
+];
+const CLS = {'2nd':'Second','1st':'First','business':'Business'};
+const CLSZH = {'2nd':'二等座','1st':'一等座','business':'商务座'};
+const WHO = {three:['All three','Oscar, Ina and Casper'], two:['Us two','Oscar and Ina']};
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = { get(k,d){ try{ const v = localStorage.getItem('tr.'+k); return v == null ? d : JSON.parse(v); }catch{ return d; } },
+                set(k,v){ try{ localStorage.setItem('tr.'+k, JSON.stringify(v)); }catch{} } };
+const nz = v => 'NZ$' + Math.round(v).toLocaleString('en-NZ');
+const DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt = iso => { const d = new Date(iso + 'T00:00:00Z'); return `${DOW[d.getUTCDay()]} ${d.getUTCDate()} ${MON[d.getUTCMonth()]}`; };
+const mins = t => { const m = String(t).match(/(\d+):(\d+)/); return m ? +m[1] * 60 + +m[2] : null; };
+const dur = (a, b) => { const x = mins(a), y = mins(b); if (x == null || y == null) return ''; const d = (y - x + 1440) % 1440; return `${Math.floor(d / 60) ? Math.floor(d / 60) + 'h ' : ''}${String(d % 60).padStart(2, '0')}m`; };
+const saleAt = L => new Date(`${L.opens}T${L.release}:00+08:00`);
+const nzWhen = d => new Intl.DateTimeFormat('en-NZ', {timeZone:'Pacific/Auckland', weekday:'short', day:'numeric', month:'short', hour:'numeric', minute:'2-digit', hour12:true})
+  .format(d).replace(/\s?([ap])m/i, (m, x) => x.toLowerCase() + 'm').replace(',', '');
+const countdown = ms => { const m = Math.max(0, Math.round(ms / 6e4)), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), mm = m % 60;
+  return d ? `${d} day${d > 1 ? 's' : ''} ${h} h` : h ? `${h} h ${mm} min` : `${mm} min`; };
+const seat = v => !v ? ['–', ''] : v === '有' ? ['Plenty', 'ok'] : v === '无' ? ['Sold out', 'out'] : /^\d+$/.test(v) ? [`${v} left`, +v < 10 ? 'low' : 'ok'] : [v, ''];
+const r12306 = (L, t) => `https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=${encodeURIComponent(ST[t.f].zh + ',' + ST[t.f].tc)}&ts=${encodeURIComponent(ST[t.t].zh + ',' + ST[t.t].tc)}&date=${L.date}&flag=N,N,Y`;
+const b64e = o => btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const b64d = s => JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/')))));
+function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2200); }
+
+/* ---------- state: this browser, plus whatever a shared link carries ---------- */
+let party = store.get('party', 'three');
+let S = store.get('legs', {}); // {legId: {pick, cls, booked, ref}}
+(function fromHash(){
+  const m = location.hash.match(/^#s=([\w-]+)/); if (!m) return;
+  try {
+    const h = b64d(m[1]); let changed = false;
+    for (const L of LEGS) { const x = h[L.id]; if (!x) continue;
+      const next = {pick:x.p || L.pick, cls:x.c || L.cls, booked:!!x.b, ref:x.r || ''};
+      if (JSON.stringify(next) !== JSON.stringify(Object.assign({pick:L.pick, cls:L.cls, booked:false, ref:''}, S[L.id] || {}))) changed = true;
+      S[L.id] = next; }
+    store.set('legs', S);
+    if (changed) setTimeout(() => toast('Ticks and choices loaded from the link'), 400);
+  } catch {}
+})();
+const st = L => Object.assign({pick:L.pick, cls:L.cls, booked:false, ref:''}, S[L.id] || {});
+function shareUrl(){
+  const o = {}; for (const L of LEGS) { const s = st(L); o[L.id] = {b:s.booked ? 1 : 0, p:s.pick, c:s.cls, ...(s.ref ? {r:s.ref} : {})}; }
+  return location.origin + location.pathname + '#s=' + b64e(o);
+}
+const save = (L, patch) => { S[L.id] = Object.assign(st(L), patch); store.set('legs', S); history.replaceState(null, '', shareUrl()); render(); };
+const heads = L => L.who === 'two' ? 2 : (party === 'three' ? 3 : 2);
+function chosen(L){
+  const s = st(L), t = L.trains.find(t => t.n === s.pick) || L.trains.find(t => t.n === L.pick);
+  const cls = t.p[s.cls] != null ? s.cls : '2nd';
+  return {t, cls, cny: t.p[cls]};
+}
+function status(L){
+  const ms = saleAt(L) - Date.now();
+  if (st(L).booked) return ['booked', 'Booked ✓'];
+  if (ms > 0) return ['wait', `On sale in ${countdown(ms)}`];
+  return ['now', 'On sale now'];
+}
+
+function ics(L){
+  const c = chosen(L), t0 = saleAt(L), z = x => x.toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  const txt = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//asia-trip//trains//EN','BEGIN:VEVENT',
+    `UID:${L.id}-${L.opens}@asia-trip`, `DTSTAMP:${z(new Date())}`,
+    `DTSTART:${z(new Date(t0 - 10 * 6e4))}`, `DTEND:${z(new Date(+t0 + 20 * 6e4))}`,
+    `SUMMARY:Book train ${c.t.n}: ${L.from} to ${L.to} (${fmt(L.date)})`,
+    `DESCRIPTION:Tickets for ${fmt(L.date)} go on sale at ${L.release} China time. ${location.origin + location.pathname}`,
+    'BEGIN:VALARM','TRIGGER:-PT30M','ACTION:DISPLAY','DESCRIPTION:Train tickets go on sale soon','END:VALARM',
+    'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([txt], {type:'text/calendar'}));
+  a.download = `book-train-${L.id}.ics`; document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+const cp = (label, val, zh) => `<div class="cp"><span class="lv"><span class="l">${esc(label)}</span><span class="x" ${zh ? 'lang="zh"' : ''}>${esc(val)}</span></span><button class="copy" data-copy="${esc(val)}">Copy</button></div>`;
+
+/* ---------- render ---------- */
+function legHtml(L, i){
+  const s = st(L), c = chosen(L), [sk, sl] = status(L), n = heads(L), t = c.t;
+  const clsOpts = Object.keys(t.p);
+  const pp = c.cny / FX, [sv, sc] = seat(t.s[c.cls]);
+  const allCls = [...new Set(L.trains.flatMap(t => Object.keys(t.p)))];
+  const sold = saleAt(L) <= Date.now();
+  return `<article class="leg ${s.booked ? 'done' : ''}" id="leg-${L.id}" aria-labelledby="h-${L.id}">
+    <div class="lhead">
+      <span class="n">${i + 1}/${LEGS.length}</span>
+      <span class="date">${fmt(L.date)}</span>
+      <span class="pill ${sk}">${esc(sl)}</span>
+      <label class="bookbox"><input type="checkbox" data-booked="${L.id}" ${s.booked ? 'checked' : ''}> Booked</label>
+    </div>
+    <h2 class="sr" id="h-${L.id}">${esc(L.from)} to ${esc(L.to)}, ${fmt(L.date)}</h2>
+    <div class="route">
+      <div class="stn"><div class="t">${esc(t.d)}</div><div class="nm">${esc(t.f)}</div><div class="zh" lang="zh">${esc(ST[t.f].zh)}</div></div>
+      <div class="mid"><span class="tn">${esc(t.n)}</span><span class="line" aria-hidden="true"></span><span class="dur">${dur(t.d, t.a)}</span></div>
+      <div class="stn r"><div class="t">${esc(t.a)}</div><div class="nm">${esc(t.t)}</div><div class="zh" lang="zh">${esc(ST[t.t].zh)}</div></div>
+    </div>
+    <div class="facts">
+      <div class="fact f-sale"><span class="k">Goes on sale</span><span class="v">${esc(nzWhen(saleAt(L)))} NZ</span><span class="s">${L.release} in China</span></div>
+      <div class="fact f-who"><span class="k">Travelling</span><span class="v">${WHO[L.who][0]}</span><span class="s">${WHO[L.who][1]}</span></div>
+      <div class="fact f-cost"><span class="k">${CLS[c.cls]} class</span><span class="v num">≈${nz(pp * n)}</span><span class="s">${n === 3 ? 'all three' : 'us two'} · ≈${nz(pp)} each</span></div>
+      <div class="fact f-seat ${sc === 'out' ? 'bad' : ''}"><span class="k">Seats, test date</span><span class="v">${esc(sv)}</span><span class="s">${esc(L.proxy)}, checked ${CHECKED}</span></div>
+    </div>
+    ${L.flag ? `<div class="alert"><span class="k">Heads up</span><span class="v">${esc(L.flag)}</span></div>` : ''}
+    <div class="why"><span class="k">Why this train</span><span class="v">${esc(L.why)}</span></div>
+    <div class="book">
+      <div class="bh"><span class="k">Book it</span>
+        <div class="acts">
+          ${!sold && !s.booked ? `<button class="btn sm" data-ics="${L.id}">Add reminder</button>` : ''}
+          <a class="btn sm" href="${r12306(L, t)}" target="_blank" rel="noopener" title="12306 website, Chinese, search filled in">12306 search ↗</a>
+          <a class="btn sm rail" href="${TRIP}${L.trip}/" target="_blank" rel="noopener" title="Trip.com, English, stations filled in">Trip.com ↗</a>
+        </div></div>
+      <div class="steps">
+        <div class="step"><span class="sk"><b>1</b>Search</span>${cp('From', ST[t.f].zh, 1)}${cp('To', ST[t.t].zh, 1)}${cp('Date', L.date)}</div>
+        <div class="step"><span class="sk"><b>2</b>Choose</span>${cp('Train', t.n)}${cp('Seat', CLSZH[c.cls] + ' ' + CLS[c.cls], 0).replace(`data-copy="${esc(CLSZH[c.cls] + ' ' + CLS[c.cls])}"`, `data-copy="${CLSZH[c.cls]}"`)}
+          ${clsOpts.length > 1 ? `<div class="seg sm" data-cls="${L.id}" aria-label="Class">${clsOpts.map(k => `<button data-v="${k}" aria-pressed="${k === c.cls}">${CLS[k]}</button>`).join('')}</div>` : ''}</div>
+        <div class="step"><span class="sk"><b>3</b>Passengers</span><div class="cp"><span class="lv"><span class="l">On one order</span><span class="x">${WHO[L.who][1]}</span></span></div>
+          <div class="cp"><span class="lv"><span class="l">Then</span><span class="x">Tick Booked above, add the reference below</span></span></div></div>
+      </div>
+    </div>
+    <details class="more" data-more="${L.id}-trains"><summary>Other trains <span class="hint">${L.trains.length} options · ${esc(L.trains.map(t => t.d).sort()[0])}–${esc(L.trains.map(t => t.d).sort().at(-1))}</span></summary>
+      <div class="mbody">
+        <div class="tablewrap"><table>
+          <thead><tr><th></th><th>Train</th><th>Leaves</th><th>Arrives</th><th>From → to</th><th>${CLS[c.cls]} seats</th>${allCls.map(k => `<th class="r">${CLS[k]}</th>`).join('')}</tr></thead>
+          <tbody data-pick="${L.id}">${L.trains.map(x => { const on = x.n === t.n, [a, b] = seat(x.s[c.cls]); return `<tr data-k="${esc(x.n)}" aria-selected="${on}">
+            <td><input type="radio" name="p-${L.id}" ${on ? 'checked' : ''} aria-label="Choose ${esc(x.n)} at ${esc(x.d)}"></td>
+            <td><span class="tn-s">${esc(x.n)}</span>${x.note ? `<div class="tnote">${esc(x.note)}</div>` : ''}</td>
+            <td class="num">${esc(x.d)}</td><td class="num">${esc(x.a)}</td><td>${esc(x.f)} → ${esc(x.t)}</td>
+            <td>${b ? `<span class="sb ${b}">${esc(a)}</span>` : '–'}</td>
+            ${allCls.map(k => `<td class="r num">${x.p[k] != null ? '≈' + nz(x.p[k] / FX) : '–'}</td>`).join('')}</tr>`; }).join('')}</tbody>
+        </table></div>
+        <div class="tips"><div class="tip"><span class="k">How to read this</span><span class="v">Prices per person in NZD. Seats are from ${esc(L.proxy)}, the nearest same weekday on sale when checked on ${CHECKED}. Tap a row to switch train.</span></div></div>
+      </div>
+    </details>
+    <details class="more" data-more="${L.id}-tips"><summary>Stations and tips</summary>
+      <div class="mbody"><div class="tips">
+        ${[t.f, t.t].map(k => `<div class="tip"><span class="k">${esc(k)} <span lang="zh">${esc(ST[k].zh)}</span></span><span class="v">${esc(ST[k].about)}</span></div>`).join('')}
+        ${L.tips.map(([k, v]) => `<div class="tip"><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span></div>`).join('')}
+      </div></div>
+    </details>
+    <details class="more" data-more="${L.id}-ref" ${s.booked ? 'open' : ''}><summary>Booking reference <span class="hint">${s.ref ? esc(s.ref) : 'add it once booked'}</span></summary>
+      <div class="mbody"><div class="refrow"><input type="text" data-ref="${L.id}" value="${esc(s.ref)}" placeholder="E.g. E123456789" aria-label="Booking reference for ${esc(L.from)} to ${esc(L.to)}" autocomplete="off" spellcheck="false">${s.ref ? `<button class="copy" data-copy="${esc(s.ref)}">Copy</button>` : ''}</div></div>
+    </details>
+  </article>`;
+}
+
+function heroHtml(){
+  const booked = LEGS.filter(L => st(L).booked).length;
+  const total = LEGS.reduce((a, L) => a + chosen(L).cny / FX * heads(L), 0);
+  const couple = LEGS.reduce((a, L) => a + chosen(L).cny / FX * 2, 0);
+  const todo = LEGS.filter(L => !st(L).booked).sort((a, b) => saleAt(a) - saleAt(b));
+  const next = todo[0];
+  let nx = `<div class="tile next open"><span class="k">All booked</span><span class="v">Every train is booked</span><span class="s">References are on each leg below.</span></div>`;
+  if (next) {
+    const ms = saleAt(next) - Date.now(), open = ms <= 0, same = todo.filter(L => +saleAt(L) === +saleAt(next)).length;
+    nx = `<div class="tile next ${open ? 'open' : ''}"><span class="k">${open ? 'Book now' : 'Next to book'}</span>
+      <span class="v">${esc(next.from)} → ${esc(next.to)}${same > 1 ? ` <small class="s">+${same - 1} more</small>` : ''}</span>
+      <span class="cd">${open ? 'On sale now' : 'in ' + countdown(ms)}</span>
+      <span class="s">${open ? `For ${fmt(next.date)}` : `Opens ${esc(nzWhen(saleAt(next)))} NZ · for ${fmt(next.date)}`}</span>
+      <div class="row"><a class="btn sm primary" href="#leg-${next.id}">Go to it</a>${open ? '' : `<button class="btn sm" data-ics="${next.id}">Add reminder</button>`}</div></div>`;
+  }
+  return nx + `
+    <div class="tile prog"><span class="k">Booked</span><span class="v num">${booked} of ${LEGS.length}</span><span class="dots">${LEGS.map(L => `<i class="${st(L).booked ? 'on' : ''}"></i>`).join('')}</span></div>
+    <div class="tile cost"><span class="k">${party === 'three' ? 'All three' : 'Us two'}</span><span class="v num">≈${nz(party === 'three' ? total : couple)}</span><span class="s">${party === 'three' ? `Us two ≈${nz(couple)} · Casper ≈${nz(total - couple)}` : 'For the trains chosen'}</span></div>`;
+}
+
+let openMore = store.get('open', {});
+function render(){
+  document.querySelectorAll('#party button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === party));
+  $('#hero').innerHTML = heroHtml();
+  $('#legs').innerHTML = LEGS.map(legHtml).join('');
+  document.querySelectorAll('details[data-more]').forEach(d => {
+    if (openMore[d.dataset.more] != null) d.open = openMore[d.dataset.more];
+    d.addEventListener('toggle', () => { openMore[d.dataset.more] = d.open; store.set('open', openMore); });
+  });
+  const leg = id => LEGS.find(L => L.id === id);
+  document.querySelectorAll('[data-booked]').forEach(c => c.onchange = () => { save(leg(c.dataset.booked), {booked:c.checked}); if (c.checked) toast('Ticked. Share the page so Ina sees it'); });
+  document.querySelectorAll('[data-cls]').forEach(g => g.onclick = e => { const b = e.target.closest('button'); if (b) save(leg(g.dataset.cls), {cls:b.dataset.v}); });
+  document.querySelectorAll('[data-pick]').forEach(tb => tb.onclick = e => { const tr = e.target.closest('tr'); if (tr) save(leg(tb.dataset.pick), {pick:tr.dataset.k}); });
+  document.querySelectorAll('[data-ics]').forEach(b => b.onclick = () => ics(leg(b.dataset.ics)));
+  document.querySelectorAll('[data-ref]').forEach(inp => inp.onchange = () => save(leg(inp.dataset.ref), {ref:inp.value.trim()}));
+  document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; b.classList.add('ok'); setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('ok'); }, 1500); }
+    catch { toast(b.dataset.copy); }
+  });
+}
+document.querySelectorAll('#party button').forEach(b => b.onclick = () => { party = b.dataset.v; store.set('party', party); render(); });
+$('#share').onclick = async () => {
+  const url = shareUrl(); history.replaceState(null, '', url);
+  const booked = LEGS.filter(L => st(L).booked).length;
+  const text = `China trains: ${booked} of ${LEGS.length} booked. Next opens ${(() => { const n = LEGS.filter(L => !st(L).booked).sort((a, b) => saleAt(a) - saleAt(b))[0]; return n ? nzWhen(saleAt(n)) + ' NZ' : '—'; })()}.`;
+  if (navigator.share) { try { await navigator.share({title:'China train bookings', text, url}); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(url); toast('Link copied, with your ticks'); } catch { prompt('Copy this link', url); }
+};
+$('#fine').textContent = `Checked ${CHECKED} 2026 on 12306. Your travel dates weren't on sale yet, so seats and prices come from the nearest same weekday that was (20, 23 and 26 Dec). Every planned train runs at the same times and fares as in November. China prices some trains by day, so expect small differences. NZD at 1 NZD = CNY ${FX} (${CHECKED}), before card fees. Ticks, choices and references are saved in your browser; the Share button puts them in the link so the other person sees the same.`;
+render();
+if (location.hash && !location.hash.startsWith('#s=')) document.querySelector(location.hash)?.scrollIntoView();
+setInterval(() => { if (!document.hidden && !document.activeElement?.matches('input[type=text]')) $('#hero').innerHTML = heroHtml(), document.querySelectorAll('.pill').forEach((p, i) => { const [k, l] = status(LEGS[i]); p.className = 'pill ' + k; p.textContent = l; }), document.querySelectorAll('#hero [data-ics]').forEach(b => b.onclick = () => ics(LEGS.find(L => L.id === b.dataset.ics))); }, 30000);
+</script>
+</body>
+</html>

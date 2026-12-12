@@ -664,7 +664,7 @@ function renderBook(){
   const tot = chosenP.reduce((a, p) => a + (p.total_nzd || 0), 0), cs = chosenP.reduce((a, p) => a + shares(p).casper, 0);
   const deadlines = chosenP.filter(p => !B.booked[p.id] && cancelBy(p)).map(p => [cancelBy(p), p]).sort();
   $('#app').innerHTML = `<div class="page sum">
-    <div class="navrow"><a href="#" id="bk-back">← ${bookMode === 'all' ? 'Results' : 'Answers'}</a><a href="../../no-japan/trains.html" target="_blank" rel="noopener">Trains ↗</a></div>
+    <div class="navrow"><a href="#" id="bk-back">← ${bookMode === 'all' ? 'Results' : 'Answers'}</a><a href="../../trains/" target="_blank" rel="noopener">Trains ↗</a></div>
     <h1>Bookings</h1>
     <nav class="tl" aria-label="Dates">${D.cities.map(c => { const p = P[B.chosen[c.key]], ok = p && pos.includes(p.id), bk = ok && B.booked[p.id], n = pos.filter(id => P[id].city_key === c.key).length;
       return `<a href="#bk-${c.key}" style="--n:${c.nights}" class="${bk ? 'booked' : ok ? 'chosen' : ''}"><span class="c">${esc(c.name)}</span><span class="d">${esc(c.dates)} · ${c.nights}n</span>
