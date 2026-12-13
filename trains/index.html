@@ -249,7 +249,7 @@ td input[type=radio]{margin:0;accent-color:var(--ink)}
 
 <script>
 const FX = 3.5897; // CNY per NZD, open.er-api.com, 12 Dec 2026
-const CHECKED = '12 Dec';
+const CHECKED = '13 Dec';
 /* Station facts. zh = name to type into 12306 / Trip.com search. */
 const ST = {
   'Beijing South':{zh:'北京南', tc:'VNP', about:'Beijing\'s main high-speed station, south of the centre. Metro Lines 4 and 14.'},
@@ -263,21 +263,22 @@ const ST = {
 };
 const TRIP = 'https://www.trip.com/trains/china/route/';
 const LEGS = [
-  {id:'bj-sh', date:'2026-12-27', opens:'2026-12-13', release:'12:30', releaseAt:'Beijing South', who:'three', proxy:'Sun 20 Dec',
+  {id:'bj-sh', date:'2026-12-27', opens:'2026-12-13', release:'12:30', releaseAt:'Beijing South', who:'three', proxy:'Sun 27 Dec', live:'6:28pm',
    from:'Beijing South', to:'Shanghai Hongqiao', pick:'G7', cls:'2nd', trip:'beijing-south-to-shanghai-hongqiao',
-   why:'Mid-morning start, and it reaches Shanghai about 13:40, which the Shanghai stays are planned around. The busiest leg of the trip, on a holiday-season Sunday, so book it the moment sales open.',
+   why:'Mid-morning start, and it reaches Shanghai about 13:40, which the Shanghai stays are planned around. The busiest leg of the trip, on a holiday-season Sunday.',
+   flag:'On sale now. An hour after sales opened, second and first class on G7 were still plentiful, but business was down to 3 seats. Book soon.',
    tips:[['Getting there','Allow about an hour from central Beijing on a Sunday morning, plus 30–45 minutes for the station checks.'],
          ['Other arrival station','Trains to "Shanghai" rather than "Shanghai Hongqiao" (G3, G5) arrive at the central station, closer to the downtown stays.'],
          ['Food','There\'s a dining car, and a trolley comes round. Station shops sell snacks and drinks after security.']],
    trains:[
      {n:'G531', f:'Beijing South', d:'06:08', t:'Shanghai Hongqiao', a:'12:04', p:{'2nd':498,'1st':836,'business':1744}, s:{'2nd':'有','1st':'无','business':'3'}, note:'Slower, more stops'},
-     {n:'G1',   f:'Beijing South', d:'06:30', t:'Shanghai Hongqiao', a:'11:24', p:{'2nd':598,'1st':1005,'business':1995}, s:{'2nd':'有','1st':'有','business':'2'}, note:'Fastest'},
+     {n:'G1',   f:'Beijing South', d:'06:30', t:'Shanghai Hongqiao', a:'11:24', p:{'2nd':598,'1st':1005,'business':1995}, s:{'2nd':'有','1st':'5','business':'7'}, note:'Fastest'},
      {n:'G3',   f:'Beijing South', d:'06:52', t:'Shanghai', a:'11:33', p:{'2nd':632,'1st':1044,'business':2180}, s:{'2nd':'有','1st':'有','business':'3'}},
-     {n:'G37',  f:'Beijing South', d:'07:52', t:'Shanghai Hongqiao', a:'12:35', p:{'2nd':661,'1st':1058,'business':2315}, s:{'2nd':'有','1st':'有','business':'无'}},
-     {n:'G5',   f:'Beijing South', d:'07:59', t:'Shanghai', a:'12:32', p:{'2nd':632,'1st':1044,'business':2180}, s:{'2nd':'有','1st':'有','business':'无'}},
-     {n:'G7',   f:'Beijing South', d:'09:00', t:'Shanghai Hongqiao', a:'13:37', p:{'2nd':692,'1st':1107,'business':2420}, s:{'2nd':'有','1st':'有','business':'无'}, note:'The plan'},
-     {n:'G9',   f:'Beijing South', d:'10:00', t:'Shanghai Hongqiao', a:'14:35', p:{'2nd':692,'1st':1107,'business':2420}, s:{'2nd':'有','1st':'有','business':'无'}},
-     {n:'G11',  f:'Beijing South', d:'10:03', t:'Shanghai Hongqiao', a:'14:39', p:{'2nd':661,'1st':1058,'business':2315}, s:{'2nd':'有','1st':'有','business':'无'}}]},
+     {n:'G37',  f:'Beijing South', d:'07:52', t:'Shanghai Hongqiao', a:'12:35', p:{'2nd':661,'1st':1058,'business':2315}, s:{'2nd':'有','1st':'有','business':'3'}},
+     {n:'G5',   f:'Beijing South', d:'07:59', t:'Shanghai', a:'12:32', p:{'2nd':632,'1st':1044,'business':2180}, s:{'2nd':'有','1st':'有','business':'3'}},
+     {n:'G7',   f:'Beijing South', d:'09:00', t:'Shanghai Hongqiao', a:'13:37', p:{'2nd':692,'1st':1107,'business':2420}, s:{'2nd':'有','1st':'有','business':'3'}, note:'The plan'},
+     {n:'G9',   f:'Beijing South', d:'10:00', t:'Shanghai Hongqiao', a:'14:35', p:{'2nd':692,'1st':1107,'business':2420}, s:{'2nd':'有','1st':'有','business':'1'}},
+     {n:'G11',  f:'Beijing South', d:'10:03', t:'Shanghai Hongqiao', a:'14:39', p:{'2nd':661,'1st':1058,'business':2315}, s:{'2nd':'有','1st':'有','business':'1'}}]},
   {id:'sh-sz', date:'2026-12-30', opens:'2026-12-16', release:'14:30', releaseAt:'Shanghai station (Hongqiao opens an hour earlier)', who:'three', proxy:'Wed 23 Dec',
    from:'Shanghai', to:'Suzhou', pick:'G7088', cls:'2nd', trip:'shanghai-to-suzhou',
    why:'A 25-minute hop with trains every few minutes, so there\'s little risk. Pick a time that suits your hotel checkout; the Suzhou stays expect you about 11:00.',
@@ -285,24 +286,24 @@ const LEGS = [
          ['Which arrival','Prefer trains to "Suzhou", next to the old town. "Suzhou North" is further out.'],
          ['Upgrade','First class on these short trains is only about NZ$7 more each.']],
    trains:[
-     {n:'G7088', f:'Shanghai', d:'10:05', t:'Suzhou', a:'10:30', p:{'2nd':39,'1st':63,'business':138}, s:{'2nd':'有','1st':'1','business':'无'}, note:'The plan'},
-     {n:'G7136', f:'Shanghai Hongqiao', d:'10:20', t:'Suzhou', a:'10:49', p:{'2nd':39,'1st':63}, s:{'2nd':'9','1st':'无'}},
+     {n:'G7088', f:'Shanghai', d:'10:05', t:'Suzhou', a:'10:30', p:{'2nd':39,'1st':63,'business':138}, s:{'2nd':'有','1st':'无','business':'无'}, note:'The plan'},
+     {n:'G7136', f:'Shanghai Hongqiao', d:'10:20', t:'Suzhou', a:'10:49', p:{'2nd':39,'1st':63}, s:{'2nd':'12','1st':'无'}},
      {n:'G3318', f:'Shanghai Hongqiao', d:'10:20', t:'Suzhou North', a:'10:43', p:{'2nd':40,'1st':68,'business':134}, s:{'2nd':'有','1st':'有','business':'无'}},
      {n:'D5666', f:'Shanghai Hongqiao', d:'10:25', t:'Suzhou', a:'10:54', p:{'2nd':37,'1st':60}, s:{'2nd':'无','1st':'无'}}]},
   {id:'sz-hq', date:'2027-01-02', opens:'2026-12-19', release:'16:00', releaseAt:'Suzhou', who:'three', proxy:'Sat 26 Dec',
    from:'Suzhou', to:'Shanghai Hongqiao', pick:'G7389', cls:'2nd', trip:'suzhou-to-shanghai-hongqiao',
    why:'Gets all three of you to Shanghai\'s domestic airport in good time for Casper\'s 13:00 flight to Chengdu and your 13:05 flight to Shenzhen, on a New Year holiday morning.',
-   flag:'On the 12 Dec check, second class on this train was already sold out for a Saturday two weeks out. Book at 9pm NZ on 19 Dec sharp. If second is gone, take first class on the same train (about NZ$7 more each) or the backup G7507.',
+   flag:'On the 12 and 13 Dec checks, second class on this train was already sold out for a Saturday two weeks out, and first class was down to 7 seats. Book at 9pm NZ on 19 Dec sharp. If second is gone, take first class on the same train (about NZ$7 more each) or the backup G7507.',
    tips:[['Station to airport','Hongqiao station is joined to Terminal 2. If your airline uses Terminal 1, add 15–20 minutes on Metro Line 10.'],
          ['Timing','Aim to be at the airport by about 10:30.'],
          ['Backup','G7507 leaves Suzhou North at 09:39. Suzhou North is about 25 minutes from the old town, so leave earlier.']],
    trains:[
-     {n:'G7389', f:'Suzhou', d:'09:08', t:'Shanghai Hongqiao', a:'09:43', p:{'2nd':39,'1st':63,'business':138}, s:{'2nd':'无','1st':'有','business':'18'}, note:'The plan'},
+     {n:'G7389', f:'Suzhou', d:'09:08', t:'Shanghai Hongqiao', a:'09:43', p:{'2nd':39,'1st':63,'business':138}, s:{'2nd':'无','1st':'7','business':'16'}, note:'The plan'},
      {n:'D5665', f:'Suzhou', d:'09:29', t:'Shanghai Hongqiao', a:'10:09', p:{'2nd':33,'1st':54}, s:{'2nd':'无','1st':'无'}},
-     {n:'G7507', f:'Suzhou North', d:'09:39', t:'Shanghai Hongqiao', a:'10:09', p:{'2nd':37,'1st':63,'business':117}, s:{'2nd':'有','1st':'有','business':'5'}, note:'Backup'},
-     {n:'G3379', f:'Suzhou', d:'09:59', t:'Shanghai Hongqiao', a:'10:31', p:{'2nd':41,'1st':67}, s:{'2nd':'无','1st':'无'}},
+     {n:'G7507', f:'Suzhou North', d:'09:39', t:'Shanghai Hongqiao', a:'10:09', p:{'2nd':37,'1st':63,'business':117}, s:{'2nd':'有','1st':'有','business':'11'}, note:'Backup'},
+     {n:'G3379', f:'Suzhou', d:'09:59', t:'Shanghai Hongqiao', a:'10:31', p:{'2nd':41,'1st':67}, s:{'2nd':'有','1st':'无'}},
      {n:'G7147', f:'Suzhou', d:'10:24', t:'Shanghai Hongqiao', a:'10:50', p:{'2nd':46,'1st':74}, s:{'2nd':'有','1st':'有'}, note:'Cutting it fine'},
-     {n:'G7599', f:'Suzhou North', d:'10:25', t:'Shanghai Hongqiao', a:'10:48', p:{'2nd':38,'1st':65,'business':126}, s:{'2nd':'有','1st':'有','business':'7'}, note:'Cutting it fine'}]},
+     {n:'G7599', f:'Suzhou North', d:'10:25', t:'Shanghai Hongqiao', a:'10:48', p:{'2nd':38,'1st':65,'business':126}, s:{'2nd':'有','1st':'有','business':'8'}, note:'Cutting it fine'}]},
   {id:'ft-wk', date:'2027-01-02', opens:'2026-12-19', release:'09:00', releaseAt:'Shenzhen stations (Futian isn\'t on 12306\'s list; Shenzhen North is 09:00)', who:'two', proxy:'Sat 26 Dec',
    from:'Shenzhen Futian', to:'Hong Kong West Kowloon', pick:'G5813', cls:'2nd', trip:'futian-to-hong-kong-west-kowloon',
    why:'Your way out of mainland China. Your flight lands in Shenzhen at 15:50, then it\'s about 40 minutes by metro to Futian, so a train from about 17:30 leaves room for a late flight.',
@@ -312,11 +313,11 @@ const LEGS = [
          ['Arrival','You clear China exit and Hong Kong entry inside West Kowloon station.']],
    trains:[
      {n:'G5813', f:'Shenzhen Futian', d:'17:45', t:'Hong Kong West Kowloon', a:'17:59', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}, note:'The plan'},
-     {n:'G5829', f:'Shenzhen Futian', d:'17:53', t:'Hong Kong West Kowloon', a:'18:07', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}},
+     {n:'G5829', f:'Shenzhen Futian', d:'17:53', t:'Hong Kong West Kowloon', a:'18:07', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'20'}},
      {n:'G5851', f:'Shenzhen Futian', d:'18:28', t:'Hong Kong West Kowloon', a:'18:42', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}},
      {n:'G5861', f:'Shenzhen Futian', d:'18:53', t:'Hong Kong West Kowloon', a:'19:07', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}, note:'Late-flight backup'},
      {n:'G5831', f:'Shenzhen Futian', d:'19:20', t:'Hong Kong West Kowloon', a:'19:34', p:{'2nd':68,'1st':109}, s:{'2nd':'有','1st':'有'}},
-     {n:'G381',  f:'Shenzhen North', d:'17:54', t:'Hong Kong West Kowloon', a:'18:12', p:{'2nd':75,'1st':120,'business':226}, s:{'2nd':'4','1st':'1','business':'无'}, note:'Only if you\'re near Shenzhen North'}]}
+     {n:'G381',  f:'Shenzhen North', d:'17:54', t:'Hong Kong West Kowloon', a:'18:12', p:{'2nd':75,'1st':120,'business':226}, s:{'2nd':'无','1st':'1','business':'无'}, note:'Only if you\'re near Shenzhen North'}]}
 ];
 const CLS = {'2nd':'Second','1st':'First','business':'Business'};
 const CLSZH = {'2nd':'二等座','1st':'一等座','business':'商务座'};
@@ -417,7 +418,7 @@ function legHtml(L, i){
       <div class="fact f-sale"><span class="k">Goes on sale</span><span class="v">${esc(nzWhen(saleAt(L)))} NZ</span><span class="s">${L.release} in China</span></div>
       <div class="fact f-who"><span class="k">Travelling</span><span class="v">${WHO[L.who][0]}</span><span class="s">${WHO[L.who][1]}</span></div>
       <div class="fact f-cost"><span class="k">${CLS[c.cls]} class</span><span class="v num">≈${nz(pp * n)}</span><span class="s">${n === 3 ? 'all three' : 'us two'} · ≈${nz(pp)} each</span></div>
-      <div class="fact f-seat ${sc === 'out' ? 'bad' : ''}"><span class="k">Seats, test date</span><span class="v">${esc(sv)}</span><span class="s">${esc(L.proxy)}, checked ${CHECKED}</span></div>
+      <div class="fact f-seat ${sc === 'out' ? 'bad' : ''}"><span class="k">${L.live ? 'Seats on your date' : 'Seats, test date'}</span><span class="v">${esc(sv)}</span><span class="s">${L.live ? `${esc(L.proxy)} itself, checked ${CHECKED} ${L.live} NZ` : `${esc(L.proxy)}, checked ${CHECKED}`}</span></div>
     </div>
     ${L.flag ? `<div class="alert"><span class="k">Heads up</span><span class="v">${esc(L.flag)}</span></div>` : ''}
     <div class="why"><span class="k">Why this train</span><span class="v">${esc(L.why)}</span></div>
@@ -447,7 +448,7 @@ function legHtml(L, i){
             <td>${b ? `<span class="sb ${b}">${esc(a)}</span>` : '–'}</td>
             ${allCls.map(k => `<td class="r num">${x.p[k] != null ? '≈' + nz(x.p[k] / FX) : '–'}</td>`).join('')}</tr>`; }).join('')}</tbody>
         </table></div>
-        <div class="tips"><div class="tip"><span class="k">How to read this</span><span class="v">Prices per person in NZD. Seats are from ${esc(L.proxy)}, the nearest same weekday on sale when checked on ${CHECKED}. Tap a row to switch train.</span></div></div>
+        <div class="tips"><div class="tip"><span class="k">How to read this</span><span class="v">Prices per person in NZD. ${L.live ? `Seats and prices are for ${esc(L.proxy)} itself, checked ${CHECKED} at ${L.live} NZ, an hour after sales opened.` : `Seats are from ${esc(L.proxy)}, the nearest same weekday on sale when checked on ${CHECKED}.`} Tap a row to switch train.</span></div></div>
       </div>
     </details>
     <details class="more" data-more="${L.id}-tips"><summary>Stations and tips</summary>
@@ -510,7 +511,7 @@ $('#share').onclick = async () => {
   if (navigator.share) { try { await navigator.share({title:'China train bookings', text, url}); return; } catch (e) { if (e.name === 'AbortError') return; } }
   try { await navigator.clipboard.writeText(url); toast('Link copied, with your ticks'); } catch { prompt('Copy this link', url); }
 };
-$('#fine').textContent = `Checked ${CHECKED} 2026 on 12306. Your travel dates weren't on sale yet, so seats and prices come from the nearest same weekday that was (20, 23 and 26 Dec). Every planned train runs at the same times and fares as in November. China prices some trains by day, so expect small differences. NZD at 1 NZD = CNY ${FX} (${CHECKED}), before card fees. Ticks, choices and references are saved in your browser; the Share button puts them in the link so the other person sees the same.`;
+$('#fine').textContent = `Checked ${CHECKED} 2026 at 6:28pm NZ on 12306. 27 Dec went on sale that afternoon, so the Beijing → Shanghai leg shows live seats for the day itself. The other dates weren't on sale yet, so their seats come from the nearest same weekday that was (23 and 26 Dec). Every planned train runs at the same times and fares as in November. China prices some trains by day, so expect small differences. NZD at 1 NZD = CNY ${FX} (${CHECKED}), before card fees. Ticks, choices and references are saved in your browser; the Share button puts them in the link so the other person sees the same.`;
 render();
 if (location.hash && !location.hash.startsWith('#s=')) document.querySelector(location.hash)?.scrollIntoView();
 setInterval(() => { if (!document.hidden && !document.activeElement?.matches('input[type=text]')) $('#hero').innerHTML = heroHtml(), document.querySelectorAll('.pill').forEach((p, i) => { const [k, l] = status(LEGS[i]); p.className = 'pill ' + k; p.textContent = l; }), document.querySelectorAll('#hero [data-ics]').forEach(b => b.onclick = () => ics(LEGS.find(L => L.id === b.dataset.ics))); }, 30000);
