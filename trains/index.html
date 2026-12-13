@@ -342,7 +342,7 @@ const seat = v => !v ? ['–', ''] : v === '有' ? ['Plenty', 'ok'] : v === '无
 /* Trip.com results list for the leg's own stations and date (same URL its search box makes). */
 const tripUrl = L => { const a = ST[L.from], b = ST[L.to], ca = a.cc || 'CN', cb = b.cc || 'CN';
   return 'https://www.trip.com/trains/china/list?' + new URLSearchParams({locale:'en-NZ', curr:'NZD', departureStationName:a.tn, arrivalStationName:b.tn,
-    departureCountryCode:ca, arrivalCountryCode:cb, departDate:L.date, departureStationCode:ca + '001' + a.tc, arrivalStationCode:cb + '001' + b.tc}); };
+    departureCountryCode:ca, arrivalCountryCode:cb, fromSource:'homePage', departDate:L.date, departureStationCode:ca + '001' + a.tc, arrivalStationCode:cb + '001' + b.tc}); };
 const r12306 = (L, t) => `https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=${encodeURIComponent(ST[t.f].zh + ',' + ST[t.f].tc)}&ts=${encodeURIComponent(ST[t.t].zh + ',' + ST[t.t].tc)}&date=${L.date}&flag=N,N,Y`;
 const b64e = o => btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const b64d = s => JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g, '+').replace(/_/g, '/')))));
