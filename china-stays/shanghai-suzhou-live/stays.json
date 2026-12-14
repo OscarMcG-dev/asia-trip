@@ -51,7 +51,7 @@
        "qty": 2
       }
      ],
-     "note": "Cheaper room type; window not checked"
+     "note": "Cheaper room type"
     }
    ],
    "shortlist": true,
@@ -95,7 +95,7 @@
        "qty": 2
       }
      ],
-     "note": "Cheaper room type; window not checked"
+     "note": "Cheaper room type"
     }
    ],
    "shortlist": true,
@@ -451,7 +451,7 @@
        "qty": 2
       }
      ],
-     "note": "Cheaper room type; window not checked"
+     "note": "Cheaper room type"
     }
    ],
    "shortlist": true,
@@ -624,6 +624,646 @@
     "total": 684,
     "label": "Comfortable Family Suite, two bedrooms",
     "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sh-manfei-tianmu-west",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 125363381,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Queen Room With Memory Foam Mattress",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Queen Room With Memory Foam Mattress",
+       "qty": 2
+      }
+     ],
+     "note": "15-18 m2, window"
+    },
+    {
+     "label": "2 x Zero Pressure Superior Double Bed Room A",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Zero Pressure Superior Double Bed Room A",
+       "qty": 2
+      }
+     ],
+     "note": "18-22 m2, window, floor 4"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 436,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sh-qingmu-laoximen",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 6535018,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "Cozy Queen + Deluxe 2-bed",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Cozy Queen Room",
+       "qty": 1
+      },
+      {
+       "match": "^Deluxe 2-bed Room",
+       "qty": 1
+      }
+     ],
+     "note": "14-16 m2 hallway window + 18-20 m2 window; breakfast"
+    },
+    {
+     "label": "2 x Deluxe 2-bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Deluxe 2-bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "18-20 m2, window, twin beds"
+    },
+    {
+     "label": "2 x Fashion Business Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Fashion Business Room",
+       "qty": 2
+      }
+     ],
+     "note": "20-22 m2, window, twin beds"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 407,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sh-asia-american-jingan",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 107926012,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Business Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "15-18 m2, window"
+    },
+    {
+     "label": "Business Queen + Double Room B",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Queen Room",
+       "qty": 1
+      },
+      {
+       "match": "^Double Room B",
+       "qty": 1
+      }
+     ],
+     "note": "15-18 + 11-13 m2, both windowed"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 477,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sh-nihao-jiangning",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 78381101,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Business Double Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Double Room",
+       "qty": 2
+      }
+     ],
+     "note": "18 m2, window"
+    },
+    {
+     "label": "2 x Superior Double Bed Room with Mobile Screen Casting",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "20 m2, window"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 487,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sh-homeinn-ease-laoximen",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 125761665,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Superior Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "12 m2, window"
+    },
+    {
+     "label": "Superior Queen + Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Queen Room",
+       "qty": 1
+      },
+      {
+       "match": "^Queen Room",
+       "qty": 1
+      }
+     ],
+     "note": "12 m2 window + 11 m2 no window"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 489,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sh-homeinn-neo-wukang",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 114021594,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "13-17 m2, window"
+    },
+    {
+     "label": "2 x Business Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "18-23 m2, window"
+    },
+    {
+     "label": "2 x Peaceful Sleep Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Peaceful Sleep Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "25-30 m2, window"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 549,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sh-sushi-boutique-huaihai",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 13318959,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Business Double Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Double Room",
+       "qty": 2
+      }
+     ],
+     "note": "20 m2, window"
+    },
+    {
+     "label": "2 x Superior Double Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Double Room",
+       "qty": 2
+      }
+     ],
+     "note": "25 m2, window"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 711,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sz-dengni-jiuxueqian",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 117959171,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Leisure Enjoyment | Tatami Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Leisure Enjoyment \\| Tatami Double",
+       "qty": 2
+      }
+     ],
+     "note": "15-18 m², window"
+    },
+    {
+     "label": "2 × Guestroom - City-View (Double Bed)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Guestroom - City-View \\(Double Bed\\)",
+       "qty": 2
+      }
+     ],
+     "note": "16-20 m², city view"
+    },
+    {
+     "label": "2 × City-View Jingyi Twin Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Leisure Enjoyment \\| City-View Jingyi Twin",
+       "qty": 2
+      }
+     ],
+     "note": "18-22 m², city view, 2 singles each"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 390,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sz-pace-leqiao",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 28527627,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Boutique Queen Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Boutique Queen Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "18-20 m², city view"
+    },
+    {
+     "label": "Light Enjoy Queen + Boutique Queen",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Light Enjoy Queen Bed Room",
+       "qty": 1
+      },
+      {
+       "match": "^Boutique Queen Bed Room",
+       "qty": 1
+      }
+     ],
+     "note": "15-20 / 18-20 m², city view"
+    },
+    {
+     "label": "2 × Boutique Twin Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Boutique Twin Room",
+       "qty": 2
+      }
+     ],
+     "note": "18-20 m², city view, 2 singles each"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 396,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sz-jisu-lindun",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 119152437,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Luming Exquisite Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Luming Exquisite Double",
+       "qty": 2
+      }
+     ],
+     "note": "20-22 m², window"
+    },
+    {
+     "label": "2 × Caiwei Cozy Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Caiwei Cozy Double",
+       "qty": 2
+      }
+     ],
+     "note": "16-18 m², NO window"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 465,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sz-tianhou-zhenzhu",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 925198,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Qingxin Large Screen Cozy Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Qingxin Large Screen Cozy",
+       "qty": 2
+      }
+     ],
+     "note": "18-25 m², city view"
+    },
+    {
+     "label": "2 × Qingxin Large Screen Twin Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Qingxin Large Screen Twin",
+       "qty": 2
+      }
+     ],
+     "note": "20-25 m², city view, 2 singles each"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 379,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sz-city-unrefined-jade",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 2191972,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Sui You Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Sui You Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "20-25 m², window"
+    },
+    {
+     "label": "2 × Qing Man Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Qing Man Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "30-35 m², window"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 623,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sz-zizi-zhuangyuan",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 86017039,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "16-22 m², window"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 571,
+    "on": "14 Dec"
+   }
+  },
+  {
+   "id": "sz-zhuozheng-xinyuan",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 126698480,
+     "cityId": 14,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Rui Jin Two-Bedroom Two-Bathroom Suite",
+     "privacy": "two_bed_two_bath",
+     "parts": [
+      {
+       "match": "^Rui Jin Private Family Exclusive Two-Bedroom",
+       "qty": 1
+      }
+     ],
+     "note": "80 m², 2 bathrooms, courtyard"
+    }
+   ],
+   "new": true,
+   "found": {
+    "total": 463,
+    "on": "14 Dec"
    }
   }
  ]

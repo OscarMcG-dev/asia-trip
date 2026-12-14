@@ -36,7 +36,55 @@
   "watch": [
    "Residential area north of the centre"
   ],
-  "caution": "Long ride from our arrival station"
+  "caution": "Long ride from our arrival station",
+  "rooms": {
+   "2 × Business Queen Room": [
+    {
+     "room": "Business Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0582l12000spy49vhAD38_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204d120008ax04oy9362_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204j120008awzv9mB13F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0582v12000spaqre167EF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD3d12000ay4apvd9BA8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232712000mmqnwkg9DCB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232o12000oasa3x24FAA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231812000nla6fz11058_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235912000hjtcbrfB154_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232a12000uh9x9u0B100_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–25㎡",
+     "beds": "1 double bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-6",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 × Queen Room": [
+    {
+     "room": "Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5012000cibiu6cE762_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0206h120008g0hd649573_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1812000cgg49q8E471_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0206q120008ax01ngF268_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204j120008awzv9mB13F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD3w12000axhyxzm33AC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230q12000q80ek7n20C4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232w12000q80pwtcF54E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232112000f29m10i39EC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231k12000ljf2003AA2C_R_960_660_R5_D.jpg"
+     ],
+     "area": "15–18㎡",
+     "beds": "1 double bed",
+     "window": "Some rooms have windows",
+     "floor": "Floor: 3-7",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sh-yitel-railway-south": {
   "name": "Yitel",
@@ -80,7 +128,55 @@
   "watch": [
    "Busy station surroundings, not a pretty area"
   ],
-  "caution": null
+  "caution": null,
+  "rooms": {
+   "2 × Business Queen Room (prepay rate)": [
+    {
+     "room": "Business Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0202h12000gpad4hoC4DE_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc7012000jf5kmmgA20E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20041900000170007C407_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0203j12000gp9t38tD2A4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2u12000lqksvd58AF0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0203n1200099ji84iFD03_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0581412000sor5bk4F402_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201t1200099ji430F21E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2009190000017c7joDAC0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0202k1200099ji7htBE7C_R_960_660_R5_D.jpg"
+     ],
+     "area": "15–18㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 × Queen Room": [
+    {
+     "room": "Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200v190000017e9tz8027_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2007190000017qhn71F96_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6g12000j74cac28D5B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3e12000j74en621629_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4g12000j74eesxD136_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230o12000mbbmyo07C4F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02360224x8wb7t5ud7836_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233r224x96p0w0mj9C87_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233q224x92xoliq656BC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232912000ir2dgfx9CB3_R_960_660_R5_D.jpg"
+     ],
+     "area": "12–15㎡",
+     "beds": "1 double bed",
+     "window": "No windows",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sh-citadines-xujiahui": {
   "name": "Citadines",
@@ -125,7 +221,32 @@
    "South-west of the centre: metro or taxi for sights",
    "Each studio is one open room"
   ],
-  "caution": null
+  "caution": null,
+  "rooms": {
+   "2 × Studio Deluxe": [
+    {
+     "room": "Studio Deluxe",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0222b120008adsdjd69FC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1012000cyrxdcu8716_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6k12000cys4c5x1480_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2o12000cys4d7hAE16_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6k12000cyry2ab442B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235912000umjd20q7A22_R_960_660_R5_D.webp",
+      "https://ak-d.tripcdn.com/images/0236512000lluacv6C9C4_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0237412000sgak42nCD12_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0231512000rfw36sxFBA5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236812000sgajyjlC2C9_R_960_660_R5_D.png"
+     ],
+     "area": "33㎡",
+     "beds": "1 queen bed",
+     "window": "City view",
+     "floor": "Floor: 2-11",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sh-yuju-jiashan": {
   "name": "Yuju",
@@ -170,7 +291,32 @@
    "Each flat is one long open-plan room",
    "Fewer reviews than the hotels (293)"
   ],
-  "caution": null
+  "caution": null,
+  "rooms": {
+   "2 × Boutique Queen Room": [
+    {
+     "room": "Boutique Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5712000to0n4itF981_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1c12000to0mewq3F6B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4112000t0eg4x2EA34_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4312000t0eg85cAEDC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5312000t0eg8699CF9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5u12000t0ef2l83D80_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3l12000tn2zbllFFB8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2o12000ugwrhv3DB9C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236u12000tbqkx2o7F5F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231n12000taq4leg9C21_R_960_660_R5_D.jpg"
+     ],
+     "area": "55㎡",
+     "beds": "1 queen bed",
+     "window": "Garden view",
+     "floor": "Floor: 3-7",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sh-mike-apartment-changshou": {
   "name": "Mike Apartment",
@@ -215,7 +361,32 @@
    "CNY 200 deposit per room at check-in",
    "Some reviews mention slow service or noise"
   ],
-  "caution": null
+  "caution": null,
+  "rooms": {
+   "2 × Light Luxury Queen": [
+    {
+     "room": "Light Luxury Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc1a12000jlng34g508B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0t12000jlngjdq7BC7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0612000cqntjhiB392_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5s12000dzdxjhs97C0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4112000gsicpzp1830_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5d12000imprn1xF6CB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3512000io7h1pgC56F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4w12000jlnpmwiDEC3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4912000jlnpx2a86DD_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2p12000jlnppca0D01_R_960_660_R5_D.jpg"
+     ],
+     "area": "30–35㎡",
+     "beds": "1 queen bed",
+     "window": "City view",
+     "floor": null,
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sh-tonight-maoming": {
   "name": "Tonight Homestay",
@@ -234,7 +405,7 @@
    "size": "78 m² in all",
    "beds": "Queen + queen",
    "baths": "1 shared",
-   "window": null,
+   "window": "Has window(s)",
    "metro": "3 min",
    "centre": "In the centre"
   },
@@ -256,7 +427,31 @@
    "The exact flat is assigned after booking: check the photos match",
    "One bathroom for three"
   ],
-  "caution": "Last unit at this price"
+  "caution": "Last unit at this price",
+  "rooms": {
+   "Yong Ye Light Luxury Exquisite Quadruple Room": [
+    {
+     "room": "Yong Ye Light Luxury Exquisite Quadruple Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc1612000t0wqcj3A61F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6712000t0wq6wcEA31_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2612000t0wq8mz7B0D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5612000t0wqdvz6C6C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5n12000t0wpzbw9615_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3y12000t0wq84sE3C8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4n12000t0wq9baA505_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6x12000t0wq2c265A9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02303224x9bakuic55FD3_R_960_660_R5_D.jpg"
+     ],
+     "area": "78㎡",
+     "beds": "Bedroom 1: 1 queen bed; Bedroom 2: 1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 3",
+     "layout": "2 bedrooms, 1 living room, 1 bathroom",
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sz-galory-jialeli": {
   "name": "GALORY",
@@ -274,7 +469,7 @@
    "size": "15–20 m² each",
    "beds": "Queen + queen",
    "baths": "One each",
-   "window": "Not confirmed",
+   "window": "Courtyard view",
    "metro": "10 min",
    "centre": "~25 min (est.)"
   },
@@ -295,7 +490,32 @@
   "watch": [
    "Tight for luggage"
   ],
-  "caution": "Window not confirmed"
+  "caution": "Window not confirmed",
+  "rooms": {
+   "2 × Pingjiang Cozy Family Double Bed Room": [
+    {
+     "room": "Pingjiang Cozy Family Double Bed Room (Private Small Two Rooms + North-South Facing)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc2g12000qhjfcys45BC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6e12000qhjf7t96EB3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4z12000qfqoxe97FB2_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/1mc5a12000qfphx2w234F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3w12000qhd5lkq53E6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4o12000hbcn9up75C1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6412000ppw39byAF9C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2h12000ppw3c6326E2_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc7212000ppw39cwC0AF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231y12000kq5nefiA42D_R_960_660_R5_D.png"
+     ],
+     "area": "15–20㎡",
+     "beds": "1 queen bed",
+     "window": "Courtyard view",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ]
+  }
  },
  "sz-whisper-terrace-taohuawu": {
   "name": "Whisper",
@@ -332,7 +552,10 @@
    "Self check-in, no front desk",
    "Can be chilly; a few reviews mention damp bathrooms"
   ],
-  "caution": "Single bed for Casper"
+  "caution": "Single bed for Casper",
+  "rooms": {
+   "Lin Yin Two-Bedroom Two-Bathroom Family Suite": []
+  }
  },
  "sz-zizai-jiasu-inn": {
   "name": "Zizai",
@@ -369,7 +592,28 @@
    "Some reviews mention damp and dated fittings",
    "Listed as smoking permitted"
   ],
-  "caution": "No photos of this suite"
+  "caution": null,
+  "rooms": {
+   "Family Room Suite 2-Bedroom Courtyard-View (2 bathrooms)": [
+    {
+     "room": "Family Room Suite - 2-Bedroom, Courtyard-View (2 Bathrooms)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc1t12000rfrhwc6D5F7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6n12000rfrhfls1041_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc7312000rfrhkfi98C6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1s12000rfrht2t3DE8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2p12000rfrirfe36FB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1h12000rfrhw0o8A6E_R_960_660_R5_D.jpg"
+     ],
+     "area": "40㎡",
+     "beds": "Bedroom 1: 1 king bed; Bedroom 2: 1 single bed and 1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 1",
+     "layout": "2 bedrooms, 1 living room, 2 bathrooms",
+     "smoking": "Smoking Permitted"
+    }
+   ]
+  }
  },
  "sz-one-hotel-yinguo": {
   "name": "ONE Hotel",
@@ -406,7 +650,32 @@
    "Small rooms",
    "Same floor not guaranteed"
   ],
-  "caution": null
+  "caution": null,
+  "rooms": {
+   "2 × Leisure Enjoyment Double Bed Room": [
+    {
+     "room": "Leisure Enjoyment Double Bed Room (Screen Projection TV, Mini Fridge)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc3e12000cn7ycpzF8E0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3d12000bwt1xseFE18_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4g12000bwt1tfdFC2B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3j12000bwt1tev39F1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2712000bs0kqok978D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6012000bwt1vco3B11_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233z12000smwvo8b4F94_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234j12000rkailno3CE3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235b12000st5v7jk4B7A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236b12000ttowi9yC214_R_960_660_R5_D.jpg"
+     ],
+     "area": "16–18㎡",
+     "beds": "1 queen bed",
+     "window": "City view",
+     "floor": "Floor: 1-4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sz-yinxiang-yisu-guanqian": {
   "name": "Yinxiang",
@@ -443,7 +712,76 @@
    "No breakfast or restaurant",
    "Book only on Trip.com (reviews mention off-platform offers)"
   ],
-  "caution": null
+  "caution": null,
+  "rooms": {
+   "1 × Yunman King + 1 × Hibiscus King": [
+    {
+     "room": "Yunman King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc0d12000ue7krvc8C7E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1v12000boso8gdB828_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3e12000eyg4yja5E4C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201v12000rb3u094A85E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3312000bosp03l26A8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200q12000rb3vdvl0101_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4k12000bosop6577F2_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0312000eyg569y8A41_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3112000eygxofv3986_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3412000bp3iut156DC_R_960_660_R5_D.jpg"
+     ],
+     "area": "20–25㎡",
+     "beds": "1 king bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2",
+     "layout": null,
+     "smoking": "Non-smoking"
+    },
+    {
+     "room": "Hibiscus King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc0g12000eyg2k526D47_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5y12000uebaw1uA8E8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6t12000bosqxcm561E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201a12000rb3p90lE4B7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3v12000eyg74zm27B0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200e12000rb3pxfc0750_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2c12000twpvkek86C8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1m12000uebb2ir362E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4812000bp2vshh1239_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0y12000eyg68cwEC89_R_960_660_R5_D.jpg"
+     ],
+     "area": "20–25㎡",
+     "beds": "1 king bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ],
+   "2 × Hibiscus King Room": [
+    {
+     "room": "Hibiscus King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc0g12000eyg2k526D47_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5y12000uebaw1uA8E8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6t12000bosqxcm561E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201a12000rb3p90lE4B7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3v12000eyg74zm27B0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200e12000rb3pxfc0750_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2c12000twpvkek86C8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1m12000uebb2ir362E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4812000bp2vshh1239_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0y12000eyg68cwEC89_R_960_660_R5_D.jpg"
+     ],
+     "area": "20–25㎡",
+     "beds": "1 king bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ]
+  }
  },
  "sz-liuxiang-lindun": {
   "name": "Liuxiang",
@@ -480,7 +818,55 @@
    "Some reviews mention road-works dust",
    "Breakfast is extra and pricey"
   ],
-  "caution": null
+  "caution": null,
+  "rooms": {
+   "2 × Refreshing Double Bed Room": [
+    {
+     "room": "Refreshing Double Bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200i1a00000193oz88B7C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200l160000010gd1yC951_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200e1a00000197mhaFA81_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20091a000001979z5C73C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD67120009eyzupjB443_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6512000c464ee60644_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233o12000lkr546s2BE5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02348224x8wwnkp7t05F4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234u224x8twyptywCB9C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235z12000su2n7tz57B7_R_960_660_R5_D.jpg"
+     ],
+     "area": "30–35㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 × Queen Room": [
+    {
+     "room": "Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/2005160000010ipbc8527_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD3z120009eyzv3iFA1C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD5r120009ez02jcB1E8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD07120009eyzt1oC10D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD3v120009eyzyqf9F31_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD46120009eyzxi6AE42_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD0r120009ez02xg20AA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200q1900000174gim6E31_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200419000001725fq5B86_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20051900000175ob60815_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–22㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 1",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sz-jinling-aster-sanxiang": {
   "name": "Jinling",
@@ -499,7 +885,7 @@
    "size": "25 m² each",
    "beds": "Queen + queen",
    "baths": "One each",
-   "window": null,
+   "window": "City view",
    "metro": "2 min",
    "centre": "Outside the old town"
   },
@@ -517,7 +903,32 @@
    "3.6–4.4 km from the old town’s main streets",
    "1992 building; some facilities dated"
   ],
-  "caution": null
+  "caution": null,
+  "rooms": {
+   "2 × Superior Queen Room": [
+    {
+     "room": "Superior Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200k160000010f9r8BB62_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200u160000010b24aD546_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2004160000010a2li10D3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2001160000010o0f5EC55_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200q160000010cdm9B056_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200w160000010h4gy0092_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200j160000010alo2500D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2o12000dl24j4g2B8A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6d12000dl24hfi4A5C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236u12000selegif5FC4_R_960_660_R5_D.jpg"
+     ],
+     "area": "25㎡",
+     "beds": "1 double bed",
+     "window": "City view",
+     "floor": "Floor: 4-27",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ]
+  }
  },
  "sz-citadines-jinji-lake": {
   "name": "Citadines",
@@ -553,7 +964,32 @@
   "watch": [
    "Some reviews mention dated fittings and road noise"
   ],
-  "caution": "Cancellation terms not checked"
+  "caution": "Cancellation terms not checked",
+  "rooms": {
+   "Deluxe Two-Bedroom Suite (2 bathrooms)": [
+    {
+     "room": "Deluxe Two-Bedroom Suite (Panoramic Floor-to-Ceiling Windows + Open Kitchen + Oven)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5312000b9q9hbc033A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2412000b9pxnpf895B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5k12000b9q8t9608FA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1212000b9q8wjh5C0A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5w12000b9py8ah2436_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236y12000dew16bc2124_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232v12000dwy4x3895A3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230h12000mqsjpjh23A9_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0236712000pnmvkxt1E71_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234h12000ea6gwo312B2_R_960_660_R5_D.jpg"
+     ],
+     "area": "134㎡",
+     "beds": "Bedroom 1: 1 king bed; Bedroom 2: 1 queen bed",
+     "window": "City view",
+     "floor": "Floor: 6,21-29",
+     "layout": "2 bedrooms, 1 living room, 2 bathrooms",
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  },
  "sz-hongfeng-apartment-sip": {
   "name": "Hongfeng",
@@ -593,7 +1029,32 @@
    "One bathroom between three",
    "Single bed for Casper"
   ],
-  "caution": "Away from the old town"
+  "caution": "Away from the old town",
+  "rooms": {
+   "Deluxe 2-bedroom And 1-living Room Suite": [
+    {
+     "room": "Deluxe 2-bedroom And 1-living Room Suite",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc6612000m1hx0hlB16D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3u12000m1if0as0A18_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6b12000m1if8aiA369_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2u12000m1jxcoj7839_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2z12000m1jx4ni0B91_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3n12000m1hxcti2238_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4x12000m1hx96v272B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3c12000m1itevn9822_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6f12000m1itqafA8AB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2q12000m1jx9bhBA91_R_960_660_R5_D.jpg"
+     ],
+     "area": "72–78㎡",
+     "beds": "Bedroom 1: 1 king bed; Bedroom 2: 1 single bed",
+     "window": "City view",
+     "floor": "Floor: 18",
+     "layout": "2 bedrooms, 1 bathroom",
+     "smoking": "Some non-smoking rooms"
+    }
+   ]
+  }
  },
  "sz-phoenix-intl-apartment": {
   "name": "Phoenix",
@@ -611,8 +1072,8 @@
    "layout": "Flat, 2 bedrooms",
    "size": "110 m² in all",
    "beds": "Queen + double",
-   "baths": "Not stated",
-   "window": null,
+   "baths": "1 shared",
+   "window": "City view",
    "metro": "7 min",
    "centre": "Outside the old town"
   },
@@ -630,7 +1091,32 @@
    "Some reviews mention dated facilities; photos look staged",
    "Far from the old town (taxi ~20 min)"
   ],
-  "caution": "Non-refundable"
+  "caution": "Non-refundable",
+  "rooms": {
+   "Deluxe 2-bed Room": [
+    {
+     "room": "Deluxe 2-bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc2712000ry1msp25325_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1z12000rphb7ikCB8E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3j12000ry1n2q6DB7F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2812000ry1n1997A6E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1412000ry1n33z2607_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2h12000og3je13EEE8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3712000rlwynr80A5D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3j12000t8ba8b5BE3D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1w12000ry214onCAA1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6d12000t8m55zzB6D0_R_960_660_R5_D.jpg"
+     ],
+     "area": "110㎡",
+     "beds": "Bedroom 1: 1 queen bed; Bedroom 2: 1 double bed",
+     "window": "City view",
+     "floor": "Floor: 7-36",
+     "layout": "2 bedrooms, 1 living room, 1 bathroom",
+     "smoking": "Smoking Permitted"
+    }
+   ]
+  }
  },
  "sz-anyi-hotel-guanqian": {
   "name": "Anyi",
@@ -664,9 +1150,1443 @@
    "Two bedrooms with a connecting door"
   ],
   "watch": [
+   "Trip.com lists this room as 2 queen beds with no separate bedrooms stated",
    "Compact, one bathroom",
    "Entrance is hard to find the first time"
   ],
-  "caution": "Last unit at this price"
+  "caution": "Last unit at this price",
+  "rooms": {
+   "Comfortable Family Suite, two bedrooms": [
+    {
+     "room": "Comfortable Family Suite Two-bedroom",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5l12000jv40kehB50E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1412000jv403xc0E6F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4112000jv40cq4BC75_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6p12000jv343o889FC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235b12000um5qtwq8DEB_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0232u12000rkq9m0vB428_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232t12000qc3ehad028E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232q12000qc319sr29E1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235o12000kwdxl007388_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233t12000uj2z6w0901F_R_960_660_R5_D.jpg"
+     ],
+     "area": "40㎡",
+     "beds": "2 queen beds",
+     "window": "City view",
+     "floor": "Floor: 3-4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sh-manfei-tianmu-west": {
+  "name": "Manfei (Home inn neo)",
+  "full": "Home inn neo (Shanghai railway station Tianmu west road branch)",
+  "local": "曼菲酒店(上海火车站南广场店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc2y12000r3qjwcu0302_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6y12000i3rao4602CD_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6o12000o0aix2f026F_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1f12000qpwte576760_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3f12000i3rb32r61D9_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3z12000hrm0z9eA3D7_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.5,
+  "reviews": 1317,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "15-18 m²",
+   "beds": "1 double bed in each room",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "10 min",
+   "centre": "~3.1 km"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Hongqiao station 13:37: metro Line 2 to People's Square, Line 1 two stops to Shanghai Railway Station, then about 10 min walk; about 50 min. Taxi about 25-30 min."
+   ]
+  ],
+  "good": [
+   "Cheapest windowed two-room option found (NZ$436 vs Homeinn Daning NZ$460), opened 2025 with a 9.5 rating, and a 10 min walk to Shanghai station for the Suzhou train."
+  ],
+  "watch": [
+   "Area is the station district: busy, not scenic",
+   "English name says Home inn neo but the Chinese sign reads Manfei Hotel (曼菲酒店); show the Chinese name to taxis",
+   "Metro walk is about 10 min, not at the door"
+  ],
+  "privacy_note": "Two separate queen rooms with windows, each with its own shower room; same hotel, floors 2-4.",
+  "foreigners_ok": "yes",
+  "location_note": "Just south of Shanghai Railway Station: 10 min walk to the station for the Suzhou train, about 50 min by metro or 25-30 min by taxi from Hongqiao on arrival. Busy transport district rather than a sightseeing street; People's Square is 3 km (two metro stops).",
+  "cancel": "Free cancellation until 18:00 on 27 Dec 2026 (prepay). Some bigger room rates are non-refundable: pick the free-cancel rate.",
+  "rooms": {
+   "2 x Queen Room With Memory Foam Mattress": [
+    {
+     "room": "Queen Room With Memory Foam Mattress",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc1h12000i3rb0biB813_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4e12000i3ra3il02BD_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0e12000i3r7nub08E6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201r12000hr30vt47EAC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2z12000i3rbcze77D1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3q12000i3rabrn70A4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1c12000i3rapd88EF1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0205f12000hr320dt0F91_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5q12000i3r8t36438D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1812000i3raq3b1C64_R_960_660_R5_D.jpg"
+     ],
+     "area": "15–18㎡",
+     "beds": "1 double bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 x Zero Pressure Superior Double Bed Room A": [
+    {
+     "room": "Zero Pressure Superior Double Bed Room A (Mobile Screen Casting + Smart Toilet + Zero Pressure Mattress)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0203o12000hr35yrj278E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0205e12000hr372cr38C6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4512000i3ra6h1B351_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6212000iwxh6mcA61F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5712000i3ra5r2CD06_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3912000i3r9xbr16DF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4f12000iwxeqjyBD86_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0206p12000hr35zqt4826_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5312000i3rc8fz0D44_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231g12000rqlnogw7BC6_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–22㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sh-qingmu-laoximen": {
+  "name": "Qingmu Select Hotel",
+  "full": "Qingmu Select Hotel (Shanghai Chenghuangmiao Laoximen Subway Station)",
+  "local": "清沐精选酒店(上海城隍庙老西门地铁站店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc0512000tf9vv4vA0F9_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6p12000cmk3jku65BA_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4q12000cmk0qoiFED5_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6i12000cmk1850C29D_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5x12000cmjyafnB84C_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5v12000cmk0k8f03A6_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.0,
+  "reviews": 1639,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "14-16 + 18-20 m²",
+   "beds": "couple: 1 double bed; Casper: 2 single beds",
+   "baths": "private in each",
+   "window": "Couple: window onto hallway; Casper: real window",
+   "metro": "6 min",
+   "centre": "~1.8 km"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Hongqiao station 13:37: metro Line 10 straight to Laoximen (no change), about 40 min, then 6 min walk. Taxi about 30 min."
+   ]
+  ],
+  "good": [
+   "Cheaper than the Homeinn Daning pick (NZ$407 vs NZ$460) with breakfast included and on Line 10 straight to Hongqiao, but the couple's queen room only has a hallway window."
+  ],
+  "watch": [
+   "Queen rooms only have hallway windows; the windowed rooms have twin beds",
+   "Some windowed room types show only 1-2 left",
+   "Older hotel (2017)"
+  ],
+  "privacy_note": "Two separate rooms, each with its own bathroom; cheapest windowed set-up puts the couple in a queen room (hallway window) and Casper in a windowed twin room.",
+  "foreigners_ok": "yes",
+  "location_note": "Old-town edge: about 15 min walk to Yu Garden and the City God Temple, 20 min to Xintiandi; Line 10 runs straight to Hongqiao station (about 40 min) so no changes with bags on either day.",
+  "cancel": "Free cancellation until 14:00 on 27 Dec 2026 (prepay). Rates carry a 'First stay deal' label.",
+  "rooms": {
+   "Cozy Queen + Deluxe 2-bed": [
+    {
+     "room": "Cozy Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc6i12000cmk1850C29D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0j12000cmk16ff66B1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0j12000cmk19fk93CC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3012000cmk185r5B9C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0q12000cmk0xed018F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5p12000cmk14hk7826_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233h224x96imrc9i88D3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233j224x98mbb46m02E4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234u12000u9uj1faC64D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232u12000f56d8k440A7_R_960_660_R5_D.jpg"
+     ],
+     "area": "14–16㎡",
+     "beds": "1 double bed",
+     "window": "Window(s) face hallway",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    },
+    {
+     "room": "Deluxe 2-bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc6a12000cmk0r4n00F2_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD07120009f8kdfcED86_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5e12000cmk0r4k3A34_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6l12000cmk0qq3B49B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0412000cmk0rkb8717_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232l224x9ad6lylh36F1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235e224x9aoqlctb8B8C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232a224x9aoqhssz56D6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230l12000ifk63qh7492_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230e12000ifk33qg4CA8_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–20㎡",
+     "beds": "2 single beds",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 x Deluxe 2-bed Room": [
+    {
+     "room": "Deluxe 2-bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc6a12000cmk0r4n00F2_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD07120009f8kdfcED86_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5e12000cmk0r4k3A34_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6l12000cmk0qq3B49B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0412000cmk0rkb8717_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232l224x9ad6lylh36F1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235e224x9aoqlctb8B8C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232a224x9aoqhssz56D6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230l12000ifk63qh7492_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230e12000ifk33qg4CA8_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–20㎡",
+     "beds": "2 single beds",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 x Fashion Business Room": [
+    {
+     "room": "Fashion Business Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5x12000cmjyafnB84C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5h12000cmjy43z02AF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5u12000cmjy1fgB36C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6612000cmjy4q6FB82_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4g12000cmjya7tD4F8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2d12000cmjyafd148D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5d12000cmjxzf32603_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD07120009f8kdfcED86_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230x224x9ap9pp5aDBB4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233f224x9ap9rmew0CB5_R_960_660_R5_D.jpg"
+     ],
+     "area": "20–22㎡",
+     "beds": "2 single beds",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sh-asia-american-jingan": {
+  "name": "Asia-American Hotel",
+  "full": "Asia-American Hotel",
+  "local": "亚美酒店(上海展览中心静安寺地铁站店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/0200h12000b6w4ajm7551_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0200v12000b6w3qsu977E_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3z12000bgflx7mB509_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3p12000bh5a95xA3D7_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0612000bg4am0y46AB_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5e12000bg3pft08A51_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.1,
+  "reviews": 1525,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "15-18 m²",
+   "beds": "1 queen bed in each room",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "10 min",
+   "centre": "~2.5 km"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Hongqiao station 13:37: metro Line 2 straight to Jing'an Temple (no change), about 30 min, then about 10 min walk. Taxi about 25 min."
+   ]
+  ],
+  "good": [
+   "Windowed queen pair for NZ$477 (only NZ$17 over Homeinn Daning) in Jing'an on Line 2, straight to Hongqiao with no change."
+  ],
+  "watch": [
+   "Only 2 Business Queen rooms showed as left",
+   "Metro is about 10 min walk, not at the door",
+   "Cheaper room types have corridor-facing windows: book the Business Queen"
+  ],
+  "privacy_note": "Two separate queen rooms with windows on the same floor (floor 2), each with its own bathroom.",
+  "foreigners_ok": "yes",
+  "location_note": "Jing'an, opposite the Shanghai Exhibition Centre: about 10 min walk to Jing'an Temple and West Nanjing Road shopping; Line 2 runs straight to Hongqiao station (about 30 min).",
+  "cancel": "Free cancellation until 18:00 on 27 Dec 2026 (prepay).",
+  "rooms": {
+   "2 x Business Queen Room": [
+    {
+     "room": "Business Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc3p12000bh5a95xA3D7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3012000bh5aklcB30C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6c12000bh5b914AA8C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233l12000lju6ukmD5E7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233z12000irzyocn330C_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0230a224x98azh8ak0785_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235112000irzyf0u8D97_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0236r224x98azm8ug8FB0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230e12000nvxlnq1A62B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233y12000nvwzpqw0B48_R_960_660_R5_D.jpg"
+     ],
+     "area": "15–18㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "Business Queen + Double Room B": [
+    {
+     "room": "Business Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc3p12000bh5a95xA3D7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3012000bh5aklcB30C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6c12000bh5b914AA8C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233l12000lju6ukmD5E7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233z12000irzyocn330C_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0230a224x98azh8ak0785_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235112000irzyf0u8D97_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0236r224x98azm8ug8FB0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230e12000nvxlnq1A62B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233y12000nvwzpqw0B48_R_960_660_R5_D.jpg"
+     ],
+     "area": "15–18㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2",
+     "layout": null,
+     "smoking": "Non-smoking"
+    },
+    {
+     "room": "Double Room B",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc2212000bg3lc96B0AA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4s12000bg42tiqD0CF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6h12000bg4378g3D68_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233912000uns1qh176F9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230412000cuvc3lp8B19_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236a12000r6g3hswD637_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0237312000o15g8i1B5DE_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02345424x90l5vnfj8C8E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231312000olk50qnF14F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230k224x9b9xtana2E89_R_960_660_R5_D.jpg"
+     ],
+     "area": "11–13㎡",
+     "beds": "1 double bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sh-nihao-jiangning": {
+  "name": "Ni Hao Hotel",
+  "full": "Ni Hao Hotel (Shanghai Jiangning Road Subway Station)",
+  "local": "你好酒店(上海江宁路地铁站店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/0224j12000dg9mr5o68D5_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0201n120008yo8kuv5C6A_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3x12000f8cq9aeAD80_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2912000tdqsplb72CE_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3o12000f8cqknjAAE0_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5n12000tfyhy7yE039_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.4,
+  "reviews": 1163,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "18 m²",
+   "beds": "1 queen bed in each room",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "1 min",
+   "centre": "~3.6 km"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Hongqiao station 13:37: Line 2 to West Nanjing Road, change to Line 13 two stops to Jiangning Road; about 40 min. Taxi about 25 min."
+   ]
+  ],
+  "good": [
+   "Bigger windowed rooms (18 m2) than Homeinn Daning for NZ$27 more, metro at the door and a short taxi to Shanghai station."
+  ],
+  "watch": [
+   "Not on Line 2/10, so one change to reach Hongqiao",
+   "Cancel deadline is the night before arrival (23:00, 26 Dec)",
+   "Cheapest 'Double Bed Room' is windowless: avoid it"
+  ],
+  "privacy_note": "Two separate windowed queen rooms, 18 m2 each, own bathroom each; same hotel.",
+  "foreigners_ok": "yes",
+  "location_note": "North side of Suzhou Creek, right on top of Jiangning Road metro: 1.5 km (10 min taxi) to Shanghai station for the Suzhou train, about 15 min by metro to West Nanjing Road and People's Square.",
+  "cancel": "Free cancellation until 23:00 on 26 Dec 2026 (prepay).",
+  "rooms": {
+   "2 x Business Double Room": [
+    {
+     "room": "Business Double Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc2912000tdqsplb72CE_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5t12000f8csw7sF32B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4r12000tdqqf7r32AD_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6x12000tat62pkB023_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3f12000f8cslkw091C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5n12000tfyhy7yE039_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235j12000tu1duah5A06_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233112000tvztpbmEFDC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234t12000ucvh8zu2966_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233y12000tw0b263094B_R_960_660_R5_D.jpg"
+     ],
+     "area": "18㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 x Superior Double Bed Room with Mobile Screen Casting": [
+    {
+     "room": "Superior Double Bed Room with Mobile Screen Casting",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc2v12000f8crsqcE649_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3o12000f8cqknjAAE0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3x12000f8cq9aeAD80_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD7012000aycjtddEBDA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3d12000f8cqpxkF644_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1812000f8cqu9n01DE_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6012000f8crmu8FCDF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236612000nkvtwlxF991_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231g12000pygl4wv8B2F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234u12000qvi10h23A29_R_960_660_R5_D.jpg"
+     ],
+     "area": "20㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sh-homeinn-ease-laoximen": {
+  "name": "Homeinn Ease",
+  "full": "Homeinn Ease Hotel (Shanghai Yu Garden Laoximen Subway Station)",
+  "local": "如家驿居酒店(上海豫园老西门地铁站店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/0200g12000i15ibewC1EC_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0202w12000i15rfr10D9E_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0206x12000i15pkmj072D_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1u12000i1z3l4dF0B2_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0201l12000i21nk3mEABA_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3i12000i1z1sujAC14_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.5,
+  "reviews": 947,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "12 m²",
+   "beds": "1 double bed in each room",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "3 min",
+   "centre": "~1.6 km"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Hongqiao station 13:37: metro Line 10 straight to Laoximen (no change), about 40 min, then 3 min walk (exit 7 per reviews). Taxi about 30 min."
+   ]
+  ],
+  "good": [
+   "Same money as the Daning pick plus NZ$29, but a 2025 hotel rated 9.5 three minutes from Line 10, which runs straight to Hongqiao and Yu Garden."
+  ],
+  "watch": [
+   "Rooms are small (11-14 m2)",
+   "Windowed rooms showed 'Our last 1!': may sell out",
+   "Hotel is on the 5th floor of a mixed building"
+  ],
+  "privacy_note": "Two separate windowed queen rooms, each with its own bathroom; small (12 m2).",
+  "foreigners_ok": "yes",
+  "location_note": "3 min from Laoximen metro on the edge of the old town: about 15 min walk to Yu Garden and the Bund side, 20 min to Xintiandi; Line 10 straight to Hongqiao station (about 40 min).",
+  "cancel": "Free cancellation until 18:00 on 27 Dec 2026 (prepay).",
+  "rooms": {
+   "2 x Superior Queen Room": [
+    {
+     "room": "Superior Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0204h12000i21fqz77212_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201l12000i21nk3mEABA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0202x12000i21idb530EC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0o12000i1z1o13EF07_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204o12000i21j9s9E9F4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3i12000i1z1sujAC14_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231412000sd0tjkt8B16_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231m424x9b9wxrsj705F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236f12000ml0445x8953_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236h12000in5duviC694_R_960_660_R5_D.jpg"
+     ],
+     "area": "12㎡",
+     "beds": "1 double bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 5",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "Superior Queen + Queen Room": [
+    {
+     "room": "Superior Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0204h12000i21fqz77212_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201l12000i21nk3mEABA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0202x12000i21idb530EC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0o12000i1z1o13EF07_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204o12000i21j9s9E9F4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3i12000i1z1sujAC14_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231412000sd0tjkt8B16_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231m424x9b9wxrsj705F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236f12000ml0445x8953_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236h12000in5duviC694_R_960_660_R5_D.jpg"
+     ],
+     "area": "12㎡",
+     "beds": "1 double bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 5",
+     "layout": null,
+     "smoking": "Non-smoking"
+    },
+    {
+     "room": "Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc1u12000i1z3l4dF0B2_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204s12000i21j2gpABC7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6n12000i1z3dy47403_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0205q12000i21xf7q3011_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233q224x97he32je4482_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230o224x9bivv04z7C2C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231k224x98yoqjvcBDE7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230a12000iywt69zF6BF_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0235c224x9b6h4lk8CE98_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232q224x909gyqu74734_R_960_660_R5_D.jpg"
+     ],
+     "area": "11㎡",
+     "beds": "1 double bed",
+     "window": "No windows",
+     "floor": "Floor: 5",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sh-homeinn-neo-wukang": {
+  "name": "Homeinn neo Wukang",
+  "full": "Homeinn (Shanghai Huaihaizhong Road WuKang Building)",
+  "local": "如家酒店·neo(上海淮海中路武康大楼店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc0p12000f1wq83mA3E1_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0912000f1wqkt61A14_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4v12000f1wyvllE4B5_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2f12000f4npmo5168C_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1x12000f1wx16hC405_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0o12000f4npqfj64B5_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.5,
+  "reviews": 3551,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "13-17 m²",
+   "beds": "1 double bed in each room",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "7 min",
+   "centre": "~5.0 km"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Hongqiao station 13:37: metro Line 10 straight to Jiaotong University (no change), about 25 min, then 7 min walk. Taxi about 20 min (Hongqiao is 9.8 km away per Trip.com)."
+   ]
+  ],
+  "good": [
+   "Clearly nicer area (Wukang Road, French Concession) and all-windowed 2023 rooms rated 9.5 from 3,551 reviews, for NZ$89 more than Daning, with Line 10 direct to Hongqiao."
+  ],
+  "watch": [
+   "Further from the Bund/Yu Garden (about 25 min by metro)",
+   "Reception is on the 3rd floor of a lane building",
+   "Shanghai station departure would need a 20 min taxi"
+  ],
+  "privacy_note": "Two separate windowed rooms, each with its own bathroom; every room type here has a window.",
+  "foreigners_ok": "yes",
+  "location_note": "Former French Concession next to the Wukang Building: tree-lined streets, cafes and Anfu Road on the doorstep; the closest of the picks to Hongqiao (Line 10 direct, about 25 min). The Bund is about 25 min by metro.",
+  "cancel": "Free cancellation until 18:00 on 27 Dec 2026 (prepay).",
+  "rooms": {
+   "2 x Queen Room": [
+    {
+     "room": "Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc3d12000f1wozhc3857_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2t12000f1wpt6q751F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0312000f1wpjmr106E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4m12000f1wx8g1857F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231512000uix86d643A2_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234s12000hqxthdcE0E0_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0233412000sxnlikq71A3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231f12000lj1jvh5CB36_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234612000s6b0t70F286_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230m12000s76e7tuC5BE_R_960_660_R5_D.jpg"
+     ],
+     "area": "13–17㎡",
+     "beds": "1 double bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 3,5",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 x Business Queen Room": [
+    {
+     "room": "Business Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc0p12000f4np6ob5143_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0o12000f4npqfj64B5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4z12000f4np1zs6A1F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2f12000f4npmo5168C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236g424x99nyc2wnB895_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233g12000sjdygkk0A15_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0232t224x9b81w6u0F27D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230512000tym7cmhE230_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234w224x90rnhds45B1E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230o12000udurp914DE0_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–23㎡",
+     "beds": "1 double bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 3,5",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 x Peaceful Sleep Double Bed Room": [
+    {
+     "room": "Peaceful Sleep Double Bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5z12000f1wt4np0128_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6912000f1wtwa7787B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4812000f1wtv3rB815_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5i12000f1wu082683D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc7112000f1wweal2E03_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3312000f1wx422FE40_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4v12000f1wyvllE4B5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3l12000f1wzgk29F84_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230u12000ups35nwC570_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232512000mvkuf7sA939_R_960_660_R5_D.png"
+     ],
+     "area": "25–30㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 3,5",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sh-sushi-boutique-huaihai": {
+  "name": "Sushi Boutique Hotel",
+  "full": "Sushi Boutique Hotel (Huaihai Middle Road Metro Station)",
+  "local": "宿适精选酒店(上海淮海中路地铁站店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc4d12000l5g6q2668C8_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1o12000l5g72a6AC01_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0t12000l4dkrmw53B3_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2p12000l4ce0bpEECA_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3f12000l4bbc5u0F85_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200u0u000000jd4jpED4F_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.4,
+  "reviews": 1265,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "20 m²",
+   "beds": "1 double bed in each room",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "3 min",
+   "centre": "~1.9 km"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Hongqiao station 13:37: Line 10 straight to South Shaanxi Road (about 30 min), then about 9 min walk; or Line 2 + Line 13. Taxi about 25 min."
+   ]
+  ],
+  "good": [
+   "The splurge: 20-25 m2 windowed rooms with fridge and washing machine in a quiet French Concession lane, for NZ$251 more than Daning (still under NZ$250/night)."
+  ],
+  "watch": [
+   "Check-in from 16:00, later than the 13:37 arrival (leave bags)",
+   "Most expensive of this round",
+   "Older building (2017, renovated 2019)"
+  ],
+  "privacy_note": "Two separate windowed rooms of 20 m2 (or 25 m2), each with its own bathroom; small 36-room boutique hotel.",
+  "foreigners_ok": "yes",
+  "location_note": "Sinan Road, a quiet lane in the French Concession between Huaihai Road shopping and Xintiandi (about 10 min walk); South Shaanxi Road metro gives Line 10 to Hongqiao and Line 1 to Shanghai station.",
+  "cancel": "Free cancellation until 20:00 on 27 Dec 2026 (prepay). Rates carry a 'First stay deal' label.",
+  "rooms": {
+   "2 x Business Double Room": [
+    {
+     "room": "Business Double Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc0p12000l4bcvqyD961_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3f12000l4bbc5u0F85_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5s12000l4b9g2e7081_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4l12000l4bdkj89994_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6e12000l4bdnsc1916_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1112000l4bfn68EE66_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0f12000l4d4zl5AD1A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc7112000l5fxcoxECF5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0203h12000cqyz2l87A64_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236112000loe4af890FB_R_960_660_R5_D.jpg"
+     ],
+     "area": "20㎡",
+     "beds": "1 double bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 x Superior Double Room": [
+    {
+     "room": "Superior Double Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200v0u000000jo823A07D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5l12000l4bwnaqA2BD_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20010u000000jq3kxBC41_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200g0u000000jdv9mECB7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6f12000l4brdjiA6C1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0x12000l4bsagq1614_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6g12000l4bsakb2AD1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4n12000l4bsv3q2370_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0712000l4btjw49268_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1t12000l4bv62bE4CD_R_960_660_R5_D.jpg"
+     ],
+     "area": "25㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 3-4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sz-dengni-jiuxueqian": {
+  "name": "Deng Ni Hotel",
+  "full": "Deng Ni Hotel (Suzhou Guanqian Pedestrian Street Pingjiang Road Branch)",
+  "local": "等你酒店(苏州观前街平江路店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc3m12000dkex94zB3CE_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2112000slza1nmF07F_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2b12000dkevys54E7B_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4612000slyy7s3C04A_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0l12000slyyuhcCFEA_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1i12000swale2s9621_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.6,
+  "reviews": 2350,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "15-18 m²",
+   "beds": "1 queen bed in each",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "3 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Suzhou station (~10:30): taxi/Didi about 2.8 km, roughly 10-15 min. Check-in from 14:00; luggage storage free."
+   ]
+  ],
+  "good": [
+   "Only NZ$89 more than GALORY for the whole stay, with windowed rooms, a 2024 build and 2,350 reviews at 9.6, between Guanqian Street and Pingjiang Road."
+  ],
+  "watch": [
+   "Small rooms (15-18 m2), tatami-style platform bed in the cheapest type",
+   "Some reviews mention noise insulation and room size",
+   "Only one key card per room (a reviewer flagged it)"
+  ],
+  "privacy_note": "Two queen rooms with windows, each with its own bathroom, floors 2-4.",
+  "foreigners_ok": "yes",
+  "location_note": "In the lanes between Guanqian Street (190 m) and the south end of Pingjiang Road canal street (240 m); Xuanqiaoxiang metro 3 min walk; Humble Administrator's Garden about 15 min walk. Suzhou station about 10-15 min by taxi.",
+  "cancel": "Free cancellation before 12:00 on 30 Dec 2026 (prepay).",
+  "rooms": {
+   "2 × Leisure Enjoyment | Tatami Double Bed Room": [
+    {
+     "room": "Leisure Enjoyment | Tatami Double Bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc5o12000slyvern6850_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4712000slyvze22DA5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3v12000dkewv52CC56_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0112000slyw3jmA1F1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6x12000dkew6yoE0F8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3q12000dkew2ke12BF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3i12000slyx50mC9AD_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5f12000slz1yow4252_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235b12000real7q3F482_R_960_660_R5_D.webp",
+      "https://ak-d.tripcdn.com/images/0235x12000m0h9rb95D7C_R_960_660_R5_D.jpg"
+     ],
+     "area": "15–18㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-4",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ],
+   "2 × Guestroom - City-View (Double Bed)": [
+    {
+     "room": "Guestroom - City-View (Double Bed)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc4w12000slyzkbt9C18_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4612000slyy7s3C04A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0l12000slyyuhcCFEA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5912000slyyiw0E503_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2b12000dkevys54E7B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0p12000slyyf53D137_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6g12000slyxy9gA3F6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2812000slyy7qpE0B9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5x12000slyyiu9D509_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4j12000slyz6feCE6B_R_960_660_R5_D.jpg"
+     ],
+     "area": "16–20㎡",
+     "beds": "1 queen bed",
+     "window": "City view",
+     "floor": "Floor: 2-4",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ],
+   "2 × City-View Jingyi Twin Room": [
+    {
+     "room": "Leisure Enjoyment | City-View Jingyi Twin Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc3t12000slz41nqE28B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2w12000slz41nh6486_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc7112000slz2rcs7780_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2612000slz3x0t7144_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0912000slz3y450628_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1w12000dkeutobD3B7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6h12000sm0rg0hC7FA_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231s12000pzcw3kx6D78_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236312000sr4v28nF6F3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235u12000enbcvm46D8F_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–22㎡",
+     "beds": "2 single beds",
+     "window": "City view",
+     "floor": "Floor: 2-4",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ]
+  }
+ },
+ "sz-pace-leqiao": {
+  "name": "Pace",
+  "full": "Pace (Suzhou Guanqian Street Leqiao Subway Station)",
+  "local": "沛喜酒店(苏州观前街乐桥地铁站店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/200v15000000yibn6B816_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200c160000010f95qD64C_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/2005160000010f46lB9D8_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200n160000010boka5AEB_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200v160000010no429BA9_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200q160000010dw6102CE_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.6,
+  "reviews": 1391,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "18-20 m²",
+   "beds": "1 queen bed in each",
+   "baths": "private in each",
+   "window": "City view",
+   "metro": "2 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Suzhou station (~10:30): Line 4 south to Leqiao, then 2 min walk (about 20 min); or taxi about 3.8 km, 15 min."
+   ]
+  ],
+  "good": [
+   "Windowed pair for NZ$396 on a metro interchange with a direct line to Suzhou station; easiest arrival and departure of the cheap options."
+  ],
+  "watch": [
+   "Guanqian Street is 520 m but Pingjiang Road canal street is about 2 km (taxi or metro)",
+   "Older build (2019) than Deng Ni or Jisu",
+   "Cheapest Light Enjoy room has only 1 left"
+  ],
+  "privacy_note": "Two city-view queen rooms, each with its own bathroom, floors 2-7.",
+  "foreigners_ok": "yes",
+  "location_note": "South side of the Guanqian Street shopping area (520 m), right on Leqiao metro (2 min walk); Pingjiang Road canal street about 2 km, Shiquan Street 1.6 km. Suzhou station about 20 min on Line 4 or 15 min by taxi.",
+  "cancel": "Free cancellation before 18:00 on 30 Dec 2026.",
+  "rooms": {
+   "2 × Boutique Queen Bed Room": [
+    {
+     "room": "Boutique Queen Bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200n160000010boesEF07_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200f160000010cmzaA24A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200d160000010b4z156E3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200l160000010cs7a0C9D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2001160000010pjjdCCD5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2009160000010f0rn77E7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201d120008ur0o1j84D9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200v160000010nnyl1668_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200c160000010f9fy071B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2005160000010f4h9FA20_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–20㎡",
+     "beds": "1 queen bed",
+     "window": "City view",
+     "floor": "Floor: 2-7",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "Light Enjoy Queen + Boutique Queen": [
+    {
+     "room": "Light Enjoy Queen Bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200t160000010cnwv51F5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200m160000010m0081C54_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200l160000010cs4mCBAB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200f160000010cmvv6B5D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200g160000010db2oA174_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200e160000010fd6o1CD4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200e160000010fd6a7C1A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200p160000010bqy5DD55_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200t11000000rh7ycFEC0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200b160000010f062BF4F_R_960_660_R5_D.jpg"
+     ],
+     "area": "15–20㎡",
+     "beds": "1 queen bed",
+     "window": "City view",
+     "floor": "Floor: 2-7",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    },
+    {
+     "room": "Boutique Queen Bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200n160000010boesEF07_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200f160000010cmzaA24A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200d160000010b4z156E3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200l160000010cs7a0C9D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2001160000010pjjdCCD5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2009160000010f0rn77E7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0201d120008ur0o1j84D9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200v160000010nnyl1668_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200c160000010f9fy071B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2005160000010f4h9FA20_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–20㎡",
+     "beds": "1 queen bed",
+     "window": "City view",
+     "floor": "Floor: 2-7",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 × Boutique Twin Room": [
+    {
+     "room": "Boutique Twin Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/200a160000010dxx06416_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2002160000010jp88A26A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200n160000010boi56A98_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200u160000010clbvA8FB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200v160000010no1rC63C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200d160000010b52p0C47_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2004160000010blpj096A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0582x12000spug0rp270B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/200s160000010jhy41252_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/2002160000010jp8d29A3_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–20㎡",
+     "beds": "2 single beds",
+     "window": "City view",
+     "floor": "Floor: 2-7",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sz-jisu-lindun": {
+  "name": "Jisu Hotel",
+  "full": "Jisu Hotel (Suzhou Zhuozheng Garden Suzhou Museum Subway Station Pingjiang Street)",
+  "local": "吉苏酒店(苏州拙政园苏博地铁站平江路店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc4e12000unycrb5F112_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6m12000t3enh38DDD6_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0p12000uj195ki64C3_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0s12000ujedqyb324E_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4112000dy0ha3i7DC6_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.5,
+  "reviews": 966,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "20-22 m²",
+   "beds": "1 queen bed in each",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "6 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Suzhou station (~10:30): taxi about 2.6 km, 10 min. Check-in from 14:00."
+   ]
+  ],
+  "good": [
+   "Windowed pair right on Pingjiang Road and by the Museum/Humble Administrator's Garden for NZ$155/night, cheaper than every old-town pair on the shortlist except GALORY."
+  ],
+  "watch": [
+   "The cheapest room type (Caiwei, NZ$395 for two) has no window; the windowed pair is NZ$465",
+   "Low floors only (2-3)",
+   "Few rooms, so 'last 2/3' warnings on every type"
+  ],
+  "privacy_note": "Two windowed queen rooms (Luming), each with its own bathroom, floors 2-3.",
+  "foreigners_ok": "yes",
+  "location_note": "On Lindun Road at the north end of Pingjiang Road canal street (under 100 m); Suzhou Museum 6 min walk, Humble Administrator's Garden 8 min, Guanqian Street 1.2 km. Suzhou station about 10 min by taxi.",
+  "cancel": "Free cancellation before 14:00 on 30 Dec 2026.",
+  "rooms": {
+   "2 × Luming Exquisite Double Bed Room": [
+    {
+     "room": "Luming Exquisite Double Bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc6x12000unyl14577C6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5412000unymbfe2575_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2w12000unymbsvEB6E_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/1mc4p12000unyl64z869B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3g12000unykul29A9D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236712000m63mso2193A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234l12000hcgzlplF7D7_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230h12000ezbbxzo385C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232b12000rhmh5rf71BC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233b12000udvkbqz545D_R_960_660_R5_D.jpg"
+     ],
+     "area": "20–22㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 × Caiwei Cozy Double Bed Room": [
+    {
+     "room": "Caiwei Cozy Double Bed Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc0912000uny1zr07C76_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/1mc1e12000uny23o9AAEB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2n12000uny25kpCB7B_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/1mc4d12000uny1w5t5F36_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/0232h12000sewl1t6BE7B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232y12000jwd5acoF534_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230s12000kj1i0cn66AC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234l12000sex29zs5152_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234m12000h7fnpnoBA92_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233e12000l2jdww2F682_R_960_660_R5_D.jpg"
+     ],
+     "area": "16–18㎡",
+     "beds": "1 queen bed",
+     "window": "No windows",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sz-tianhou-zhenzhu": {
+  "name": "Tianhou Hotel",
+  "full": "Tianhou Hotel (Guanqian Street Pingjiang Road)",
+  "local": "苏州·Tianhou天逅酒店(观前街平江路店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc4112000ts229jc8F86_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1j12000rz4hg3u862B_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4212000m9c2bg6307B_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6j12000ba4vq6f3F89_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1x12000ba4vw999718_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.6,
+  "reviews": 1589,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "18-25 m²",
+   "beds": "1 queen bed in each",
+   "baths": "private in each",
+   "window": "City view",
+   "metro": "5 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Suzhou station (~10:30): taxi about 3.6 km, 15 min. Check-in from 15:00."
+   ]
+  ],
+  "good": [
+   "Cheapest windowed, free-cancel pair found (NZ$379) right on Guanqian Street, rated 9.6."
+  ],
+  "watch": [
+   "The cheap 'Featured Member Smart Room' types are windowless with a futon bed: do not pick those",
+   "Opened 2011 (renovated 2019), older than the other picks",
+   "Check-in only from 15:00; free cancellation ends 12:00 on 29 Dec"
+  ],
+  "privacy_note": "Two city-view queen rooms on floors 5-6, each with its own bathroom.",
+  "foreigners_ok": "yes",
+  "location_note": "In a lane just off Guanqian Street (under 100 m); Pingjiang Road canal street 8 min walk; Chayuanchang metro 5 min. Suzhou station about 15 min by taxi.",
+  "cancel": "Free cancellation before 12:00 on 29 Dec 2026 (pay nothing until 26 Dec).",
+  "rooms": {
+   "2 × Qingxin Large Screen Cozy Room": [
+    {
+     "room": "Qingxin Large Screen Cozy Room (Featured Member + Disposable Towel + Zero Pressure Mattress)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc6j12000ba4vq6f3F89_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1x12000ba4vw999718_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0712000bbvy10c6930_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2m12000ba4w2zu99C3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1p12000ba4vqdj2FF0_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0206z12000babbsjuE17E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4a12000ba4w0hcD521_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/20011e000001g429e9DD2_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0234y12000lmlbtjh2491_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235h12000sdemol6AD60_R_960_660_R5_D.jpg"
+     ],
+     "area": "18–25㎡",
+     "beds": "1 queen bed",
+     "window": "City view",
+     "floor": "Floor: 5-6",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ],
+   "2 × Qingxin Large Screen Twin Room": [
+    {
+     "room": "Qingxin Large Screen Twin Room (Featured Member + Disposable Towel + Public Area Self-Service Laundry)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc0t12000rz4h20k9727_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0m12000rz4hgalFBDF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0n12000rz4gw6394B3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2312000rz4gv4j591D_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1j12000rz4hg3u862B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0236312000tyye1ne55ED_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232b12000tz3hc7q6E1D_R_960_660_R5_D.png",
+      "https://ak-d.tripcdn.com/images/02344424x9bb42o1r9D0C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232x224x9bezi7m7CD1E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02306224x9bezewpj4BC3_R_960_660_R5_D.jpg"
+     ],
+     "area": "20–25㎡",
+     "beds": "2 single beds",
+     "window": "City view",
+     "floor": "Floor: 5-6",
+     "layout": null,
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
+ },
+ "sz-city-unrefined-jade": {
+  "name": "City Unrefined Jade Hotel",
+  "full": "City Unrefined Jade Hotel",
+  "local": "CITY·璞玉酒店(苏州观前街平江路店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/0203j12000816f058CF93_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0AD2b12000axq2tfa192E_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0AD0w12000axsrejn34D0_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0205m120008qfs5ig7A9B_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0201n1200084dzwaa1B35_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3a12000stymosk0882_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.6,
+  "reviews": 5163,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "20-25 m²",
+   "beds": "1 queen bed in each",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "6 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Suzhou station (~10:30): taxi about 2.5 km, 10 min. Check-in from 14:00."
+   ]
+  ],
+  "good": [
+   "The 'nicer' option: bigger windowed rooms and 5,163 reviews at 9.6 by Pingjiang Road, for about the price of Jinling Aster (NZ$626) but inside the old town."
+  ],
+  "watch": [
+   "Premium: NZ$208/night, about double GALORY",
+   "Free cancellation ends earlier than most (14:00 on 27 Dec)",
+   "Low floors (2-3)"
+  ],
+  "privacy_note": "Two windowed queen rooms (20-25 m2), each with its own bathroom.",
+  "foreigners_ok": "yes",
+  "location_note": "On Baita West Road, 110 m from Pingjiang Road canal street; Suzhou Museum 8 min walk, Guanqian Street 680 m. Suzhou station about 10 min by taxi.",
+  "cancel": "Free cancellation before 14:00 on 27 Dec 2026 (pay nothing until 24 Dec).",
+  "rooms": {
+   "2 × Sui You Double Bed Room": [
+    {
+     "room": "Sui You Double Bed Room (Thermostatic Toilet, Screen Projection TV)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0202q120008qfrr9b4AB9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02061120008qfs8hj64E9_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02054120008qfs2bk55B4_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0AD1112000ay92fzc1E81_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0585r12000soin55l7535_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235b12000u1izgzg488A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233412000exdb8z56417_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233e224x9baatiuo00A1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235q12000hs7skrj8758_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0231912000kepwjn59B46_R_960_660_R5_D.jpg"
+     ],
+     "area": "20–25㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ],
+   "2 × Qing Man Double Bed Room": [
+    {
+     "room": "Qing Man Double Bed Room (Heated Toilet, Screen Projection Tv)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0205d12000816dbgzE4DB_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200112000816diryF477_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200x12000816dqei59F3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200x12000816dpvq8B46_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204h12000816dlm5DAE1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0200x12000816dkmcB898_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/02030120008qfscc61925_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0206912000816dbg4C509_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0204h12000816difm7586_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0203l12000816dc52DEEB_R_960_660_R5_D.jpg"
+     ],
+     "area": "30–35㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 2-3",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ]
+  }
+ },
+ "sz-zizi-zhuangyuan": {
+  "name": "Zizi Hotel Zhuangyuan Mansion",
+  "full": "Zizi Hotel Zhuangyuan Mansion (Zhuozhengyuan Branch, Guanqian Street, Suzhou)",
+  "local": "绛紫JIANGZI·HOTEL状元宅邸(苏州观前街拙政园店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc3y12000ankuk5m0B4C_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1l12000itcwkbw3336_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1w12000itcvmcg6C78_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4i12000bofn61uFF8B_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0p12000anwbuz45E1B_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0e12000arhmev8CA97_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.6,
+  "reviews": 2168,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "16-22 m²",
+   "beds": "1 queen bed in each",
+   "baths": "private in each",
+   "window": "Yes",
+   "metro": "7 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Suzhou station (~10:30): taxi about 1.9 km, under 10 min (closest pick to the station)."
+   ]
+  ],
+  "good": [
+   "Heritage-style courtyard hotel nearest the station, offering both a two-room pair and a 2-bedroom suite."
+  ],
+  "watch": [
+   "Two queen rooms cost NZ$571, a premium over Deng Ni/Pace",
+   "The 2-bedroom suite (NZ$553) has only one bathroom and is the last one",
+   "Guanqian Street is about 1 km"
+  ],
+  "privacy_note": "Two windowed queen rooms with own bathrooms; alternative 2-bedroom suite (2 queen bedrooms, 1 bathroom) for NZ$553.",
+  "foreigners_ok": "yes",
+  "location_note": "Courtyard mansion on Baita West Road, 590 m from Pingjiang Road and about 1 km from Guanqian Street; Humble Administrator's Garden 1.5 km. Suzhou station under 10 min by taxi, the shortest run of all picks.",
+  "cancel": "Free cancellation before 18:00 on 29 Dec 2026 (pay nothing until 26 Dec).",
+  "rooms": {
+   "2 × Queen Room": [
+    {
+     "room": "Queen Room",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/0582812000sn66taz1054_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6p12000ddhd2zg2B65_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6q12000bleqz9249E6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0p12000anwbuz45E1B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc5212000ddhcxps012B_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc0i12000ddhd2zi11E6_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0202712000a4czyc54042_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0235712000to048s38BE3_R_960_660_R5_D.webp",
+      "https://ak-d.tripcdn.com/images/0234j12000srjegdu9C2C_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233y12000cshzhclAFD2_R_960_660_R5_D.jpg"
+     ],
+     "area": "16–22㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 1-4",
+     "layout": null,
+     "smoking": "Non-smoking"
+    },
+    {
+     "room": "Queen Room With Terrace",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc1j12000bnclgxoE1CD_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6t12000dd6ctqi5D67_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4q12000bi6xt4e601F_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc3f12000bnclmde20A5_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0582j12000soj968h9BAC_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1k12000qxcmi0c43B3_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0583l12000soilpx0639A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0230l12000grjz0998A0A_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0232812000grk5hym587E_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/0233n12000ga05ltv4A96_R_960_660_R5_D.jpg"
+     ],
+     "area": "30–38㎡",
+     "beds": "1 queen bed",
+     "window": "Has window(s)",
+     "floor": "Floor: 3",
+     "layout": null,
+     "smoking": "Some non-smoking rooms"
+    }
+   ]
+  }
+ },
+ "sz-zhuozheng-xinyuan": {
+  "name": "Zhuozheng Xinyuan Homestay",
+  "full": "Zhuozheng Xinyuan Homestay (Suzhou Pingjiang Road Humble Administrator's Garden)",
+  "local": "拙政馨院民宿(苏州平江路拙政园店)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/0200n12000u45yzcaDCCF_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3f12000u473kyu13DB_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1k12000u4741t1531C_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0o12000u4736s80B5B_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5712000u46xo1856C3_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.8,
+  "reviews": 83,
+  "spec": {
+   "layout": "2-bed flat",
+   "size": "80 m²",
+   "beds": "Bedroom 1: 1 queen; Bedroom 2: 1 double",
+   "baths": "2 private bathrooms",
+   "window": "Large windows, city/courtyard view",
+   "metro": "11 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "From the train",
+    "Suzhou station (~10:30): taxi about 3.6 km, 15 min (lane may need a short walk from the drop-off)."
+   ]
+  ],
+  "good": [
+   "Cheapest 2-bedroom, 2-bathroom flat found in the old town (NZ$463), NZ$72 under Whisper and on Pingjiang Road itself."
+  ],
+  "watch": [
+   "Only 83 reviews and a 7-room homestay",
+   "30-minute cancellation window: effectively non-refundable once booked",
+   "Only one suite left; metro 11 min walk"
+  ],
+  "privacy_note": "Private 2-bedroom, 2-bathroom courtyard suite (80 m2), ground floor.",
+  "foreigners_ok": "yes",
+  "location_note": "In a lane off Pingjiang Road canal street (under 100 m); Humble Administrator's Garden about 15 min walk, Guanqian Street 1.9 km. Suzhou station about 15 min by taxi.",
+  "cancel": "30-minute cancellation window only (non-refundable after that).",
+  "rooms": {
+   "Rui Jin Two-Bedroom Two-Bathroom Suite": [
+    {
+     "room": "Rui Jin Private Family Exclusive Two-Bedroom Two-Bathroom Suite (Large Windows + Bright Courtyard)",
+     "photos": [
+      "https://ak-d.tripcdn.com/images/1mc4l12000twh4i6xEB08_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4i12000tvr37x92143_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2c12000tvr30ap08A8_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2e12000tw8g3p3B5B1_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1w12000tvr2vbw3410_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2012000tvr33heF969_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc1l12000tvrfj7855CE_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc6e12000tvrfg576ABF_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc4312000tvrf9g31088_R_960_660_R5_D.jpg",
+      "https://ak-d.tripcdn.com/images/1mc2j12000tvr30o11BF5_R_960_660_R5_D.jpg"
+     ],
+     "area": "80㎡",
+     "beds": "Bedroom 1: 1 queen bed; Bedroom 2: 1 double bed",
+     "window": "City view",
+     "floor": "Floor: 1",
+     "layout": "2 bedrooms, 2 bathrooms",
+     "smoking": "Non-smoking"
+    }
+   ]
+  }
  }
 }
