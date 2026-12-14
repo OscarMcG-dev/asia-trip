@@ -1,0 +1,6610 @@
+{
+ "generated": "2026-12-14T05:01:32.026Z",
+ "runner": "local",
+ "stays": {
+  "sh-homeinn-selected-daning": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=428135&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 233.54,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 237.44,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 273.62,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 313.7,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 233.54,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 237.44,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 273.62,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 313.7,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 184.82,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 224.9,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 188.72,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 265,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Family Room",
+       "guests": 3,
+       "total": 317.03,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Family Room",
+       "guests": 3,
+       "total": 320.93,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Family Room",
+       "guests": 3,
+       "total": 357.12,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Family Room",
+       "guests": 3,
+       "total": 397.2,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 205.7,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 209.6,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 245.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 285.86,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Business Queen Room",
+     "privacy": "separate_rooms",
+     "note": "25 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 411,
+      "perNight": 137,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 3,
+      "picked": [
+       {
+        "name": "Business Queen Room",
+        "qty": 2,
+        "total": 205.7
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 411,
+       "perNight": 137,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 3,
+       "picked": [
+        {
+         "name": "Business Queen Room",
+         "qty": 2,
+         "total": 205.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "note": "Cheaper room type",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 370,
+      "perNight": 123,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 5,
+      "picked": [
+       {
+        "name": "Queen Room",
+        "qty": 2,
+        "total": 184.82
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 370,
+       "perNight": 123,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 5,
+       "picked": [
+        {
+         "name": "Queen Room",
+         "qty": 2,
+         "total": 184.82
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Business Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      411
+     ]
+    ],
+    "2 × Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      370
+     ]
+    ]
+   }
+  },
+  "sh-yitel-railway-south": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=48533183&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 243.39,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 247.29,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 259.89,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 276.39,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior 2-bed Room",
+       "guests": 2,
+       "total": 282.96,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Superior 2-bed Room",
+       "guests": 2,
+       "total": 286.86,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 263.16,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 267.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 263.16,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 267.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 279.66,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 296.19,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 223.59,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 240.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 227.49,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 256.59,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Business Queen Room (prepay rate)",
+     "privacy": "separate_rooms",
+     "note": "15–18 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 487,
+      "perNight": 162,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+      "left": null,
+      "picked": [
+       {
+        "name": "Business Queen Room",
+        "qty": 2,
+        "total": 243.39
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 487,
+       "perNight": 162,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "left": null,
+       "picked": [
+        {
+         "name": "Business Queen Room",
+         "qty": 2,
+         "total": 243.39
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "note": "Cheaper room type",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 447,
+      "perNight": 149,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+      "left": null,
+      "picked": [
+       {
+        "name": "Queen Room",
+        "qty": 2,
+        "total": 223.59
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 447,
+       "perNight": 149,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "left": null,
+       "picked": [
+        {
+         "name": "Queen Room",
+         "qty": 2,
+         "total": 223.59
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Business Queen Room (prepay rate)": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      487
+     ]
+    ],
+    "2 × Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      447
+     ]
+    ]
+   }
+  },
+  "sh-citadines-xujiahui": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=760893&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Deluxe Executive Studio Apartment (Fridge, Washer Dryer Combo, Microwave, Small Kitchen)",
+       "guests": 2,
+       "total": 330.15,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Executive Studio Apartment (Fridge, Washer Dryer Combo, Microwave, Small Kitchen)",
+       "guests": 2,
+       "total": 334.05,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Executive Studio Apartment (Fridge, Washer Dryer Combo, Microwave, Small Kitchen)",
+       "guests": 2,
+       "total": 378.75,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Executive Studio Apartment (Fridge, Washer Dryer Combo, Microwave, Small Kitchen)",
+       "guests": 2,
+       "total": 413.48,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Executive Studio Apartment (Fridge, Washer Dryer Combo, Microwave, Small Kitchen)",
+       "guests": 2,
+       "total": 426.86,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Executive Studio Apartment (Fridge, Washer Dryer Combo, Microwave, Small Kitchen)",
+       "guests": 2,
+       "total": 474.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "DELUXE EXECUTIVE SINGLE ROOM WITH TWIN BEDS",
+       "guests": 2,
+       "total": 433.8,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "DELUXE EXECUTIVE SINGLE ROOM WITH TWIN BEDS",
+       "guests": 2,
+       "total": 509.4,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "DELUXE EXECUTIVE SINGLE ROOM WITH TWIN BEDS",
+       "guests": 2,
+       "total": 575.37,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Studio Deluxe",
+       "guests": 2,
+       "total": 300.08,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Deluxe",
+       "guests": 2,
+       "total": 348.68,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Deluxe",
+       "guests": 2,
+       "total": 303.98,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Deluxe",
+       "guests": 2,
+       "total": 376.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Deluxe",
+       "guests": 2,
+       "total": 396.77,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Deluxe",
+       "guests": 2,
+       "total": 436.65,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "One-Bedroom Deluxe",
+       "guests": 2,
+       "total": 575.4,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "One-Bedroom Deluxe",
+       "guests": 2,
+       "total": 707.34,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Studio Executive",
+       "guests": 2,
+       "total": 342.17,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Executive",
+       "guests": 2,
+       "total": 346.07,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Executive",
+       "guests": 2,
+       "total": 390.77,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Executive",
+       "guests": 2,
+       "total": 428.85,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Executive",
+       "guests": 2,
+       "total": 438.88,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Studio Executive",
+       "guests": 2,
+       "total": 488.97,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "One-Bedroom Executive",
+       "guests": 2,
+       "total": 647.41,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "One-Bedroom Executive",
+       "guests": 2,
+       "total": 779.34,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Studio Deluxe",
+     "privacy": "separate_rooms",
+     "note": "33 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 600,
+      "perNight": 200,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+      "left": null,
+      "picked": [
+       {
+        "name": "Studio Deluxe",
+        "qty": 2,
+        "total": 300.08
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 600,
+       "perNight": 200,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "left": null,
+       "picked": [
+        {
+         "name": "Studio Deluxe",
+         "qty": 2,
+         "total": 300.08
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Studio Deluxe": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      600
+     ]
+    ]
+   }
+  },
+  "sh-yuju-jiashan": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=2541666&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Boutique Queen Room",
+       "guests": 2,
+       "total": 355.86,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Elegant 2-bed Room",
+       "guests": 3,
+       "total": 461.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Premium Family Quadruple Room (Spacious + Comfortable Bedding)",
+       "guests": 4,
+       "total": 1127.87,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Japanese-Style Tatami Room (Smart Home + Oversized Tea Table + 75-Inch TV)",
+       "guests": 2,
+       "total": 499.65,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Luxury King Suite [Private Refrigerator, Air-Dry Washer, Kitchen + High-Rise View]",
+       "guests": 2,
+       "total": 469.74,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Elegant Queen Room",
+       "guests": 2,
+       "total": 382.28,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Boutique 2-bed Room",
+       "guests": 3,
+       "total": 988.43,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Boutique Queen Room",
+     "privacy": "separate_rooms",
+     "note": "55 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 712,
+      "perNight": 237,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+      "left": 5,
+      "picked": [
+       {
+        "name": "Boutique Queen Room",
+        "qty": 2,
+        "total": 355.86
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 712,
+       "perNight": 237,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "left": 5,
+       "picked": [
+        {
+         "name": "Boutique Queen Room",
+         "qty": 2,
+         "total": 355.86
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Boutique Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      712
+     ]
+    ]
+   }
+  },
+  "sh-mike-apartment-changshou": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=104929949&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Deluxe Queen Room",
+       "guests": 2,
+       "total": 452.37,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 6
+      },
+      {
+       "name": "Deluxe Family Room",
+       "guests": 3,
+       "total": 661.35,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Light Luxury Queen Room",
+       "guests": 2,
+       "total": 397.05,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 6
+      },
+      {
+       "name": "Tatami Room",
+       "guests": 2,
+       "total": 321.48,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 6
+      },
+      {
+       "name": "Deluxe 2-bedroom And 1-living Room Suite",
+       "guests": 4,
+       "total": 769.59,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Cozy Queen Room",
+       "guests": 2,
+       "total": 334.62,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Family 2-bed Room",
+       "guests": 2,
+       "total": 439.08,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Light Luxury Queen",
+     "privacy": "separate_rooms",
+     "note": "30–35 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 794,
+      "perNight": 265,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 6,
+      "picked": [
+       {
+        "name": "Light Luxury Queen Room",
+        "qty": 2,
+        "total": 397.05
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 794,
+       "perNight": 265,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 6,
+       "picked": [
+        {
+         "name": "Light Luxury Queen Room",
+         "qty": 2,
+         "total": 397.05
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Light Luxury Queen": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      794
+     ]
+    ]
+   }
+  },
+  "sh-tonight-maoming": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=105619339&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Guestroom - with View (Window)",
+       "guests": 4,
+       "total": 663.03,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Window Light Luxury Cozy Double Occupancy Room",
+       "guests": 2,
+       "total": 736.5,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Xiaobang Exquisite Sextuple Room",
+       "guests": 6,
+       "total": 1061.34,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Featured Boutique Room - 1-Room",
+       "guests": 2,
+       "total": 516.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Chun Xiao IMAX High-Definition Projection Exquisite Eight-Person Courtyard",
+       "guests": 8,
+       "total": 1473.87,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Le An IMAX High-Definition Projection Room",
+       "guests": 4,
+       "total": 722.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Piaoyao Spotless Exquisite Quadruple Residence",
+       "guests": 4,
+       "total": 707.28,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Linglan IMAX HD Projection Garden Western-Style House Quadruple Room",
+       "guests": 4,
+       "total": 695.61,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Hua Ye Clean And Neat Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 855.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Ming De IMAX High-Definition Projection Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 678.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Featured Room (Living Room)",
+       "guests": 8,
+       "total": 1670.1,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Featured Room - with View",
+       "guests": 6,
+       "total": 1225.02,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Ye Qu Exquisite Quintuple Courtyard",
+       "guests": 5,
+       "total": 964.47,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Daylight Imax HD Projection",
+       "guests": 4,
+       "total": 723.99,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Fangfei IMAX High-Definition Projection",
+       "guests": 2,
+       "total": 460.95,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Hao Yun Garden Western-Style House Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 736.5,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Queen Room",
+       "guests": 6,
+       "total": 1113.12,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Boutique Room - 4-Person Occupancy",
+       "guests": 4,
+       "total": 736.5,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Baili IMAX High-Definition Projection Exquisite Sextuple Room",
+       "guests": 6,
+       "total": 884.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Chun Lai Clean and Simple Exquisite Sextuple Room",
+       "guests": 6,
+       "total": 1208.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Yong Ye Light Luxury Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 884.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Xinping Imax Hd Projection Exquisite Eight-Person Room",
+       "guests": 8,
+       "total": 1267.62,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Wang Shi Exquisite Large Three-Bedroom With Spacious Living Room",
+       "guests": 7,
+       "total": 1395.9,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Jing An Clean And Neat Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 663.03,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Featured Boutique Room - 4-Person Occupancy, Courtyard-View",
+       "guests": 4,
+       "total": 692.25,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Da De IMAX High-Definition Projection Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 663.03,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Hong Qiang Light Luxury Eight-Person Exquisite Residence",
+       "guests": 8,
+       "total": 1326.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Zhi Ming Exquisite Detached Old Western-Style House",
+       "guests": 6,
+       "total": 1179.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Chang Ye Clean And Neat Exquisite Quadruple Courtyard",
+       "guests": 4,
+       "total": 663.03,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Huaihai Imax High-Definition Projection Exquisite Quadruple Courtyard",
+       "guests": 4,
+       "total": 765.75,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Hehe IMAX High-Definition Projection Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 678.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Zhonghua IMAX HD Projection Exquisite Courtyard Room",
+       "guests": 4,
+       "total": 695.61,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Jiu Meng Exquisite Courtyard Quadruple Room",
+       "guests": 4,
+       "total": 736.5,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Changle IMAX High-Definition Projection",
+       "guests": 4,
+       "total": 695.61,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Zhangyuan Exquisite Sextuple Room",
+       "guests": 6,
+       "total": 957.81,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Huanyan IMAX High-Definition Projection",
+       "guests": 6,
+       "total": 904.35,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Yinghuo IMAX High-Definition Projection",
+       "guests": 6,
+       "total": 1037.13,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Shi Dai Spotless Trendy Large Four-Bedroom",
+       "guests": 8,
+       "total": 1694.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Yue Yao Exquisite Sextuple Room",
+       "guests": 6,
+       "total": 957.81,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Xing Yu IMAX High-Definition Projection Exquisite Eight-Person Room",
+       "guests": 8,
+       "total": 1694.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Liuli Imax High-Definition Projection Room",
+       "guests": 3,
+       "total": 691.41,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Zhangyi Imax High-Definition Projection Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 707.28,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Kangle · Clean And Neat Five Person Room",
+       "guests": 5,
+       "total": 780.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Featured Room (Living Room)",
+       "guests": 6,
+       "total": 1179.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Summer Solstice Spotless Exquisite Courtyard Quadruple Room",
+       "guests": 4,
+       "total": 884.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Boutique Room - Courtyard-View",
+       "guests": 4,
+       "total": 678.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Si Nan Spacious Living Room Eight-Person Exquisite Residence",
+       "guests": 8,
+       "total": 1556.52,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Summer Spacious Courtyard Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 523.35,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Summer Spacious Courtyard Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 527.25,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Liming Imax High-Definition Projection Sunshine Room for 8 Persons",
+       "guests": 7,
+       "total": 1670.1,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Featured Boutique Room - 4-Person Occupancy, Courtyard-View",
+       "guests": 4,
+       "total": 589.56,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Man Man IMAX High-Definition Projection",
+       "guests": 4,
+       "total": 668.04,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Late Autumn Exquisite Eight-Person Courtyard",
+       "guests": 8,
+       "total": 1694.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Qingshu High-End Old Western-Style House with Sky Courtyard",
+       "guests": 6,
+       "total": 1620.84,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Nordic Imax High-Definition Projection Room with Spacious Four-Bedroom Living Room",
+       "guests": 10,
+       "total": 1287.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Moonlight Imax High-Definition Projection Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 501.69,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Paris IMAX High-Definition Projection Room",
+       "guests": 6,
+       "total": 1037.13,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Xian Ting Spotless Exquisite Four-Bedroom Courtyard",
+       "guests": 4,
+       "total": 736.5,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Yue Ding Exquisite Courtyard Six People Room",
+       "guests": 5,
+       "total": 884.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Shi Nian Exquisite Quadruple Room",
+       "guests": 4,
+       "total": 736.5,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 25, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Yong Ye Light Luxury Exquisite Quadruple Room",
+     "privacy": "two_bed",
+     "note": "78 m²",
+     "best": null,
+     "options": [
+      {
+       "site": "trip",
+       "available": false,
+       "missing": [
+        "Yong Ye Light Luxury Exquisite Quadruple Room: sold out"
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Yong Ye Light Luxury Exquisite Quadruple Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      0
+     ]
+    ]
+   }
+  },
+  "sz-galory-jialeli": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=124751200&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Budget Queen Room",
+       "guests": 2,
+       "total": 136.26,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "“Perfect Relaxation” Family-Friendly Room (Private Two-Bedroom + Bright Natural Lighting)",
+       "guests": 3,
+       "total": 230.89,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Special Queen Room",
+       "guests": 2,
+       "total": 160.33,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Queen Room",
+       "guests": 4,
+       "total": 269.85,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Pingjiang Cozy Family Double Bed Room (Private Small Two Rooms + North-South Facing)",
+       "guests": 2,
+       "total": 150.5,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 10
+      },
+      {
+       "name": "Large Standard Room",
+       "guests": 2,
+       "total": 229.63,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Family-friendly Family Room",
+       "guests": 3,
+       "total": 217.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Pingjiang Cozy Family Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "15–20 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 301,
+      "perNight": 100,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+      "left": 10,
+      "picked": [
+       {
+        "name": "Pingjiang Cozy Family Double Bed Room (Private Small Two Rooms + North-South Facing)",
+        "qty": 2,
+        "total": 150.5
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 301,
+       "perNight": 100,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "left": 10,
+       "picked": [
+        {
+         "name": "Pingjiang Cozy Family Double Bed Room (Private Small Two Rooms + North-South Facing)",
+         "qty": 2,
+         "total": 150.5
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Pingjiang Cozy Family Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      301
+     ]
+    ]
+   }
+  },
+  "sz-whisper-terrace-taohuawu": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=129257944&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": true,
+     "rooms": [
+      {
+       "name": "Mingyue Elegant Residence Audio-Visual Double Bed Room [Jimi HD Projector + Disposable Bath Towel]",
+       "guests": 2,
+       "total": 324.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Lin Yin Elegant Two-Bedroom Two-Bathroom Family Suite [HD Projection + Disposable Towels]",
+       "guests": 3,
+       "total": 478.48,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Yue Qi Tea Fragrant Two-Bedroom Terrace Suite [Scenic Terrace + Jimi Projection + Fridge]",
+       "guests": 4,
+       "total": 661.63,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Songjian Leisure Audio-Visual Double Bed Room [Jimi Projector + Mini Fridge + Smart Toilet]",
+       "guests": 2,
+       "total": 324.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Lin Yin Two-Bedroom Two-Bathroom Family Suite",
+     "privacy": "two_bed_two_bath",
+     "note": "40–45 m²",
+     "best": null,
+     "options": [
+      {
+       "site": "trip",
+       "available": false,
+       "missing": [
+        "Lin Yin Two-Bedroom Two-Bathroom Family Suite: sold out"
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Lin Yin Two-Bedroom Two-Bathroom Family Suite": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      0
+     ]
+    ]
+   }
+  },
+  "sz-zizai-jiasu-inn": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=6312584&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Peach Blossom Garden Suite (Suzhou-style Courtyard + Public Self-service Laundry)",
+       "guests": 4,
+       "total": 286.19,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Family 2-bed Room",
+       "guests": 2,
+       "total": 307.25,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Lotus Chinese-Style Family Standard Twin Room (Suzhou-style Courtyard + Public Self-service Laundry)",
+       "guests": 3,
+       "total": 311.81,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Family Room Suite - 2-Bedroom, Courtyard-View (2 Bathrooms)",
+       "guests": 5,
+       "total": 390.51,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Beautiful Life Family Courtyard Standard Twin Room (Suzhou-style Courtyard + Public Self-service Laundry)",
+       "guests": 3,
+       "total": 288.07,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Qing Lang Dual-Balcony Double Bed Room (Suzhou-style Courtyard + Public Self-service Laundry)",
+       "guests": 2,
+       "total": 272.42,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Pi Pa Tree Outdoor Balcony Double Bed Room (Suzhou-style Courtyard + Public Self-service Laundry)",
+       "guests": 2,
+       "total": 249.51,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Stroll Japanese-Style Tatami Standard Twin Room (Suzhou-style Courtyard + Public Self-service Laundry)",
+       "guests": 2,
+       "total": 288.07,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Flower House Garden Double Bed Room (Suzhou-Style Courtyard + Public Self-Service Laundry)",
+       "guests": 2,
+       "total": 264.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Si Yu Female Sextuple Room (Bed in Dormitory) (Female Only)",
+       "guests": 1,
+       "total": 159.05,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 6
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Family Room Suite 2-Bedroom Courtyard-View (2 bathrooms)",
+     "privacy": "two_bed_two_bath",
+     "note": "40 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 391,
+      "perNight": 130,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+      "left": 1,
+      "picked": [
+       {
+        "name": "Family Room Suite - 2-Bedroom, Courtyard-View (2 Bathrooms)",
+        "qty": 1,
+        "total": 390.51
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 391,
+       "perNight": 130,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "left": 1,
+       "picked": [
+        {
+         "name": "Family Room Suite - 2-Bedroom, Courtyard-View (2 Bathrooms)",
+         "qty": 1,
+         "total": 390.51
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Family Room Suite 2-Bedroom Courtyard-View (2 bathrooms)": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      391
+     ]
+    ]
+   }
+  },
+  "sz-one-hotel-yinguo": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=110706069&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Joyful Family Room (Screen Projection TV, Mini Fridge)",
+       "guests": 4,
+       "total": 326.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 10
+      },
+      {
+       "name": "Joyful Audio-Visual Room (High-End Projector, Video Membership)",
+       "guests": 2,
+       "total": 244.46,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 19
+      },
+      {
+       "name": "Leisure Enjoyment Double Bed Room (Screen Projection TV, Mini Fridge)",
+       "guests": 2,
+       "total": 229.43,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 10
+      },
+      {
+       "name": "Quiet Enjoyment Twin Room (Screen Projection TV, Mini Fridge)",
+       "guests": 2,
+       "total": 286.21,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Enjoyable Family Suite (Two Double Beds, Screen Projection TV)",
+       "guests": 4,
+       "total": 384.73,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Comfort Tatami Family Room (Two Double Beds, Dual Screen Projection TVs)",
+       "guests": 4,
+       "total": 577.29,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Comfort Tub Room (Deep Soak Tub, Screen Projection TV)",
+       "guests": 2,
+       "total": 477.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Delight Double Bed Room (Floor-to-Ceiling Windows, Screen Projection TV, Mini Fridge)",
+       "guests": 3,
+       "total": 307.92,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Leisure Enjoyment Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "16–18 each m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 459,
+      "perNight": 153,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 10,
+      "picked": [
+       {
+        "name": "Leisure Enjoyment Double Bed Room (Screen Projection TV, Mini Fridge)",
+        "qty": 2,
+        "total": 229.43
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 459,
+       "perNight": 153,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 10,
+       "picked": [
+        {
+         "name": "Leisure Enjoyment Double Bed Room (Screen Projection TV, Mini Fridge)",
+         "qty": 2,
+         "total": 229.43
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Leisure Enjoyment Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      459
+     ]
+    ]
+   }
+  },
+  "sz-yinxiang-yisu-guanqian": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=110191058&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Guestroom (Bathtub)",
+       "guests": 3,
+       "total": 568.1,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Featured Room (Double Bed) (TV)",
+       "guests": 2,
+       "total": 556.14,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Luxury Hidden Bed Room MAX AV TV+Latex Mattress+Mobile Screen Projection",
+       "guests": 3,
+       "total": 470.53,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Marvel King Room MAX AV TV+Latex Mattress+Mobile Screen Projection Hibiscus",
+       "guests": 3,
+       "total": 570.33,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Hibiscus King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+       "guests": 3,
+       "total": 268.83,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Yunman King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+       "guests": 3,
+       "total": 382.44,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Suite",
+       "guests": 4,
+       "total": 623.51,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "FamilyRoom",
+       "guests": 4,
+       "total": 457.63,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Linglong King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+       "guests": 3,
+       "total": 730.95,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 2
+      },
+      {
+       "name": "Couple King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+       "guests": 4,
+       "total": 527.75,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 2
+      },
+      {
+       "name": "Hidden Lodge Double Bed Room (Redmi MAX AV TV + Latex Mattress + Mobile Screen Projection)",
+       "guests": 3,
+       "total": 274.42,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "1 × Yunman King + 1 × Hibiscus King",
+     "privacy": "separate_rooms",
+     "note": "20–25 m² each",
+     "best": null,
+     "options": [
+      {
+       "site": "trip",
+       "available": false,
+       "missing": [
+        "Yunman King Room: sold out"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Hibiscus King Room",
+     "privacy": "separate_rooms",
+     "note": "Same pair type for both",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 538,
+      "perNight": 179,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+      "left": 2,
+      "picked": [
+       {
+        "name": "Hibiscus King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+        "qty": 2,
+        "total": 268.83
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 538,
+       "perNight": 179,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "left": 2,
+       "picked": [
+        {
+         "name": "Hibiscus King Room MAX AV TV+Latex Mattress+Mobile Phone Projection Screen Hibiscus",
+         "qty": 2,
+         "total": 268.83
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "1 × Yunman King + 1 × Hibiscus King": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      0
+     ]
+    ],
+    "2 × Hibiscus King Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      538
+     ]
+    ]
+   }
+  },
+  "sz-liuxiang-lindun": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=1687292&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 259.51,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 16
+      },
+      {
+       "name": "Liuxiang Family Room",
+       "guests": 5,
+       "total": 367.08,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 8
+      },
+      {
+       "name": "Refreshing Twin Room",
+       "guests": 4,
+       "total": 354.4,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Liuxiang Triple-Bed Suite",
+       "guests": 5,
+       "total": 777.71,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Refreshing Double Bed Room",
+       "guests": 2,
+       "total": 283,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Boutique Double Room",
+       "guests": 2,
+       "total": 834.21,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Liuxiang Double Bed Room with Tub",
+       "guests": 2,
+       "total": 631.93,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Liuxiang Double Bed Room with Tub",
+       "guests": 2,
+       "total": 300.45,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Suxiang Double Bed Room",
+       "guests": 2,
+       "total": 273.3,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 8
+      },
+      {
+       "name": "Liuxiang Tub Family Suite",
+       "guests": 5,
+       "total": 722.04,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Liuxiang Twin Room",
+       "guests": 4,
+       "total": 343.28,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Floral Fragrance Twin Room",
+       "guests": 2,
+       "total": 314.73,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 10
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Refreshing Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "30–35 each m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 566,
+      "perNight": 189,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 3,
+      "picked": [
+       {
+        "name": "Refreshing Double Bed Room",
+        "qty": 2,
+        "total": 283
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 566,
+       "perNight": 189,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 3,
+       "picked": [
+        {
+         "name": "Refreshing Double Bed Room",
+         "qty": 2,
+         "total": 283
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "note": "Cheaper room type",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 519,
+      "perNight": 173,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 16,
+      "picked": [
+       {
+        "name": "Queen Room",
+        "qty": 2,
+        "total": 259.51
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 519,
+       "perNight": 173,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 16,
+       "picked": [
+        {
+         "name": "Queen Room",
+         "qty": 2,
+         "total": 259.51
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Refreshing Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      566
+     ]
+    ],
+    "2 × Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      519
+     ]
+    ]
+   }
+  },
+  "sz-jinling-aster-sanxiang": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=436527&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Business Deluxe Suite",
+       "guests": 2,
+       "total": 836,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Business Deluxe Suite",
+       "guests": 2,
+       "total": 992.04,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Business Suite",
+       "guests": 2,
+       "total": 582.75,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Suite",
+       "guests": 2,
+       "total": 583.71,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Elegant Business Room (2 Beds)",
+       "guests": 2,
+       "total": 396.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Elegant Business Room (2 Beds)",
+       "guests": 2,
+       "total": 396.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Elegant Business Room (2 Beds)",
+       "guests": 2,
+       "total": 400.68,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Elegant Business Room (2 Beds)",
+       "guests": 2,
+       "total": 481.23,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Elegant Business Room (2 Beds)",
+       "guests": 2,
+       "total": 481.23,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "YADU Family Room",
+       "guests": 3,
+       "total": 515.52,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "YADU Family Room",
+       "guests": 3,
+       "total": 516.05,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Family Friendly Themed Suite",
+       "guests": 3,
+       "total": 657.24,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Family Friendly Themed Suite",
+       "guests": 3,
+       "total": 658.02,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Business Deluxe Double Bed Room[City Skyline View]",
+       "guests": 2,
+       "total": 396.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Deluxe Double Bed Room[City Skyline View]",
+       "guests": 2,
+       "total": 396.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Deluxe Double Bed Room[City Skyline View]",
+       "guests": 2,
+       "total": 400.68,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Deluxe Double Bed Room[City Skyline View]",
+       "guests": 2,
+       "total": 439.35,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Deluxe Double Bed Room[City Skyline View]",
+       "guests": 2,
+       "total": 481.23,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Deluxe Double Bed Room[City Skyline View]",
+       "guests": 2,
+       "total": 481.23,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Comfy Family Room",
+       "guests": 3,
+       "total": 559.77,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Comfy Family Room",
+       "guests": 3,
+       "total": 560.59,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Superior 2-bed Room",
+       "guests": 2,
+       "total": 312.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior 2-bed Room",
+       "guests": 2,
+       "total": 312.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior 2-bed Room",
+       "guests": 2,
+       "total": 316.17,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior 2-bed Room",
+       "guests": 2,
+       "total": 396.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior 2-bed Room",
+       "guests": 2,
+       "total": 396.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 312.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 312.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 354.18,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 316.17,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 396.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 396.78,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe King Room",
+       "guests": 2,
+       "total": 356.04,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Pay at hotel",
+       "bookable": true,
+       "left": null
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Superior Queen Room",
+     "privacy": "separate_rooms",
+     "note": "25 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 625,
+      "perNight": 208,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+      "left": null,
+      "picked": [
+       {
+        "name": "Superior Queen Room",
+        "qty": 2,
+        "total": 312.27
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 625,
+       "perNight": 208,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 27, 2026 (hotel's local time)",
+       "left": null,
+       "picked": [
+        {
+         "name": "Superior Queen Room",
+         "qty": 2,
+         "total": 312.27
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Superior Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      625
+     ]
+    ]
+   }
+  },
+  "sz-citadines-jinji-lake": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=1195717&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Family Suite",
+       "guests": 4,
+       "total": 451.42,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Family Suite",
+       "guests": 4,
+       "total": 500.51,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "City-view Executive Suite (Panoramic Floor-to-Ceiling Windows + Separate Living Room + Open Kitchen + Washer-Dryer)",
+       "guests": 2,
+       "total": 478.21,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "City-view Deluxe Suite (Panoramic Floor-to-Ceiling Windows + Separate Living Room + Open Kitchen + Washer-Dryer)",
+       "guests": 2,
+       "total": 458.17,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Two-Bedroom Suite (Panoramic Floor-to-Ceiling Windows + Open Kitchen + Oven)",
+       "guests": 4,
+       "total": 688.22,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Deluxe Two-Bedroom Suite (Panoramic Floor-to-Ceiling Windows + Open Kitchen + Oven)",
+       "guests": 4,
+       "total": 729.97,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Deluxe Two-Bedroom Suite (Panoramic Floor-to-Ceiling Windows + Open Kitchen + Oven)",
+       "guests": 4,
+       "total": 771.71,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "City-view Executive Studio Apartment (Panoramic Floor-to-Ceiling Windows + Private Kitchen + Washer-Dryer)",
+       "guests": 2,
+       "total": 374.39,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Special Queen Room",
+       "guests": 2,
+       "total": 741.51,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Suite",
+       "guests": 2,
+       "total": 439.88,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Suite",
+       "guests": 2,
+       "total": 488.99,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Suite (Panoramic Floor-to-Ceiling Windows + Separate Living Room + Open Kitchen + Washer-Dryer)",
+       "guests": 2,
+       "total": 380.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Suite (Panoramic Floor-to-Ceiling Windows + Separate Living Room + Open Kitchen + Washer-Dryer)",
+       "guests": 2,
+       "total": 404.66,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Suite (Panoramic Floor-to-Ceiling Windows + Separate Living Room + Open Kitchen + Washer-Dryer)",
+       "guests": 2,
+       "total": 429.2,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Executive Suite - 1-Room",
+       "guests": 2,
+       "total": 413.69,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Executive Suite - 1-Room",
+       "guests": 2,
+       "total": 438.23,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Executive Suite - 1-Room",
+       "guests": 2,
+       "total": 462.8,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Executive Studio Apartment (Panoramic Floor-to-Ceiling Windows + Private Kitchen + Washer-Dryer)",
+       "guests": 2,
+       "total": 345.99,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Executive Studio Apartment (Panoramic Floor-to-Ceiling Windows + Private Kitchen + Washer-Dryer)",
+       "guests": 2,
+       "total": 376.15,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Executive Suite",
+       "guests": 6,
+       "total": 904.26,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 2
+      },
+      {
+       "name": "Executive Suite",
+       "guests": 6,
+       "total": 987.76,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 3
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Deluxe Two-Bedroom Suite (2 bathrooms)",
+     "privacy": "two_bed_two_bath",
+     "note": "134 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 688,
+      "perNight": 229,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+      "left": 1,
+      "picked": [
+       {
+        "name": "Deluxe Two-Bedroom Suite (Panoramic Floor-to-Ceiling Windows + Open Kitchen + Oven)",
+        "qty": 1,
+        "total": 688.22
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 688,
+       "perNight": 229,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "left": 1,
+       "picked": [
+        {
+         "name": "Deluxe Two-Bedroom Suite (Panoramic Floor-to-Ceiling Windows + Open Kitchen + Oven)",
+         "qty": 1,
+         "total": 688.22
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Deluxe Two-Bedroom Suite (2 bathrooms)": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      688
+     ]
+    ]
+   }
+  },
+  "sz-hongfeng-apartment-sip": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=119330789&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": true,
+     "rooms": [
+      {
+       "name": "Projection Double Bed Suite (Separate Living Room + Washing Machine + Fridge + Projector)",
+       "guests": 2,
+       "total": 245.89,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Business 2-bed Room",
+       "guests": 2,
+       "total": 244.85,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Deluxe 2-bedroom And 1-living Room Suite",
+       "guests": 4,
+       "total": 365.74,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Business Queen Suite",
+       "guests": 2,
+       "total": 247.98,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Special Queen Room",
+       "guests": 2,
+       "total": 220.23,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Deluxe 2-bedroom And 1-living Room Suite",
+     "privacy": "two_bed",
+     "note": "72–78 m²",
+     "best": null,
+     "options": [
+      {
+       "site": "trip",
+       "available": false,
+       "missing": [
+        "Deluxe 2-bedroom And 1-living Room Suite: sold out"
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Deluxe 2-bedroom And 1-living Room Suite": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      0
+     ]
+    ]
+   }
+  },
+  "sz-phoenix-intl-apartment": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=1285990&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": true,
+     "rooms": [
+      {
+       "name": "Deluxe Queen Room",
+       "guests": 2,
+       "total": 331.88,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Executive Queen Room",
+       "guests": 2,
+       "total": 307.65,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Family Suite - 3-Room (2 Bathrooms, Kitchen, Bathtub)",
+       "guests": 5,
+       "total": 929.69,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Elegant 2-bed Room",
+       "guests": 4,
+       "total": 659.41,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Deluxe 2-bed Room",
+       "guests": 4,
+       "total": 762.12,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Expo Executive 2-Bedroom Suite (Handpicked Travel + Dryer + Washing Machine + Kitchen Utensils)",
+       "guests": 4,
+       "total": 724.82,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Cozy Queen Room",
+       "guests": 2,
+       "total": 635.47,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Deluxe 2-bed Room",
+     "privacy": "two_bed",
+     "note": "110 m²",
+     "best": null,
+     "options": [
+      {
+       "site": "trip",
+       "available": false,
+       "missing": [
+        "Deluxe 2-bed Room: sold out"
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Deluxe 2-bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      0
+     ]
+    ]
+   }
+  },
+  "sz-anyi-hotel-guanqian": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=127928998&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Guanqian Queen Exclusive Big Bed Room",
+       "guests": 2,
+       "total": 545.24,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 4
+      },
+      {
+       "name": "Guanqian Anxin Big Bed Room",
+       "guests": 2,
+       "total": 447.01,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 2
+      },
+      {
+       "name": "Comfortable Family Suite Two-bedroom",
+       "guests": 4,
+       "total": 683.34,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Comfortable Family Suite Two-bedroom",
+       "guests": 4,
+       "total": 687.24,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Guanqian Queen Exclusive Twin Room",
+       "guests": 2,
+       "total": 574.39,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Guan Qian An He Big Bed Room",
+       "guests": 2,
+       "total": 332.62,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Guanqian Comfortable Big Bed Room",
+       "guests": 2,
+       "total": 486.29,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 3
+      },
+      {
+       "name": "Guan Qian An Yi Twin Room",
+       "guests": 4,
+       "total": 544.92,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Guan Qian An Yin Big Bed Room",
+       "guests": 2,
+       "total": 357.67,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Guanqian Anlai Twin Room",
+       "guests": 4,
+       "total": 545.24,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Comfortable Family Suite, two bedrooms",
+     "privacy": "two_bed",
+     "note": "40 m²",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 683,
+      "perNight": 228,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+      "left": 1,
+      "picked": [
+       {
+        "name": "Comfortable Family Suite Two-bedroom",
+        "qty": 1,
+        "total": 683.34
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 683,
+       "perNight": 228,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:59, Dec 30, 2026 (hotel's local time)",
+       "left": 1,
+       "picked": [
+        {
+         "name": "Comfortable Family Suite Two-bedroom",
+         "qty": 1,
+         "total": 683.34
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Comfortable Family Suite, two bedrooms": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      683
+     ]
+    ]
+   }
+  },
+  "sh-manfei-tianmu-west": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=125363381&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Zero Pressure Superior Double Bed Room A (Mobile Screen Casting + Smart Toilet + Zero Pressure Mattress)",
+       "guests": 2,
+       "total": 240.81,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Zero Pressure Superior Double Bed Room A (Mobile Screen Casting + Smart Toilet + Zero Pressure Mattress)",
+       "guests": 2,
+       "total": 244.71,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Zero Pressure Double Bed Room (Mobile Screen Projection + Smart Toilet + 55-inch HD TV)",
+       "guests": 2,
+       "total": 200.49,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 9
+      },
+      {
+       "name": "Zero Pressure Double Bed Room (Mobile Screen Projection + Smart Toilet + 55-inch HD TV)",
+       "guests": 2,
+       "total": 204.39,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 9
+      },
+      {
+       "name": "Zero Pressure Superior Double Bed Room B (Xiaodu Butler + Mobile Screen Projection + 55-inch HD TV)",
+       "guests": 2,
+       "total": 246.57,
+       "freeCancel": false,
+       "cancel": "Non-refundable",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 9
+      },
+      {
+       "name": "Zero Pressure Double Bed Room B (Mobile Screen Projection + Xiaodu Butler + Smart Toilet)",
+       "guests": 2,
+       "total": 223.56,
+       "freeCancel": false,
+       "cancel": "Non-refundable",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 9
+      },
+      {
+       "name": "Peaceful Sleep Double Bed Room (Xiaodu Butler + Mobile Screen Projection + Small Balcony + Smart Toilet)",
+       "guests": 2,
+       "total": 275.37,
+       "freeCancel": false,
+       "cancel": "Non-refundable",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Zero Pressure Superior Twin Room (Mobile Screen Casting + Zero Pressure Mattress + Smart Toilet)",
+       "guests": 2,
+       "total": 246.57,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Zero Pressure Superior Twin Room (Mobile Screen Casting + Zero Pressure Mattress + Smart Toilet)",
+       "guests": 2,
+       "total": 250.47,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Queen Room With Memory Foam Mattress",
+       "guests": 2,
+       "total": 217.77,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Queen Room With Memory Foam Mattress",
+       "guests": 2,
+       "total": 221.67,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Queen Room With Memory Foam Mattress",
+     "privacy": "separate_rooms",
+     "note": "15-18 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 436,
+      "perNight": 145,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 5,
+      "picked": [
+       {
+        "name": "Queen Room With Memory Foam Mattress",
+        "qty": 2,
+        "total": 217.77
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 436,
+       "perNight": 145,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 5,
+       "picked": [
+        {
+         "name": "Queen Room With Memory Foam Mattress",
+         "qty": 2,
+         "total": 217.77
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 x Zero Pressure Superior Double Bed Room A",
+     "privacy": "separate_rooms",
+     "note": "18-22 m2, window, floor 4",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 482,
+      "perNight": 161,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 2,
+      "picked": [
+       {
+        "name": "Zero Pressure Superior Double Bed Room A (Mobile Screen Casting + Smart Toilet + Zero Pressure Mattress)",
+        "qty": 2,
+        "total": 240.81
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 482,
+       "perNight": 161,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 2,
+       "picked": [
+        {
+         "name": "Zero Pressure Superior Double Bed Room A (Mobile Screen Casting + Smart Toilet + Zero Pressure Mattress)",
+         "qty": 2,
+         "total": 240.81
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 x Queen Room With Memory Foam Mattress": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      436
+     ]
+    ],
+    "2 x Zero Pressure Superior Double Bed Room A": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      482
+     ]
+    ]
+   }
+  },
+  "sh-qingmu-laoximen": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=6535018&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Cozy Queen Room",
+       "guests": 2,
+       "total": 179.67,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 7
+      },
+      {
+       "name": "Cozy Queen Room",
+       "guests": 2,
+       "total": 183.57,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 7
+      },
+      {
+       "name": "Privilege Queen Room",
+       "guests": 2,
+       "total": 241.32,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Deluxe Queen Room",
+       "guests": 2,
+       "total": 206.34,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Fashion Business Room",
+       "guests": 2,
+       "total": 240.3,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Deluxe 2-bed Room",
+       "guests": 2,
+       "total": 227.25,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Deluxe 2-bed Room",
+       "guests": 2,
+       "total": 231.15,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 274.74,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Simple Queen Room",
+       "guests": 2,
+       "total": 207.93,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Cozy Queen + Deluxe 2-bed",
+     "privacy": "separate_rooms",
+     "note": "14-16 m2 hallway window + 18-20 m2 window; breakfast",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 407,
+      "perNight": 136,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+      "left": 2,
+      "picked": [
+       {
+        "name": "Cozy Queen Room",
+        "qty": 1,
+        "total": 179.67
+       },
+       {
+        "name": "Deluxe 2-bed Room",
+        "qty": 1,
+        "total": 227.25
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 407,
+       "perNight": 136,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "left": 2,
+       "picked": [
+        {
+         "name": "Cozy Queen Room",
+         "qty": 1,
+         "total": 179.67
+        },
+        {
+         "name": "Deluxe 2-bed Room",
+         "qty": 1,
+         "total": 227.25
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 x Deluxe 2-bed Room",
+     "privacy": "separate_rooms",
+     "note": "18-20 m2, window, twin beds",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 455,
+      "perNight": 152,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+      "left": 2,
+      "picked": [
+       {
+        "name": "Deluxe 2-bed Room",
+        "qty": 2,
+        "total": 227.25
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 455,
+       "perNight": 152,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "left": 2,
+       "picked": [
+        {
+         "name": "Deluxe 2-bed Room",
+         "qty": 2,
+         "total": 227.25
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 x Fashion Business Room",
+     "privacy": "separate_rooms",
+     "note": "20-22 m2, window, twin beds",
+     "best": null,
+     "options": [
+      {
+       "site": "trip",
+       "available": false,
+       "missing": [
+        "Fashion Business Room: only 1 left, need 2"
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Cozy Queen + Deluxe 2-bed": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      407
+     ]
+    ],
+    "2 x Deluxe 2-bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      455
+     ]
+    ],
+    "2 x Fashion Business Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      0
+     ]
+    ]
+   }
+  },
+  "sh-asia-american-jingan": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=107926012&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Double Room A",
+       "guests": 2,
+       "total": 188.45,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Double Room A",
+       "guests": 2,
+       "total": 192.35,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Superior Twin Room B",
+       "guests": 2,
+       "total": 255.25,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 238.55,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 242.45,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Cozy Single Room",
+       "guests": 1,
+       "total": 171.74,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Superior Double Bed Room A",
+       "guests": 2,
+       "total": 221.84,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Discount Single Room",
+       "guests": 1,
+       "total": 163.4,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Family Room",
+       "guests": 2,
+       "total": 280.3,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Business 2-bed Room",
+       "guests": 2,
+       "total": 238.55,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Double Room B",
+       "guests": 2,
+       "total": 205.15,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Business Queen Room",
+     "privacy": "separate_rooms",
+     "note": "15-18 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 477,
+      "perNight": 159,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 2,
+      "picked": [
+       {
+        "name": "Business Queen Room",
+        "qty": 2,
+        "total": 238.55
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 477,
+       "perNight": 159,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 2,
+       "picked": [
+        {
+         "name": "Business Queen Room",
+         "qty": 2,
+         "total": 238.55
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Business Queen + Double Room B",
+     "privacy": "separate_rooms",
+     "note": "15-18 + 11-13 m2, both windowed",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 444,
+      "perNight": 148,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 1,
+      "picked": [
+       {
+        "name": "Business Queen Room",
+        "qty": 1,
+        "total": 238.55
+       },
+       {
+        "name": "Double Room B",
+        "qty": 1,
+        "total": 205.15
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 444,
+       "perNight": 148,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 1,
+       "picked": [
+        {
+         "name": "Business Queen Room",
+         "qty": 1,
+         "total": 238.55
+        },
+        {
+         "name": "Double Room B",
+         "qty": 1,
+         "total": 205.15
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 x Business Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      477
+     ]
+    ],
+    "Business Queen + Double Room B": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      444
+     ]
+    ]
+   }
+  },
+  "sh-nihao-jiangning": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=78381101&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Superior Double Bed Room with Mobile Screen Casting",
+       "guests": 2,
+       "total": 281.18,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 14
+      },
+      {
+       "name": "Superior Double Bed Room with Mobile Screen Casting",
+       "guests": 2,
+       "total": 285.08,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 14
+      },
+      {
+       "name": "Superior Double Bed Room with Mobile Screen Casting",
+       "guests": 2,
+       "total": 302.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 14
+      },
+      {
+       "name": "Superior Double Bed Room with Mobile Screen Casting",
+       "guests": 2,
+       "total": 322.94,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 14
+      },
+      {
+       "name": "Superior Room (2 Beds)",
+       "guests": 2,
+       "total": 341.42,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Superior Room (2 Beds)",
+       "guests": 2,
+       "total": 345.32,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Superior Room (2 Beds)",
+       "guests": 2,
+       "total": 362.3,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Superior Room (2 Beds)",
+       "guests": 2,
+       "total": 383.17,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Deluxe Room (2 Beds)",
+       "guests": 3,
+       "total": 449.28,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Deluxe Room (2 Beds)",
+       "guests": 3,
+       "total": 491.03,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Double Bed Room (Mobile Screen Projection)",
+       "guests": 2,
+       "total": 230.98,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Double Bed Room (Mobile Screen Projection)",
+       "guests": 2,
+       "total": 251.86,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Double Bed Room (Mobile Screen Projection)",
+       "guests": 2,
+       "total": 234.88,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Double Bed Room (Mobile Screen Projection)",
+       "guests": 2,
+       "total": 272.74,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      },
+      {
+       "name": "Family Room",
+       "guests": 3,
+       "total": 424.72,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Family Room",
+       "guests": 3,
+       "total": 466.47,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Business Double Room",
+       "guests": 2,
+       "total": 243.53,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 23
+      },
+      {
+       "name": "Business Double Room",
+       "guests": 2,
+       "total": 247.43,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 23
+      },
+      {
+       "name": "Business Double Room",
+       "guests": 2,
+       "total": 264.41,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 23
+      },
+      {
+       "name": "Business Double Room",
+       "guests": 2,
+       "total": 285.29,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 23
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Business Double Room",
+     "privacy": "separate_rooms",
+     "note": "18 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 487,
+      "perNight": 162,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+      "left": 23,
+      "picked": [
+       {
+        "name": "Business Double Room",
+        "qty": 2,
+        "total": 243.53
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 487,
+       "perNight": 162,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "left": 23,
+       "picked": [
+        {
+         "name": "Business Double Room",
+         "qty": 2,
+         "total": 243.53
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 x Superior Double Bed Room with Mobile Screen Casting",
+     "privacy": "separate_rooms",
+     "note": "20 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 562,
+      "perNight": 187,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+      "left": 14,
+      "picked": [
+       {
+        "name": "Superior Double Bed Room with Mobile Screen Casting",
+        "qty": 2,
+        "total": 281.18
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 562,
+       "perNight": 187,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 23:00, Dec 26, 2026 (hotel's local time)",
+       "left": 14,
+       "picked": [
+        {
+         "name": "Superior Double Bed Room with Mobile Screen Casting",
+         "qty": 2,
+         "total": 281.18
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 x Business Double Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      487
+     ]
+    ],
+    "2 x Superior Double Bed Room with Mobile Screen Casting": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      562
+     ]
+    ]
+   }
+  },
+  "sh-homeinn-ease-laoximen": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=125761665&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 244.68,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 248.58,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 261.36,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 265.26,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Single Room",
+       "guests": 1,
+       "total": 167.01,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 197.07,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 2
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 195.39,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 199.29,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Superior Queen Room",
+     "privacy": "separate_rooms",
+     "note": "12 m2, window",
+     "best": null,
+     "options": [
+      {
+       "site": "trip",
+       "available": false,
+       "missing": [
+        "Superior Queen Room: only 1 left, need 2"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Superior Queen + Queen Room",
+     "privacy": "separate_rooms",
+     "note": "12 m2 window + 11 m2 no window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 440,
+      "perNight": 147,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 1,
+      "picked": [
+       {
+        "name": "Superior Queen Room",
+        "qty": 1,
+        "total": 244.68
+       },
+       {
+        "name": "Queen Room",
+        "qty": 1,
+        "total": 195.39
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 440,
+       "perNight": 147,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 1,
+       "picked": [
+        {
+         "name": "Superior Queen Room",
+         "qty": 1,
+         "total": 244.68
+        },
+        {
+         "name": "Queen Room",
+         "qty": 1,
+         "total": 195.39
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 x Superior Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      0
+     ]
+    ],
+    "Superior Queen + Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      440
+     ]
+    ]
+   }
+  },
+  "sh-homeinn-neo-wukang": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=114021594&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Peaceful Sleep Double Bed Room",
+       "guests": 2,
+       "total": 349.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Peaceful Sleep Double Bed Room",
+       "guests": 2,
+       "total": 352.96,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 274.73,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 6
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 278.63,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 6
+      },
+      {
+       "name": "Family Room",
+       "guests": 3,
+       "total": 512.73,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Family Room",
+       "guests": 3,
+       "total": 516.63,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 312.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 6
+      },
+      {
+       "name": "Business Queen Room",
+       "guests": 2,
+       "total": 316.21,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 6
+      },
+      {
+       "name": "2-bed Room",
+       "guests": 2,
+       "total": 465.96,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Queen Room",
+     "privacy": "separate_rooms",
+     "note": "13-17 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 549,
+      "perNight": 183,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 6,
+      "picked": [
+       {
+        "name": "Queen Room",
+        "qty": 2,
+        "total": 274.73
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 549,
+       "perNight": 183,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 6,
+       "picked": [
+        {
+         "name": "Queen Room",
+         "qty": 2,
+         "total": 274.73
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 x Business Queen Room",
+     "privacy": "separate_rooms",
+     "note": "18-23 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 625,
+      "perNight": 208,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 6,
+      "picked": [
+       {
+        "name": "Business Queen Room",
+        "qty": 2,
+        "total": 312.31
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 625,
+       "perNight": 208,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 6,
+       "picked": [
+        {
+         "name": "Business Queen Room",
+         "qty": 2,
+         "total": 312.31
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 x Peaceful Sleep Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "25-30 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 698,
+      "perNight": 233,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+      "left": 3,
+      "picked": [
+       {
+        "name": "Peaceful Sleep Double Bed Room",
+        "qty": 2,
+        "total": 349.06
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 698,
+       "perNight": 233,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 27, 2026 (hotel's local time)",
+       "left": 3,
+       "picked": [
+        {
+         "name": "Peaceful Sleep Double Bed Room",
+         "qty": 2,
+         "total": 349.06
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 x Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      549
+     ]
+    ],
+    "2 x Business Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      625
+     ]
+    ],
+    "2 x Peaceful Sleep Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      698
+     ]
+    ]
+   }
+  },
+  "sh-sushi-boutique-huaihai": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=2&hotelId=13318959&checkIn=2026-12-27&checkOut=2026-12-30&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Guestroom (Double Bed) (Special Promotion, No Window)",
+       "guests": 2,
+       "total": 327.66,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Guestroom (Double Bed) (Special Promotion, No Window)",
+       "guests": 2,
+       "total": 331.56,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Standard Room",
+       "guests": 2,
+       "total": 411.36,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Standard Room",
+       "guests": 2,
+       "total": 415.26,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Double Room",
+       "guests": 2,
+       "total": 439.23,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Suite",
+       "guests": 4,
+       "total": 571.74,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Family Room",
+       "guests": 3,
+       "total": 467.13,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Double Room",
+       "guests": 2,
+       "total": 355.59,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Business Double Room",
+       "guests": 2,
+       "total": 359.49,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Double Room",
+       "guests": 2,
+       "total": 383.46,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Superior Double Room",
+       "guests": 2,
+       "total": 387.36,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 x Business Double Room",
+     "privacy": "separate_rooms",
+     "note": "20 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 711,
+      "perNight": 237,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+      "left": null,
+      "picked": [
+       {
+        "name": "Business Double Room",
+        "qty": 2,
+        "total": 355.59
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 711,
+       "perNight": 237,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "left": null,
+       "picked": [
+        {
+         "name": "Business Double Room",
+         "qty": 2,
+         "total": 355.59
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 x Superior Double Room",
+     "privacy": "separate_rooms",
+     "note": "25 m2, window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 767,
+      "perNight": 256,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+      "left": null,
+      "picked": [
+       {
+        "name": "Superior Double Room",
+        "qty": 2,
+        "total": 383.46
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 767,
+       "perNight": 256,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 20:00, Dec 27, 2026 (hotel's local time)",
+       "left": null,
+       "picked": [
+        {
+         "name": "Superior Double Room",
+         "qty": 2,
+         "total": 383.46
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 x Business Double Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      711
+     ]
+    ],
+    "2 x Superior Double Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      767
+     ]
+    ]
+   }
+  },
+  "sz-dengni-jiuxueqian": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=117959171&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Featured Premier Room (Double Bed) (Bathtub)",
+       "guests": 2,
+       "total": 396.09,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Guestroom - City-View (Double Bed)",
+       "guests": 2,
+       "total": 213.07,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Luxe Enjoyment | Street-View Joyful Triple Room",
+       "guests": 3,
+       "total": 282.73,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Exclusive Enjoyment | Family Cozy Family Room",
+       "guests": 2,
+       "total": 250.69,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Leisure Enjoyment | City-View Jingyi Twin Room",
+       "guests": 2,
+       "total": 223.92,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Leisure Enjoyment | Tatami Double Bed Room",
+       "guests": 2,
+       "total": 194.97,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 5
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Leisure Enjoyment | Tatami Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "15-18 m², window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 390,
+      "perNight": 130,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+      "left": 5,
+      "picked": [
+       {
+        "name": "Leisure Enjoyment | Tatami Double Bed Room",
+        "qty": 2,
+        "total": 194.97
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 390,
+       "perNight": 130,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "left": 5,
+       "picked": [
+        {
+         "name": "Leisure Enjoyment | Tatami Double Bed Room",
+         "qty": 2,
+         "total": 194.97
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Guestroom - City-View (Double Bed)",
+     "privacy": "separate_rooms",
+     "note": "16-20 m², city view",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 426,
+      "perNight": 142,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+      "left": 3,
+      "picked": [
+       {
+        "name": "Guestroom - City-View (Double Bed)",
+        "qty": 2,
+        "total": 213.07
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 426,
+       "perNight": 142,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "left": 3,
+       "picked": [
+        {
+         "name": "Guestroom - City-View (Double Bed)",
+         "qty": 2,
+         "total": 213.07
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × City-View Jingyi Twin Room",
+     "privacy": "separate_rooms",
+     "note": "18-22 m², city view, 2 singles each",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 448,
+      "perNight": 149,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+      "left": 4,
+      "picked": [
+       {
+        "name": "Leisure Enjoyment | City-View Jingyi Twin Room",
+        "qty": 2,
+        "total": 223.92
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 448,
+       "perNight": 149,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 30, 2026 (hotel's local time)",
+       "left": 4,
+       "picked": [
+        {
+         "name": "Leisure Enjoyment | City-View Jingyi Twin Room",
+         "qty": 2,
+         "total": 223.92
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Leisure Enjoyment | Tatami Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      390
+     ]
+    ],
+    "2 × Guestroom - City-View (Double Bed)": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      426
+     ]
+    ],
+    "2 × City-View Jingyi Twin Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      448
+     ]
+    ]
+   }
+  },
+  "sz-pace-leqiao": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=28527627&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Boutique Queen Bed Room",
+       "guests": 2,
+       "total": 198.24,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Light Enjoy Queen Bed Room",
+       "guests": 2,
+       "total": 196.06,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Deluxe Queen Bed Room",
+       "guests": 2,
+       "total": 235.23,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Boutique Twin Room",
+       "guests": 2,
+       "total": 210.62,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": null
+      },
+      {
+       "name": "Deluxe Parent-child Room",
+       "guests": 3,
+       "total": 255.24,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Boutique Queen Bed Room",
+     "privacy": "separate_rooms",
+     "note": "18-20 m², city view",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 396,
+      "perNight": 132,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+      "left": null,
+      "picked": [
+       {
+        "name": "Boutique Queen Bed Room",
+        "qty": 2,
+        "total": 198.24
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 396,
+       "perNight": 132,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "left": null,
+       "picked": [
+        {
+         "name": "Boutique Queen Bed Room",
+         "qty": 2,
+         "total": 198.24
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Light Enjoy Queen + Boutique Queen",
+     "privacy": "separate_rooms",
+     "note": "15-20 / 18-20 m², city view",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 394,
+      "perNight": 131,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+      "left": 1,
+      "picked": [
+       {
+        "name": "Light Enjoy Queen Bed Room",
+        "qty": 1,
+        "total": 196.06
+       },
+       {
+        "name": "Boutique Queen Bed Room",
+        "qty": 1,
+        "total": 198.24
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 394,
+       "perNight": 131,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "left": 1,
+       "picked": [
+        {
+         "name": "Light Enjoy Queen Bed Room",
+         "qty": 1,
+         "total": 196.06
+        },
+        {
+         "name": "Boutique Queen Bed Room",
+         "qty": 1,
+         "total": 198.24
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Boutique Twin Room",
+     "privacy": "separate_rooms",
+     "note": "18-20 m², city view, 2 singles each",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 421,
+      "perNight": 140,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+      "left": null,
+      "picked": [
+       {
+        "name": "Boutique Twin Room",
+        "qty": 2,
+        "total": 210.62
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 421,
+       "perNight": 140,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 30, 2026 (hotel's local time)",
+       "left": null,
+       "picked": [
+        {
+         "name": "Boutique Twin Room",
+         "qty": 2,
+         "total": 210.62
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Boutique Queen Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      396
+     ]
+    ],
+    "Light Enjoy Queen + Boutique Queen": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      394
+     ]
+    ],
+    "2 × Boutique Twin Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      421
+     ]
+    ]
+   }
+  },
+  "sz-jisu-lindun": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=119152437&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Jianjia Superior Family Room",
+       "guests": 3,
+       "total": 287.08,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Superior Queen Room",
+       "guests": 2,
+       "total": 264.43,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Zi Jin Elegant Family Room",
+       "guests": 3,
+       "total": 306.54,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Caiwei Cozy Double Bed Room",
+       "guests": 2,
+       "total": 197.38,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Luming Exquisite Double Bed Room",
+       "guests": 2,
+       "total": 232.57,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Gan Tang Exquisite Family Room",
+       "guests": 3,
+       "total": 326.6,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Luming Exquisite Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "20-22 m², window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 465,
+      "perNight": 155,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+      "left": 3,
+      "picked": [
+       {
+        "name": "Luming Exquisite Double Bed Room",
+        "qty": 2,
+        "total": 232.57
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 465,
+       "perNight": 155,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "left": 3,
+       "picked": [
+        {
+         "name": "Luming Exquisite Double Bed Room",
+         "qty": 2,
+         "total": 232.57
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Caiwei Cozy Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "16-18 m², NO window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 395,
+      "perNight": 132,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+      "left": 2,
+      "picked": [
+       {
+        "name": "Caiwei Cozy Double Bed Room",
+        "qty": 2,
+        "total": 197.38
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 395,
+       "perNight": 132,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 30, 2026 (hotel's local time)",
+       "left": 2,
+       "picked": [
+        {
+         "name": "Caiwei Cozy Double Bed Room",
+         "qty": 2,
+         "total": 197.38
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Luming Exquisite Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      465
+     ]
+    ],
+    "2 × Caiwei Cozy Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      395
+     ]
+    ]
+   }
+  },
+  "sz-tianhou-zhenzhu": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=925198&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Featured Member Smart Room",
+       "guests": 2,
+       "total": 159.13,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Featured Member Smart Room",
+       "guests": 2,
+       "total": 163.03,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Deluxe Family Suite (Featured Member + Disposable Towels + Zero Pressure Mattress)",
+       "guests": 2,
+       "total": 395.54,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Qingyu Family Room (Featured Member + Disposable Towel + Smart Guest Control)",
+       "guests": 2,
+       "total": 231.05,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Featured Member Smart Room.",
+       "guests": 2,
+       "total": 174.27,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Featured Member Smart Room.",
+       "guests": 2,
+       "total": 178.17,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Qingxin Large Screen Cozy Room (Featured Member + Disposable Towel + Zero Pressure Mattress)",
+       "guests": 2,
+       "total": 189.42,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Qingxin Large Screen Cozy Room (Featured Member + Disposable Towel + Zero Pressure Mattress)",
+       "guests": 2,
+       "total": 193.32,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Qingxin Large Screen Twin Room (Featured Member + Disposable Towel + Public Area Self-Service Laundry)",
+       "guests": 2,
+       "total": 212.13,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      },
+      {
+       "name": "Qingxin Large Screen Twin Room (Featured Member + Disposable Towel + Public Area Self-Service Laundry)",
+       "guests": 2,
+       "total": 216.03,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 4
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Qingxin Large Screen Cozy Room",
+     "privacy": "separate_rooms",
+     "note": "18-25 m², city view",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 379,
+      "perNight": 126,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+      "left": 4,
+      "picked": [
+       {
+        "name": "Qingxin Large Screen Cozy Room (Featured Member + Disposable Towel + Zero Pressure Mattress)",
+        "qty": 2,
+        "total": 189.42
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 379,
+       "perNight": 126,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "left": 4,
+       "picked": [
+        {
+         "name": "Qingxin Large Screen Cozy Room (Featured Member + Disposable Towel + Zero Pressure Mattress)",
+         "qty": 2,
+         "total": 189.42
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Qingxin Large Screen Twin Room",
+     "privacy": "separate_rooms",
+     "note": "20-25 m², city view, 2 singles each",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 424,
+      "perNight": 141,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+      "left": 4,
+      "picked": [
+       {
+        "name": "Qingxin Large Screen Twin Room (Featured Member + Disposable Towel + Public Area Self-Service Laundry)",
+        "qty": 2,
+        "total": 212.13
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 424,
+       "perNight": 141,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 12:00, Dec 29, 2026 (hotel's local time)",
+       "left": 4,
+       "picked": [
+        {
+         "name": "Qingxin Large Screen Twin Room (Featured Member + Disposable Towel + Public Area Self-Service Laundry)",
+         "qty": 2,
+         "total": 212.13
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Qingxin Large Screen Cozy Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      379
+     ]
+    ],
+    "2 × Qingxin Large Screen Twin Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      424
+     ]
+    ]
+   }
+  },
+  "sz-city-unrefined-jade": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=2191972&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Qing Man Double Bed Room (Heated Toilet, Screen Projection Tv)",
+       "guests": 2,
+       "total": 335.43,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 6
+      },
+      {
+       "name": "Minimalist Double Bed Room (Smart Toilet, Tv Projection)",
+       "guests": 2,
+       "total": 666.37,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Fu Yao Double Bed Room With Tub (Deep Soaking Tub, Thermostatic Toilet, TV Projection)",
+       "guests": 2,
+       "total": 632.96,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Pu She Family Room (Heated Toilet, Screen Projection TV)",
+       "guests": 3,
+       "total": 387.7,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      },
+      {
+       "name": "Sui You Double Bed Room (Thermostatic Toilet, Screen Projection TV)",
+       "guests": 2,
+       "total": 311.28,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 7
+      },
+      {
+       "name": "Shang Yin Loft Family Suite (Deep Soak Tub, Heated Toilet, Screen Projection Tv)",
+       "guests": 4,
+       "total": 527.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Puyu Tatami Twin Bed Room (Constant Temperature Toilet, Screen Projection TV)",
+       "guests": 2,
+       "total": 344.87,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 2
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Sui You Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "20-25 m², window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 623,
+      "perNight": 208,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+      "left": 7,
+      "picked": [
+       {
+        "name": "Sui You Double Bed Room (Thermostatic Toilet, Screen Projection TV)",
+        "qty": 2,
+        "total": 311.28
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 623,
+       "perNight": 208,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "left": 7,
+       "picked": [
+        {
+         "name": "Sui You Double Bed Room (Thermostatic Toilet, Screen Projection TV)",
+         "qty": 2,
+         "total": 311.28
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "2 × Qing Man Double Bed Room",
+     "privacy": "separate_rooms",
+     "note": "30-35 m², window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 671,
+      "perNight": 224,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+      "left": 6,
+      "picked": [
+       {
+        "name": "Qing Man Double Bed Room (Heated Toilet, Screen Projection Tv)",
+        "qty": 2,
+        "total": 335.43
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 671,
+       "perNight": 224,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 14:00, Dec 27, 2026 (hotel's local time)",
+       "left": 6,
+       "picked": [
+        {
+         "name": "Qing Man Double Bed Room (Heated Toilet, Screen Projection Tv)",
+         "qty": 2,
+         "total": 335.43
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Sui You Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      623
+     ]
+    ],
+    "2 × Qing Man Double Bed Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      671
+     ]
+    ]
+   }
+  },
+  "sz-zizi-zhuangyuan": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=86017039&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=2&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Star Twin Room",
+       "guests": 2,
+       "total": 539.17,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": null
+      },
+      {
+       "name": "Floating Clouds - Queen Room",
+       "guests": 2,
+       "total": 322.28,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 3
+      },
+      {
+       "name": "Smart Family Suite - 2-Bedroom",
+       "guests": 4,
+       "total": 552.56,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Queen Room",
+       "guests": 2,
+       "total": 285.53,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 7
+      },
+      {
+       "name": "Zhiqiu King Room",
+       "guests": 2,
+       "total": 338.15,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Queen Room With Terrace",
+       "guests": 2,
+       "total": 501.31,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Qinglu Double Bed Room (Xiaodu Smart Control - Smart Toilet)",
+       "guests": 2,
+       "total": 365.75,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 2
+      },
+      {
+       "name": "Cozy Family Room",
+       "guests": 4,
+       "total": 482.58,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Starry Sky",
+       "guests": 2,
+       "total": 408.62,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Family-friendly Family Room",
+       "guests": 6,
+       "total": 768.53,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Smart Room (Double Bed) (Bathtub)",
+       "guests": 2,
+       "total": 347.74,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Tea Tasting Scenic Terrace Double Bed Room (Xiaodu Smart Control - Smart Toilet)",
+       "guests": 2,
+       "total": 446.2,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "note": "16-22 m², window",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 571,
+      "perNight": 190,
+      "freeCancel": true,
+      "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+      "left": 7,
+      "picked": [
+       {
+        "name": "Queen Room",
+        "qty": 2,
+        "total": 285.53
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 571,
+       "perNight": 190,
+       "freeCancel": true,
+       "cancel": "Free cancellation before 18:00, Dec 29, 2026 (hotel's local time)",
+       "left": 7,
+       "picked": [
+        {
+         "name": "Queen Room",
+         "qty": 2,
+         "total": 285.53
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "2 × Queen Room": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      571
+     ]
+    ]
+   }
+  },
+  "sz-zhuozheng-xinyuan": {
+   "sources": [
+    {
+     "site": "trip",
+     "url": "https://www.trip.com/hotels/detail/?cityId=14&hotelId=126698480&checkIn=2026-12-30&checkOut=2027-01-02&adult=3&children=0&crn=1&curr=NZD&barcurr=NZD&locale=en-XX",
+     "checkedAt": "2026-12-14T05:01:32.026Z",
+     "ok": true,
+     "soldOut": false,
+     "rooms": [
+      {
+       "name": "Rui Jin Private Family Exclusive Two-Bedroom Two-Bathroom Suite (Large Windows + Bright Courtyard)",
+       "guests": 4,
+       "total": 462.56,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": true,
+       "left": 1
+      },
+      {
+       "name": "Rui Zhi All-Smart Family Suite (Tea Room + Kitchen + Bright Windows + Quiet & Private)",
+       "guests": 4,
+       "total": 653.85,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      },
+      {
+       "name": "Detached Su-Style Courtyard Villa (Board Games & Mahjong + Projection + Terrace + Kitchen Facilities)",
+       "guests": 10,
+       "total": 2292.77,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "pay": "Prepay online",
+       "bookable": false,
+       "left": 1
+      }
+     ]
+    }
+   ],
+   "targets": [
+    {
+     "label": "Rui Jin Two-Bedroom Two-Bathroom Suite",
+     "privacy": "two_bed_two_bath",
+     "note": "80 m², 2 bathrooms, courtyard",
+     "best": {
+      "site": "trip",
+      "available": true,
+      "total": 463,
+      "perNight": 154,
+      "freeCancel": true,
+      "cancel": "30-minute Cancellation Window",
+      "left": 1,
+      "picked": [
+       {
+        "name": "Rui Jin Private Family Exclusive Two-Bedroom Two-Bathroom Suite (Large Windows + Bright Courtyard)",
+        "qty": 1,
+        "total": 462.56
+       }
+      ]
+     },
+     "options": [
+      {
+       "site": "trip",
+       "available": true,
+       "total": 463,
+       "perNight": 154,
+       "freeCancel": true,
+       "cancel": "30-minute Cancellation Window",
+       "left": 1,
+       "picked": [
+        {
+         "name": "Rui Jin Private Family Exclusive Two-Bedroom Two-Bathroom Suite (Large Windows + Bright Courtyard)",
+         "qty": 1,
+         "total": 462.56
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "history": {
+    "Rui Jin Two-Bedroom Two-Bathroom Suite": [
+     [
+      "2026-12-14T05:01:32.026Z",
+      463
+     ]
+    ]
+   }
+  }
+ }
+}
