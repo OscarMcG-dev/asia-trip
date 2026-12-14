@@ -84,6 +84,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-yitel-railway-south": {
@@ -176,6 +182,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 15:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-citadines-xujiahui": {
@@ -246,6 +258,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-yuju-jiashan": {
@@ -316,6 +334,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-mike-apartment-changshou": {
@@ -386,6 +410,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 14:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-tonight-maoming": {
@@ -451,6 +481,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 15:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "Contact them first"
   }
  },
  "sz-galory-jialeli": {
@@ -515,6 +551,12 @@
      "smoking": "Some non-smoking rooms"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-whisper-terrace-taohuawu": {
@@ -555,6 +597,12 @@
   "caution": "Single bed for Casper",
   "rooms": {
    "Lin Yin Two-Bedroom Two-Bathroom Family Suite": []
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "Door code by message"
   }
  },
  "sz-zizai-jiasu-inn": {
@@ -613,6 +661,12 @@
      "smoking": "Smoking Permitted"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "Phone a day ahead"
   }
  },
  "sz-one-hotel-yinguo": {
@@ -675,6 +729,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-yinxiang-yisu-guanqian": {
@@ -781,6 +841,12 @@
      "smoking": "Some non-smoking rooms"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-liuxiang-lindun": {
@@ -866,6 +932,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Storage",
+   "entry": "Phone a day ahead"
   }
  },
  "sz-jinling-aster-sanxiang": {
@@ -928,6 +1000,12 @@
      "smoking": "Some non-smoking rooms"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-citadines-jinji-lake": {
@@ -989,6 +1067,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-hongfeng-apartment-sip": {
@@ -1054,6 +1138,12 @@
      "smoking": "Some non-smoking rooms"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "Door code by message"
   }
  },
  "sz-phoenix-intl-apartment": {
@@ -1116,6 +1206,12 @@
      "smoking": "Smoking Permitted"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "Contact them first"
   }
  },
  "sz-anyi-hotel-guanqian": {
@@ -1179,6 +1275,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-manfei-tianmu-west": {
@@ -1269,6 +1371,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-qingmu-laoximen": {
@@ -1403,6 +1511,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-asia-american-jingan": {
@@ -1514,6 +1628,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-nihao-jiangning": {
@@ -1604,6 +1724,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-homeinn-ease-laoximen": {
@@ -1715,6 +1841,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Guests say yes",
+   "entry": "24-hour desk"
   }
  },
  "sh-homeinn-neo-wukang": {
@@ -1828,6 +1960,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sh-sushi-boutique-huaihai": {
@@ -1918,6 +2056,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 16:00",
+   "out": "By 12:00",
+   "bags": "Not stated",
+   "entry": "24-hour desk"
   }
  },
  "sz-dengni-jiuxueqian": {
@@ -2031,6 +2175,12 @@
      "smoking": "Some non-smoking rooms"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-pace-leqiao": {
@@ -2165,6 +2315,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-jisu-lindun": {
@@ -2254,6 +2410,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-tianhou-zhenzhu": {
@@ -2343,6 +2505,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 15:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-city-unrefined-jade": {
@@ -2433,6 +2601,12 @@
      "smoking": "Some non-smoking rooms"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-zizi-zhuangyuan": {
@@ -2521,6 +2695,12 @@
      "smoking": "Some non-smoking rooms"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "24-hour desk"
   }
  },
  "sz-zhuozheng-xinyuan": {
@@ -2587,6 +2767,12 @@
      "smoking": "Non-smoking"
     }
    ]
+  },
+  "arrive": {
+   "in": "From 14:00",
+   "out": "By 12:00",
+   "bags": "Free storage",
+   "entry": "Door code by message"
   }
  }
 }

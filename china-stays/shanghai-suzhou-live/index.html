@@ -82,6 +82,9 @@ header h1{font-size:31px;font-weight:750;letter-spacing:-.02em;margin:4px 0 12px
 .p-space{background:var(--indigo-soft)} .p-space>h4{color:var(--indigo)}
 .p-wash{background:var(--jade-soft)} .p-wash>h4{color:var(--jade)}
 .p-move{background:var(--amber-soft)} .p-move>h4{color:var(--amber)}
+.p-arrive{background:var(--plum-soft)} .p-arrive>h4{color:var(--plum)}
+.p-arrive .cells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.cityt .train{font:500 11.5px var(--mono);color:var(--plum)}
 .p-rooms{background:var(--raised)} .p-rooms>h4{color:var(--muted)}
 .p-good{background:var(--jade-soft)} .p-good>h4{color:var(--jade)}
 .p-watch{background:var(--amber-soft)} .p-watch>h4{color:var(--amber)}
@@ -142,6 +145,7 @@ footer .tile{background:var(--surface);border:1px solid var(--line);font-size:13
   .panel{margin:10px}
   details.more{margin:0 10px}
   .photos{height:170px}
+  .p-arrive .cells{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 </style>
 </head>
@@ -261,6 +265,18 @@ function optTile(st, t, i, hist){
     <div class="choose"><small>On ${SITE[b.site]}, choose</small><b>${esc(pick)}</b></div></div>`;
 }
 
+const hh = s => +(String(s || '').match(/(\d{1,2}):\d{2}/) || [, NaN])[1];
+function arriveBlock(ar){
+  if (!ar) return '';
+  const cin = hh(ar.in), cout = hh(ar.out);
+  return `<div class="panel p-arrive"><h4>Arrive &amp; leave</h4><div class="cells">
+    ${cell('Check-in', esc(ar.in || 'Not stated'), cin >= 16 ? 'bad' : cin >= 15 ? 'warn' : '')}
+    ${cell('Check-out', esc(ar.out || 'Not stated'), cout >= 13 ? 'good' : '')}
+    ${cell('Bags', esc(ar.bags), /storage/i.test(ar.bags) ? 'good' : /guests/i.test(ar.bags) ? 'warn' : 'bad')}
+    ${cell('Getting in', esc(ar.entry), /24-hour/.test(ar.entry) ? 'good' : 'warn')}
+  </div></div>`;
+}
+
 function card(st, i){
   const m = meta[st.id] || {};
   const a = avail?.stays?.[st.id];
@@ -297,6 +313,7 @@ function card(st, i){
       <div class="panel p-wash"><h4>Sleep &amp; wash</h4><div class="specs">${cell('Bathrooms', esc(sp.baths || '—'))}${cell('Window', esc(sp.window || 'Not stated'), winCls)}</div></div>
       <div class="panel p-move"><h4>Getting around</h4><div class="specs">${cell('Metro walk', esc(sp.metro || '—'))}${cell('Centre', esc(sp.centre || '—'))}</div></div>
     </div>
+    ${arriveBlock(m.arrive)}
     <div class="panel p-rooms"><h4>Room options</h4>${targets.map((t, j) => optTile(st, t, j, a?.history || {})).join('')}</div>
     ${goods.length || watch.length || facts.length ? `<details class="more"><summary>More</summary>
       ${goods.length ? `<div class="panel p-good"><h4>Good</h4><div class="tiles">${goods.map(g => `<div class="tile">${esc(g)}</div>`).join('')}</div></div>` : ''}
@@ -313,7 +330,7 @@ function renderCities(){
     const ok = list.filter(s => cheapest(s) != null);
     const min = ok.map(cheapest).sort((a, b) => a - b)[0];
     const nNew = list.filter(s => s.new).length;
-    return `<button class="cityt" type="button" data-c="${id}" aria-pressed="${id === city}"><b>${esc(c.name)}</b><small>${esc(c.dates)} · ${c.nights} nights</small>
+    return `<button class="cityt" type="button" data-c="${id}" aria-pressed="${id === city}"><b>${esc(c.name)}</b><small>${esc(c.dates)} · ${c.nights} nights</small>${c.trainIn ? `<small class="train">Train in ${esc(c.trainIn.at)} ${esc(c.trainIn.where)} · out ${esc(c.trainOut.at)}</small>` : ''}
       <span class="from">${avail ? `<span class="pill ok">${ok.length}/${list.length} open</span>${min ? `<span class="pill num">from ${nz(min)}</span>` : ''}` : ''}${nNew ? `<span class="pill new">${nNew} new</span>` : ''}</span></button>`;
   }).join('');
   document.querySelectorAll('.cityt').forEach(b => b.onclick = () => { city = b.dataset.c; store.set('city', city); render(); });

@@ -6,14 +6,34 @@
    "cin": "2026-12-27",
    "cout": "2026-12-30",
    "dates": "Sun 27 – Wed 30 Dec",
-   "nights": 3
+   "nights": 3,
+   "trainIn": {
+    "at": "13:37",
+    "where": "Hongqiao",
+    "train": "G7"
+   },
+   "trainOut": {
+    "at": "10:05",
+    "where": "Shanghai station",
+    "train": "G7088"
+   }
   },
   "suzhou": {
    "name": "Suzhou",
    "cin": "2026-12-30",
    "cout": "2027-01-02",
    "dates": "Wed 30 Dec – Sat 2 Jan",
-   "nights": 3
+   "nights": 3,
+   "trainIn": {
+    "at": "10:30",
+    "where": "Suzhou station",
+    "train": "G7088"
+   },
+   "trainOut": {
+    "at": "09:08",
+    "where": "Suzhou station",
+    "train": "G7389"
+   }
   }
  },
  "stays": [
