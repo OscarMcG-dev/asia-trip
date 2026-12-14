@@ -1,0 +1,630 @@
+{
+ "note": "Shanghai (27–30 Dec) and Suzhou (30 Dec – 2 Jan) own-room options: the 6 Dec shortlist plus 14 Dec new finds. tools/availability/run-local.ps1 -Config shsz checks it; build with tools/build_shsz.py.",
+ "cities": {
+  "shanghai": {
+   "name": "Shanghai",
+   "cin": "2026-12-27",
+   "cout": "2026-12-30",
+   "dates": "Sun 27 – Wed 30 Dec",
+   "nights": 3
+  },
+  "suzhou": {
+   "name": "Suzhou",
+   "cin": "2026-12-30",
+   "cout": "2027-01-02",
+   "dates": "Wed 30 Dec – Sat 2 Jan",
+   "nights": 3
+  }
+ },
+ "stays": [
+  {
+   "id": "sh-homeinn-selected-daning",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 428135,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Business Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "25 m²"
+    },
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "Cheaper room type; window not checked"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 460,
+    "label": "2 × Business Queen Room",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sh-yitel-railway-south",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 48533183,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Business Queen Room (prepay rate)",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Business Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "15–18 m²"
+    },
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "Cheaper room type; window not checked"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 488,
+    "label": "2 × Business Queen Room (prepay rate)",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sh-citadines-xujiahui",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 760893,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Studio Deluxe",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Studio Deluxe",
+       "qty": 2
+      }
+     ],
+     "note": "33 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 601,
+    "label": "2 × Studio Deluxe",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sh-yuju-jiashan",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 2541666,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Boutique Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Boutique Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "55 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 713,
+    "label": "2 × Boutique Queen Room",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sh-mike-apartment-changshou",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 104929949,
+     "cityId": 2,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Light Luxury Queen",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Light Luxury Queen",
+       "qty": 2
+      }
+     ],
+     "note": "30–35 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 832,
+    "label": "2 × Light Luxury Queen",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sh-tonight-maoming",
+   "city": "shanghai",
+   "checkIn": "2026-12-27",
+   "checkOut": "2026-12-30",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 105619339,
+     "cityId": 2,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Yong Ye Light Luxury Exquisite Quadruple Room",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Yong Ye Light Luxury",
+       "qty": 1
+      }
+     ],
+     "note": "78 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 655,
+    "label": "Yong Ye Light Luxury Exquisite Quadruple Room",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-galory-jialeli",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 124751200,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Pingjiang Cozy Family Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Pingjiang Cozy Family Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "15–20 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 301,
+    "label": "2 × Pingjiang Cozy Family Double Bed Room",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-whisper-terrace-taohuawu",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 129257944,
+     "cityId": 14,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Lin Yin Two-Bedroom Two-Bathroom Family Suite",
+     "privacy": "two_bed_two_bath",
+     "parts": [
+      {
+       "match": "^Lin Yin Two-Bedroom Two-Bathroom Family Suite",
+       "qty": 1
+      }
+     ],
+     "note": "40–45 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 375,
+    "label": "Lin Yin Two-Bedroom Two-Bathroom Family Suite",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-zizai-jiasu-inn",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 6312584,
+     "cityId": 14,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Family Room Suite 2-Bedroom Courtyard-View (2 bathrooms)",
+     "privacy": "two_bed_two_bath",
+     "parts": [
+      {
+       "match": "^Family Room Suite.*2-Bedroom",
+       "qty": 1
+      }
+     ],
+     "note": "40 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 391,
+    "label": "Family Room Suite 2-Bedroom Courtyard-View (2 bathrooms)",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-one-hotel-yinguo",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 110706069,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Leisure Enjoyment Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Leisure Enjoyment Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "16–18 each m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 460,
+    "label": "2 × Leisure Enjoyment Double Bed Room",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-yinxiang-yisu-guanqian",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 110191058,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "1 × Yunman King + 1 × Hibiscus King",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Yunman King",
+       "qty": 1
+      },
+      {
+       "match": "^Hibiscus King",
+       "qty": 1
+      }
+     ],
+     "note": "20–25 m² each"
+    },
+    {
+     "label": "2 × Hibiscus King Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Hibiscus King",
+       "qty": 2
+      }
+     ],
+     "note": "Same pair type for both"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 533,
+    "label": "1 × Yunman King + 1 × Hibiscus King",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-liuxiang-lindun",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 1687292,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Refreshing Double Bed Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Refreshing Double Bed Room",
+       "qty": 2
+      }
+     ],
+     "note": "30–35 each m²"
+    },
+    {
+     "label": "2 × Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "Cheaper room type; window not checked"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 551,
+    "label": "2 × Refreshing Double Bed Room",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-jinling-aster-sanxiang",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 436527,
+     "cityId": 14,
+     "rooms": 2
+    }
+   ],
+   "targets": [
+    {
+     "label": "2 × Superior Queen Room",
+     "privacy": "separate_rooms",
+     "parts": [
+      {
+       "match": "^Superior Queen Room",
+       "qty": 2
+      }
+     ],
+     "note": "25 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 626,
+    "label": "2 × Superior Queen Room",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-citadines-jinji-lake",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 1195717,
+     "cityId": 14,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Deluxe Two-Bedroom Suite (2 bathrooms)",
+     "privacy": "two_bed_two_bath",
+     "parts": [
+      {
+       "match": "^Deluxe Two-Bedroom Suite",
+       "qty": 1
+      }
+     ],
+     "note": "134 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 733,
+    "label": "Deluxe Two-Bedroom Suite (2 bathrooms)",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-hongfeng-apartment-sip",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 119330789,
+     "cityId": 14,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Deluxe 2-bedroom And 1-living Room Suite",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Deluxe 2-bedroom And 1-living Room Suite",
+       "qty": 1
+      }
+     ],
+     "note": "72–78 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 275,
+    "label": "Deluxe 2-bedroom And 1-living Room Suite",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-phoenix-intl-apartment",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 1285990,
+     "cityId": 14,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Deluxe 2-bed Room",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Deluxe 2-bed Room",
+       "qty": 1
+      }
+     ],
+     "note": "110 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 369,
+    "label": "Deluxe 2-bed Room",
+    "on": "6 Dec"
+   }
+  },
+  {
+   "id": "sz-anyi-hotel-guanqian",
+   "city": "suzhou",
+   "checkIn": "2026-12-30",
+   "checkOut": "2027-01-02",
+   "sources": [
+    {
+     "site": "trip",
+     "hotelId": 127928998,
+     "cityId": 14,
+     "rooms": 1
+    }
+   ],
+   "targets": [
+    {
+     "label": "Comfortable Family Suite, two bedrooms",
+     "privacy": "two_bed",
+     "parts": [
+      {
+       "match": "^Comfortable Family Suite",
+       "qty": 1
+      }
+     ],
+     "note": "40 m²"
+    }
+   ],
+   "shortlist": true,
+   "was": {
+    "total": 684,
+    "label": "Comfortable Family Suite, two bedrooms",
+    "on": "6 Dec"
+   }
+  }
+ ]
+}

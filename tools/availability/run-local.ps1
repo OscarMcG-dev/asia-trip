@@ -1,13 +1,14 @@
 # Trip.com blocks GitHub's servers, so this runs the full check from this PC and publishes it
 # to the "availability" branch that china-stays/live/ reads. Safe to run by hand or on a schedule.
 # -Config beijing checks china-stays/beijing-live/stays.json and publishes to the "availability-beijing" branch.
-param([ValidateSet('live', 'beijing')][string]$Config = 'live')
+# -Config shsz checks china-stays/shanghai-suzhou-live/stays.json and publishes to the "availability-shsz" branch.
+param([ValidateSet('live', 'beijing', 'shsz')][string]$Config = 'live')
 $ErrorActionPreference = 'Stop'
 $here = $PSScriptRoot
 $site = Resolve-Path (Join-Path $here '..\..')
-$folder = @{ live = 'live'; beijing = 'beijing-live' }[$Config]
-$branch = @{ live = 'availability'; beijing = 'availability-beijing' }[$Config]
-$work = Join-Path $env:TEMP $(if ($Config -eq 'live') { 'stays-availability' } else { 'stays-availability-beijing' })
+$folder = @{ live = 'live'; beijing = 'beijing-live'; shsz = 'shanghai-suzhou-live' }[$Config]
+$branch = @{ live = 'availability'; beijing = 'availability-beijing'; shsz = 'availability-shsz' }[$Config]
+$work = Join-Path $env:TEMP $(if ($Config -eq 'live') { 'stays-availability' } else { "stays-availability-$Config" })
 $log = Join-Path $work 'last-run.log'
 New-Item -ItemType Directory -Force $work | Out-Null
 Start-Transcript -Path $log -Force | Out-Null

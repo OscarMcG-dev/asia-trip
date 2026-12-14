@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shanghai &amp; Suzhou Rooms</title>
+<meta name="description" content="Shanghai 27–30 Dec and Suzhou 30 Dec – 2 Jan: stays where Casper gets his own room, with live prices.">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3f4f2; --surface:#fff; --raised:#eef0ed; --fg:#14202b; --muted:#5d6872; --line:#dde1dc; --ink:#14202b;
+  --jade:#0f7a68; --jade-soft:#dcf1ec; --indigo:#3446c9; --indigo-soft:#e3e7fb;
+  --cinnabar:#c23a22; --cinnabar-soft:#f8e3de; --amber:#8a5a00; --amber-soft:#fbefd6; --plum:#7b3f8c; --plum-soft:#f1e4f4;
+  --shadow:0 1px 3px rgba(20,32,43,.06),0 10px 28px rgba(20,32,43,.09);
+  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0a0e12; --surface:#131a21; --raised:#1a232c; --fg:#e4e9ee; --muted:#93a0ab; --line:#25303a; --ink:#e4e9ee;
+  --jade:#4fc9b3; --jade-soft:#123029; --indigo:#93a3ff; --indigo-soft:#1d2448;
+  --cinnabar:#ff8a70; --cinnabar-soft:#3a1d16; --amber:#f0b95a; --amber-soft:#2e2412; --plum:#d79be6; --plum-soft:#2f1d36;
+  --shadow:0 1px 3px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.4); color-scheme:dark}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 var(--body)}
+a{color:var(--indigo);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:500}
+.page{max-width:780px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top,0px)) 14px calc(40px + env(safe-area-inset-bottom,0px))}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+header h1{font-size:31px;font-weight:750;letter-spacing:-.02em;margin:4px 0 12px}
+
+.status{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:13.5px}
+.status .dot{width:9px;height:9px;border-radius:50%;background:var(--jade);box-shadow:0 0 0 4px var(--jade-soft);flex:none}
+.status.late .dot{background:var(--amber);box-shadow:0 0 0 4px var(--amber-soft)}
+.status.err .dot{background:var(--cinnabar);box-shadow:0 0 0 4px var(--cinnabar-soft)}
+.status span.grow{flex:1}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:600;background:var(--surface);white-space:nowrap}
+.btn:hover{background:var(--raised)}
+.btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:focus-visible{outline:2px solid var(--indigo)}
+
+.cities{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 10px}
+.cityt{all:unset;box-sizing:border-box;cursor:pointer;background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:11px 13px;display:grid;gap:2px}
+.cityt[aria-pressed="true"]{border-color:var(--ink);box-shadow:var(--shadow)}
+.cityt b{font:750 19px var(--display)}
+.cityt small{font:500 11.5px var(--mono);color:var(--muted)}
+.cityt .from{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--raised);color:var(--fg);white-space:nowrap}
+.pill.ok{background:var(--jade-soft);color:var(--jade)}
+.pill.low{background:var(--amber-soft);color:var(--amber)}
+.pill.gone{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.pill.new{background:var(--indigo-soft);color:var(--indigo)}
+.pill.short{background:var(--plum-soft);color:var(--plum)}
+.pill.rating{font-family:var(--mono);font-weight:500}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.filters .btn{padding:6px 12px;font-size:13px}
+.filters .btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+.stay{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;margin-bottom:14px}
+.stay.gone{box-shadow:none;opacity:.72}
+.photos{display:flex;gap:2px;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--raised);height:190px}
+.photos img{height:100%;width:auto;max-width:88%;object-fit:cover;scroll-snap-align:start;flex:none;cursor:zoom-in}
+.photos .none{margin:auto;color:var(--muted);font-size:13px}
+.head{padding:12px 14px 4px;display:grid;gap:6px}
+.head .row{display:flex;align-items:baseline;gap:8px;justify-content:space-between}
+.head h3{font-size:20px;font-weight:750}
+.head .full{font-size:12.5px;color:var(--muted)}
+.head .from{font:500 15px var(--mono);white-space:nowrap}
+.pills{display:flex;flex-wrap:wrap;gap:6px}
+
+.panel{margin:10px 14px;border-radius:14px;padding:10px;display:grid;gap:8px;align-content:start}
+.panel>h4{margin:0;font:600 11.5px var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.p-space{background:var(--indigo-soft)} .p-space>h4{color:var(--indigo)}
+.p-wash{background:var(--jade-soft)} .p-wash>h4{color:var(--jade)}
+.p-move{background:var(--amber-soft)} .p-move>h4{color:var(--amber)}
+.p-rooms{background:var(--raised)} .p-rooms>h4{color:var(--muted)}
+.p-good{background:var(--jade-soft)} .p-good>h4{color:var(--jade)}
+.p-watch{background:var(--amber-soft)} .p-watch>h4{color:var(--amber)}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;align-content:start}
+.cell{background:var(--surface);border-radius:10px;padding:6px 9px;min-width:0}
+.cell small{display:block;font:500 10.5px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.cell span{display:block;font-size:13.5px;font-weight:600;overflow-wrap:anywhere}
+.cell.warn span{color:var(--amber)} .cell.bad span{color:var(--cinnabar)} .cell.good span{color:var(--jade)}
+.spec3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 14px}
+.spec3 .panel{margin:0}
+.spec3 .specs{grid-template-columns:1fr}
+
+.opt{background:var(--surface);border-radius:12px;padding:10px;display:grid;gap:8px}
+.opt.off{opacity:.65}
+.opt .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.opt .lab{font-weight:650;font-size:14.5px}
+.opt .price{text-align:right;font:500 18px var(--mono);white-space:nowrap}
+.opt .price small{display:block;font-size:11.5px;color:var(--muted)}
+.opt .cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:6px}
+.opt .cells .cell{background:var(--raised)}
+.choose{font-size:13px;background:var(--indigo-soft);border-radius:9px;padding:6px 9px}
+.choose small{display:block;font:500 10.5px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--indigo)}
+.choose b{font-weight:600}
+.tiles{display:grid;gap:6px}
+.tile{background:var(--surface);border-radius:10px;padding:7px 10px;font-size:13.5px}
+details.more{margin:0 14px}
+details.more>summary{cursor:pointer;list-style:none;font-size:13px;font-weight:600;color:var(--indigo);padding:4px 0}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:'▸ '}
+details.more[open]>summary::before{content:'▾ '}
+details.more .panel{margin:8px 0}
+.foot{display:flex;gap:8px;align-items:center;padding:11px 14px;margin-top:10px;background:var(--raised)}
+.foot .btn{flex:1}
+.spark{width:44px;height:14px;vertical-align:middle}
+.spark path{fill:none;stroke:currentColor;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+footer{margin-top:28px;display:grid;gap:8px}
+footer .tile{background:var(--surface);border:1px solid var(--line);font-size:13px;color:var(--muted)}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
+.lightbox img{max-width:96vw;max-height:92vh;border-radius:8px}
+@media (max-width:560px){
+  header h1{font-size:27px}
+  .spec3{gap:5px;margin:10px 10px}
+  .spec3 .panel{padding:7px;gap:5px}
+  .spec3 .panel>h4{font-size:10px;letter-spacing:.03em}
+  .cell{padding:5px 7px}
+  .cell span{font-size:12.5px}
+  .panel{margin:10px}
+  details.more{margin:0 10px}
+  .photos{height:170px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="eyebrow">China stays · own rooms</div>
+    <h1>Shanghai &amp; Suzhou</h1>
+    <div class="status" id="status"><span class="dot"></span><span class="grow" id="statusText">Loading…</span><button class="btn" id="reload" type="button">Reload</button></div>
+    <div class="cities" id="cities" role="group" aria-label="City"></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter">
+      <button class="btn" type="button" data-f="avail">Available</button>
+      <button class="btn" type="button" data-f="all">All</button>
+      <button class="btn" type="button" data-f="short">Shortlist</button>
+      <button class="btn" type="button" data-f="new">New finds</button>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer>
+    <div class="tile">NZ$ totals for all three nights and all three of you, taxes in, as Trip.com shows them logged out. Two rooms: each party pays its own room. A two-bedroom flat: Oscar &amp; Ina two thirds, Casper one third.</div>
+    <div class="tile"><a href="../decide/">Decide &amp; book page</a> · <a href="../../trains/">Trains</a> · <a href="../beijing-live/">Beijing rooms</a></div>
+  </footer>
+</div>
+<script>
+const Q = new URLSearchParams(location.search);
+const DATA_URL = Q.get('data') || 'https://raw.githubusercontent.com/OscarMcG-dev/asia-trip/availability-shsz/availability.json';
+const PRIV = {separate_rooms: 'Two rooms, own bathrooms', two_bed_two_bath: 'Flat · 2 bedrooms, 2 bathrooms', two_bed: 'Flat · 2 bedrooms, 1 bathroom'};
+const SITE = {trip: 'Trip.com', booking: 'Booking.com'};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nz = n => '$' + Math.round(n).toLocaleString('en-NZ');
+const ago = t => { const m = Math.round((Date.now() - Date.parse(t)) / 60000); if (m < 1) return 'just now'; if (m < 60) return `${m} min ago`; const h = Math.floor(m / 60); return h < 24 ? `${h} h ago` : `${Math.floor(h / 24)} days ago`; };
+const store = { get(k, d){ try{ return JSON.parse(localStorage.getItem('shsz.' + k)) ?? d; }catch{ return d; } }, set(k, v){ try{ localStorage.setItem('shsz.' + k, JSON.stringify(v)); }catch{} } };
+let cfg, meta = {}, avail, lastGenerated = null;
+let city = Q.get('city') || store.get('city', 'shanghai'), filter = store.get('filter', 'avail');
+
+const bookUrl = (s, st) => s.site === 'trip'
+  ? `https://www.trip.com/hotels/detail/?cityId=${s.cityId}&hotelId=${s.hotelId}&checkIn=${st.checkIn}&checkOut=${st.checkOut}&adult=3&children=0&crn=${s.rooms || 1}&curr=NZD&barcurr=NZD&locale=en-XX`
+  : `https://www.booking.com/hotel/cn/${s.slug}.en-gb.html?checkin=${st.checkIn}&checkout=${st.checkOut}&group_adults=3&no_rooms=${s.rooms || 1}&group_children=0&selected_currency=NZD`;
+
+function split(b, privacy){
+  if (privacy !== 'separate_rooms') return [b.total * 2 / 3, b.total / 3];
+  const p = b.picked || [];
+  if (p.length === 2 && p.every(x => x.qty === 1)){ const [a, c] = [...p].sort((x, y) => y.total - x.total); return [a.total, c.total]; }
+  return [b.total / 2, b.total / 2];
+}
+const live = st => (avail?.stays?.[st.id]?.targets || []).filter(t => t.best);
+const cheapest = st => live(st).map(t => t.best.total).sort((a, b) => a - b)[0];
+function stayStatus(st){
+  const a = avail?.stays?.[st.id];
+  if (!a) return ['', 'Not checked yet'];
+  if (!a.sources.some(s => s.ok)) return ['', 'Could not check'];
+  const l = live(st);
+  if (!l.length) return ['gone', 'Sold out for our dates'];
+  const low = l.some(t => t.best.left != null && t.best.left <= 2);
+  const first = a.targets[0]?.best;
+  if (!first) return ['low', 'First choice gone'];
+  return low ? ['low', 'Last rooms'] : ['ok', 'Available'];
+}
+const cancelShort = t => { const m = String(t || '').match(/before\s+(\d{1,2}:\d{2}),?\s+(\w{3})\s+(\d{1,2})/i); return m ? `${m[1]}, ${m[3]} ${m[2]}` : (t ? t.replace(/\s*\(.*$/, '') : ''); };
+
+function spark(h){
+  const pts = (h || []).filter(p => p[1] > 0);
+  if (pts.length < 2) return '';
+  const xs = pts.map(p => Date.parse(p[0])), ys = pts.map(p => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const d = pts.map((p, i) => `${i ? 'L' : 'M'}${(x1 > x0 ? (xs[i] - x0) / (x1 - x0) * 62 + 1 : 32).toFixed(1)} ${(y1 > y0 ? 16 - (ys[i] - y0) / (y1 - y0) * 14 : 9).toFixed(1)}`).join('');
+  return ` <svg class="spark" viewBox="0 0 64 18" aria-hidden="true"><path d="${d}"/></svg>`;
+}
+const cell = (k, v, cls = '') => v == null || v === '' ? '' : `<div class="cell ${cls}"><small>${esc(k)}</small><span>${v}</span></div>`;
+
+function optTile(st, t, i, hist){
+  const b = t.best;
+  const sub = [PRIV[t.privacy], t.note].filter(Boolean).join(' · ');
+  if (!b){
+    const why = t.options.flatMap(o => o.missing || []).map(x => x.replace(/\\/g, '')).join('; ') || 'Could not check';
+    return `<div class="opt off"><div class="top"><div><div class="lab">${esc(t.label)}</div><div class="cell" style="background:none;padding:0"><small>${esc(sub)}</small></div></div><div class="price">—</div></div>
+      <div class="cells">${cell('Status', esc(/sold out/i.test(why) ? 'Sold out' : why), 'bad')}${i === 0 && st.was ? cell('Was, ' + st.was.on, nz(st.was.total)) : ''}</div></div>`;
+  }
+  const [c, k] = split(b, t.privacy);
+  const was = i === 0 && st.was ? st.was.total : (i === 0 && st.found ? st.found.total : null);
+  const diff = was ? Math.round(b.total - was) : 0;
+  const chg = was ? (diff ? `<span style="color:var(--${diff > 0 ? 'cinnabar' : 'jade'})">${diff > 0 ? '▲' : '▼'} ${nz(Math.abs(diff))}</span>` : 'Same') + spark(hist[t.label]) : null;
+  const pick = (b.picked || []).map(p => `${p.qty > 1 ? p.qty + ' × ' : ''}${p.name}`).join(' + ');
+  return `<div class="opt"><div class="top"><div><div class="lab">${esc(t.label)}</div><div class="cell" style="background:none;padding:0"><small>${esc(sub)}</small></div></div>
+      <div class="price">${nz(b.total)}<small>${nz(b.perNight)}/night</small></div></div>
+    <div class="cells">
+      ${cell('Oscar & Ina', nz(c))}${cell('Casper', nz(k))}
+      ${cell(b.freeCancel ? 'Free cancel to' : 'Cancel', esc(b.freeCancel ? cancelShort(b.cancel) || 'Yes' : 'Not free'), b.freeCancel ? 'good' : 'bad')}
+      ${b.left != null && b.left <= 5 ? cell('Left', b.left === 1 ? 'Last one' : `${b.left} of this type`, b.left <= 2 ? 'bad' : 'warn') : cell('Left', 'Plenty', 'good')}
+      ${chg ? cell('vs ' + (st.was || st.found).on, chg) : ''}
+    </div>
+    <div class="choose"><small>On ${SITE[b.site]}, choose</small><b>${esc(pick)}</b></div></div>`;
+}
+
+function card(st, i){
+  const m = meta[st.id] || {};
+  const a = avail?.stays?.[st.id];
+  const [cls, label] = stayStatus(st);
+  const from = cheapest(st);
+  const sp = m.spec || {};
+  const photos = (m.photos || []).slice(0, 6);
+  const targets = a ? a.targets : st.targets.map(t => ({...t, best: null, options: []}));
+  const winCls = /not|no window|hallway/i.test(sp.window || '') || !sp.window ? 'warn' : '';
+  const goods = (m.good || []), watch = [...(m.caution ? [m.caution] : []), ...(m.watch || []), ...(m.foreigners_ok && m.foreigners_ok !== true && m.foreigners_ok !== 'yes' ? ['Foreign guests not confirmed'] : [])];
+  const facts = (m.facts || []).map(([k, v]) => `<div class="tile"><b>${esc(k)}:</b> ${esc(v)}</div>`);
+  if (m.location_note) facts.unshift(`<div class="tile">${esc(m.location_note)}</div>`);
+  if (m.privacy_note) facts.push(`<div class="tile">${esc(m.privacy_note)}</div>`);
+  const primary = st.sources[0];
+  return `<article class="stay ${cls === 'gone' ? 'gone' : ''}" id="${esc(st.id)}">
+    <div class="photos">${photos.length ? photos.map((u, j) => `<img src="${esc(u)}" alt="${esc(m.name)} photo ${j + 1}" loading="lazy">`).join('') : '<span class="none">No photos</span>'}</div>
+    <div class="head">
+      <div class="row"><h3>${esc(m.name || st.id)}</h3><span class="from">${from ? 'from ' + nz(from) : '—'}</span></div>
+      ${m.full && m.full !== m.name ? `<div class="full">${esc(m.full)}${m.local ? ' · ' + esc(m.local) : ''}</div>` : ''}
+      <div class="pills">
+        <span class="pill ${cls}">${esc(label)}</span>
+        ${st.shortlist ? '<span class="pill short">Shortlist</span>' : ''}${st.new ? '<span class="pill new">New find</span>' : ''}
+        ${m.rating ? `<span class="pill rating">${esc(m.rating)}${m.reviews ? ' · ' + esc(Number(m.reviews).toLocaleString('en-NZ')) + ' reviews' : ''}</span>` : ''}
+      </div>
+    </div>
+    <div class="spec3">
+      <div class="panel p-space"><h4>Space</h4><div class="specs">${cell('Layout', esc(sp.layout || '—'))}${cell('Size', esc(sp.size || '—'))}${cell('Beds', esc(sp.beds || '—'))}</div></div>
+      <div class="panel p-wash"><h4>Sleep &amp; wash</h4><div class="specs">${cell('Bathrooms', esc(sp.baths || '—'))}${cell('Window', esc(sp.window || 'Not stated'), winCls)}</div></div>
+      <div class="panel p-move"><h4>Getting around</h4><div class="specs">${cell('Metro walk', esc(sp.metro || '—'))}${cell('Centre', esc(sp.centre || '—'))}</div></div>
+    </div>
+    <div class="panel p-rooms"><h4>Room options</h4>${targets.map((t, j) => optTile(st, t, j, a?.history || {})).join('')}</div>
+    ${goods.length || watch.length || facts.length ? `<details class="more"><summary>More</summary>
+      ${goods.length ? `<div class="panel p-good"><h4>Good</h4><div class="tiles">${goods.map(g => `<div class="tile">${esc(g)}</div>`).join('')}</div></div>` : ''}
+      ${watch.length ? `<div class="panel p-watch"><h4>Worth knowing</h4><div class="tiles">${watch.map(g => `<div class="tile">${esc(g)}</div>`).join('')}</div></div>` : ''}
+      ${facts.length ? `<div class="panel p-move"><h4>Location</h4><div class="tiles">${facts.join('')}</div></div>` : ''}
+    </details>` : ''}
+    <div class="foot">${st.sources.map(s => `<a class="btn ${s === primary ? 'primary' : ''}" href="${esc(bookUrl(s, st))}" target="_blank" rel="noopener">Open on ${SITE[s.site]}</a>`).join('')}</div>
+  </article>`;
+}
+
+function renderCities(){
+  $('#cities').innerHTML = Object.entries(cfg.cities).map(([id, c]) => {
+    const list = cfg.stays.filter(s => s.city === id);
+    const ok = list.filter(s => cheapest(s) != null);
+    const min = ok.map(cheapest).sort((a, b) => a - b)[0];
+    const nNew = list.filter(s => s.new).length;
+    return `<button class="cityt" type="button" data-c="${id}" aria-pressed="${id === city}"><b>${esc(c.name)}</b><small>${esc(c.dates)} · ${c.nights} nights</small>
+      <span class="from">${avail ? `<span class="pill ok">${ok.length}/${list.length} open</span>${min ? `<span class="pill num">from ${nz(min)}</span>` : ''}` : ''}${nNew ? `<span class="pill new">${nNew} new</span>` : ''}</span></button>`;
+  }).join('');
+  document.querySelectorAll('.cityt').forEach(b => b.onclick = () => { city = b.dataset.c; store.set('city', city); render(); });
+}
+
+function render(){
+  renderCities();
+  let list = cfg.stays.filter(st => st.city === city);
+  if (filter === 'avail' && avail) list = list.filter(st => cheapest(st) != null);
+  if (filter === 'short') list = list.filter(st => st.shortlist);
+  if (filter === 'new') list = list.filter(st => st.new);
+  list.sort((x, y) => (cheapest(x) ?? 1e9) - (cheapest(y) ?? 1e9));
+  $('#main').innerHTML = list.length ? list.map(card).join('') : '<div class="empty">Nothing here.</div>';
+  document.querySelectorAll('#filters .btn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === filter)));
+}
+
+function renderStatus(err){
+  const box = $('#status'), txt = $('#statusText');
+  box.classList.remove('late', 'err');
+  if (!avail){ box.classList.add('err'); txt.textContent = err ? `Prices could not load (${err})` : 'Loading…'; return; }
+  const all = Object.values(avail.stays).flatMap(s => s.sources);
+  let newest = null;
+  for (const s of all) if (s.ok && !s.stale && s.checkedAt && (!newest || s.checkedAt > newest)) newest = s.checkedAt;
+  const failed = all.filter(s => !s.ok || s.stale).length;
+  if (newest && (Date.now() - Date.parse(newest)) / 3600000 > 12) box.classList.add('late');
+  txt.textContent = `Prices checked ${newest ? ago(newest) : 'never'}${failed ? ` · ${failed} unreadable` : ''}`;
+}
+
+async function loadAvail(){
+  try{
+    const r = await fetch(DATA_URL + (DATA_URL.includes('?') ? '&' : '?') + 't=' + Date.now(), {cache: 'no-store'});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const j = await r.json();
+    const changed = j.generated !== lastGenerated;
+    avail = j; lastGenerated = j.generated;
+    if (changed) render();
+    renderStatus();
+  }catch(e){ renderStatus(e.message); }
+}
+
+document.addEventListener('click', e => {
+  const img = e.target.closest('.photos img');
+  if (img){ const lb = document.createElement('div'); lb.className = 'lightbox'; lb.innerHTML = `<img src="${esc(img.src)}" alt="">`; lb.onclick = () => lb.remove(); document.body.append(lb); }
+});
+
+async function boot(){
+  [cfg, meta] = await Promise.all(['stays.json', 'meta.json'].map(u => fetch(u, {cache: 'no-cache'}).then(r => r.json())));
+  if (!cfg.cities[city]) city = 'shanghai';
+  document.querySelectorAll('#filters .btn').forEach(b => b.onclick = () => { filter = b.dataset.f; store.set('filter', filter); render(); });
+  $('#reload').onclick = loadAvail;
+  render();
+  await loadAvail();
+  setInterval(loadAvail, 3 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) loadAvail(); });
+}
+boot().catch(e => { $('#main').innerHTML = `<div class="empty">Could not load: ${esc(e.message)}</div>`; });
+</script>
+</body>
+</html>

@@ -1,0 +1,672 @@
+{
+ "sh-homeinn-selected-daning": {
+  "name": "Homeinn",
+  "full": "Homeinn Selected Hotel (Shanghai Daning International Plaza Xizang North Road Subway Station)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/0586412000smncn1v7814_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/02031120008awzmhy667A_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4z12000cm9yvz69CA9_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3r12000cm6kha7335E_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.5,
+  "reviews": 3236,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "25 m² each",
+   "beds": "Double + double",
+   "baths": "One each",
+   "window": "Yes",
+   "metro": "11 min",
+   "centre": "~20 min (est.)"
+  },
+  "facts": [
+   [
+    "Nearest metro",
+    "One line, no change to the centre"
+   ],
+   [
+    "From our arrival station",
+    "50+ min"
+   ]
+  ],
+  "good": [
+   "Bigger rooms and a higher rating",
+   "Shopping mall next door"
+  ],
+  "watch": [
+   "Residential area north of the centre"
+  ],
+  "caution": "Long ride from our arrival station"
+ },
+ "sh-yitel-railway-south": {
+  "name": "Yitel",
+  "full": "Yitel Collection (Shanghai Train Station South Square)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/20091900000173epuFA2F_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/20041900000170007C407_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/20061900000171nxrB822_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/20091900000173e3u7677_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/2007190000017ho67DF9C_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.2,
+  "reviews": 4677,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "15–18 m² each",
+   "beds": "Queen + queen",
+   "baths": "One each",
+   "window": "Yes",
+   "metro": "8 min",
+   "centre": "2 metro stops"
+  },
+  "facts": [
+   [
+    "Nearest metro",
+    "Three lines"
+   ],
+   [
+    "From our arrival station",
+    "~45 min by metro, ~30 by taxi"
+   ],
+   [
+    "Train to Suzhou",
+    "12 min walk, if it leaves from this station"
+   ]
+  ],
+  "good": [
+   "Walk to a main railway station with trains to Suzhou",
+   "Laundry room, 24-hour front desk"
+  ],
+  "watch": [
+   "Busy station surroundings, not a pretty area"
+  ],
+  "caution": null
+ },
+ "sh-citadines-xujiahui": {
+  "name": "Citadines",
+  "full": "Citadines Xujiahui Shanghai",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/0222b120008adsdjd69FC_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200i1e000001fscjg27B9_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200j1e000001ft14aB4F9_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200p1e000001fq4m8FF02_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/20061b000001a2j1a3CBA_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.5,
+  "reviews": 1438,
+  "spec": {
+   "layout": "2 studios",
+   "size": "33 m² each",
+   "beds": "Queen + queen",
+   "baths": "One each",
+   "window": "Yes (city view)",
+   "metro": "7 min",
+   "centre": "6–7 km"
+  },
+  "facts": [
+   [
+    "Nearest metro",
+    "One line"
+   ],
+   [
+    "From our arrival station",
+    "~45 min by metro, 25–35 by taxi"
+   ],
+   [
+    "Train to Suzhou",
+    "~30 min to the station, no change"
+   ]
+  ],
+  "good": [
+   "Studios with full kitchen and washer-dryer",
+   "9.5 from 1,438 reviews; fresh breakfast"
+  ],
+  "watch": [
+   "South-west of the centre: metro or taxi for sights",
+   "Each studio is one open room"
+  ],
+  "caution": null
+ },
+ "sh-yuju-jiashan": {
+  "name": "Yuju",
+  "full": "Yuju Hotel Apartment (Shanghai Zhongshan Hospital, Jiashan Road Metro Station)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc5712000to0n4itF981_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1c12000to0mewq3F6B_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4112000t0eg4x2EA34_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4312000t0eg85cAEDC_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3212000uf093y8632F_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.3,
+  "reviews": 293,
+  "spec": {
+   "layout": "2 flats",
+   "size": "55 m² each",
+   "beds": "Queen + queen",
+   "baths": "One each",
+   "window": "Yes (garden view)",
+   "metro": "6 min",
+   "centre": "Cafés and old lanes on foot"
+  },
+  "facts": [
+   [
+    "Nearest metro",
+    "Two lines"
+   ],
+   [
+    "From our arrival station",
+    "~50 min by metro, 30–40 by taxi"
+   ],
+   [
+    "Train to Suzhou",
+    "~30 min, one change"
+   ]
+  ],
+  "good": [
+   "Two real flats with kitchens: the most space for the money",
+   "Cafés and old shopping lanes within a 15 min walk"
+  ],
+  "watch": [
+   "Each flat is one long open-plan room",
+   "Fewer reviews than the hotels (293)"
+  ],
+  "caution": null
+ },
+ "sh-mike-apartment-changshou": {
+  "name": "Mike Apartment",
+  "full": "Mike Apartment (Changshou Road Subway Station)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc5o12000fh3mmeh1BF5_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1a12000fh3kk5a8C2F_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1x12000fh3nljo7461_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3q12000fh0nr9l52FA_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1612000dzdj2bv107E_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.3,
+  "reviews": 3360,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "30–35 m² each",
+   "beds": "Queen + queen",
+   "baths": "One each",
+   "window": "Yes, with balcony",
+   "metro": "7 min",
+   "centre": "~3.5 km"
+  },
+  "facts": [
+   [
+    "Nearest metro",
+    "Two lines"
+   ],
+   [
+    "From our arrival station",
+    "~45 min by metro, ~30 by taxi"
+   ],
+   [
+    "Train to Suzhou",
+    "10–15 min by taxi"
+   ]
+  ],
+  "good": [
+   "Balconies and washer-dryers; 9.3 from 3,360 reviews",
+   "Two metro lines within 11 min"
+  ],
+  "watch": [
+   "CNY 200 deposit per room at check-in",
+   "Some reviews mention slow service or noise"
+  ],
+  "caution": null
+ },
+ "sh-tonight-maoming": {
+  "name": "Tonight Homestay",
+  "full": "Tonight Homestay West Nanjing Road, Maoming Building (Guisu)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc4k12000rdih97596B4_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2q12000rdihqs369DF_R_960_660_R5_D.jpg",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/741941690.jpg?k=a591897a706cc32dbe73f158a90d8b603e60a0d1040614a448a98075699274b6",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/741941640.jpg?k=9566d6ea542d5b1ecabb1fcd6a94d342ba93b944770d2b01616f3f2320b765ad",
+   "https://cf.bstatic.com/xdata/images/hotel/max1024x768/816773801.jpg?k=da9e266f2a8590b9a2eaf0fd554b77543acdd01ae5910ff55c1bf0a6b4347319"
+  ],
+  "rating": 9.0,
+  "reviews": 250,
+  "spec": {
+   "layout": "Flat, 2 bedrooms",
+   "size": "78 m² in all",
+   "beds": "Queen + queen",
+   "baths": "1 shared",
+   "window": null,
+   "metro": "3 min",
+   "centre": "In the centre"
+  },
+  "facts": [
+   [
+    "Nearest metro",
+    "Three lines, one straight to our arrival station"
+   ],
+   [
+    "From our arrival station",
+    "~35 min, no change"
+   ]
+  ],
+  "good": [
+   "Central, by a big shopping street and food lanes",
+   "Kitchen and washing machine"
+  ],
+  "watch": [
+   "The exact flat is assigned after booking: check the photos match",
+   "One bathroom for three"
+  ],
+  "caution": "Last unit at this price"
+ },
+ "sz-galory-jialeli": {
+  "name": "GALORY",
+  "full": "Suzhou Encounter Jiale Li GALORY Hotel (Guanqian Street Pingjiang Road)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc2b12000qgomt25A8C7_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1n12000pptn0acBFC2_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1d12000pptnj1rEAA5_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5w12000hbc0x4761A1_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.4,
+  "reviews": 438,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "15–20 m² each",
+   "beds": "Queen + queen",
+   "baths": "One each",
+   "window": "Not confirmed",
+   "metro": "10 min",
+   "centre": "~25 min (est.)"
+  },
+  "facts": [
+   [
+    "To the centre",
+    "By metro or on foot, about the same"
+   ],
+   [
+    "Train station",
+    "Direct metro line"
+   ]
+  ],
+  "good": [
+   "Queen bed each, beside a park on the old town’s south side",
+   "Price includes a 20% deal"
+  ],
+  "watch": [
+   "Tight for luggage"
+  ],
+  "caution": "Window not confirmed"
+ },
+ "sz-whisper-terrace-taohuawu": {
+  "name": "Whisper",
+  "full": "Whisper Suzhou Whispers · Terrace Elegant House",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc2u12000rsczzwg0129_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2h12000rsd3pml2091_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0r12000rsd00eb890E_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5312000lalmuho5F2D_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0201w12000lakqh6tD735_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.5,
+  "reviews": 349,
+  "spec": {
+   "layout": "Flat, 2 bedrooms",
+   "size": "40–45 m² in all",
+   "beds": "Queen + single",
+   "baths": "2",
+   "window": "Yes (city view)",
+   "metro": "11 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "8 min by taxi"
+   ]
+  ],
+  "good": [
+   "Courtyard house with a terrace",
+   "Washer-dryer; host replies fast"
+  ],
+  "watch": [
+   "Self check-in, no front desk",
+   "Can be chilly; a few reviews mention damp bathrooms"
+  ],
+  "caution": "Single bed for Casper"
+ },
+ "sz-zizai-jiasu-inn": {
+  "name": "Zizai",
+  "full": "Zizai Jiasu Inn (Guanqian Street Humble Administrator's Garden)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/200p0b0000005r0rb7590_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0585o12000sqj26ty7BFE_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1m12000ua210ee58E4_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6d12000ub2m0dr0DEF_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5m12000ua2106s5EE5_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.0,
+  "reviews": 733,
+  "spec": {
+   "layout": "Flat, 2 bedrooms",
+   "size": "40 m² in all",
+   "beds": "King + queen & single",
+   "baths": "2",
+   "window": "Yes (courtyard view)",
+   "metro": "7 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "~10 min by taxi, or 2 metro stops"
+   ]
+  ],
+  "good": [
+   "Cheapest two-bathroom flat; walk to the main gardens and museum",
+   "Quiet courtyard and roof terrace"
+  ],
+  "watch": [
+   "Some reviews mention damp and dated fittings",
+   "Listed as smoking permitted"
+  ],
+  "caution": "No photos of this suite"
+ },
+ "sz-one-hotel-yinguo": {
+  "name": "ONE Hotel",
+  "full": "Suzhou ONE Hotel (Guanqian Street Pingjiang Road)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc6a12000bwt0zjy93A6_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5l12000bwt2wxlC578_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4i12000bwt128w5170_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5o12000cn81jb9FA51_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0w12000bwt01uvC220_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.8,
+  "reviews": 6151,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "16–18 m² each",
+   "beds": "Queen + queen",
+   "baths": "One each",
+   "window": "Yes (city view)",
+   "metro": "4 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "Direct metro, 4 stops"
+   ]
+  ],
+  "good": [
+   "Rated 9.8 from 6,200 reviews",
+   "Free snacks and coffee, guest laundry"
+  ],
+  "watch": [
+   "Small rooms",
+   "Same floor not guaranteed"
+  ],
+  "caution": null
+ },
+ "sz-yinxiang-yisu-guanqian": {
+  "name": "Yinxiang",
+  "full": "Suzhou Yinxiang Yisu Inn (Guanqian Street Pingjiang Road)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc0d12000ue7krvc8C7E_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3e12000eyg4yja5E4C_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc0g12000eyg2k526D47_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0202n12000f0vwrat54D1_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5212000eypiec36ED0_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.8,
+  "reviews": 3428,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "20–25 m² each",
+   "beds": "King + king",
+   "baths": "One each",
+   "window": "Yes, both",
+   "metro": "6 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "~12 min by metro, 10–15 by taxi"
+   ]
+  ],
+  "good": [
+   "Rated 9.8, spotless",
+   "Quiet lane off the main shopping street"
+  ],
+  "watch": [
+   "No breakfast or restaurant",
+   "Book only on Trip.com (reviews mention off-platform offers)"
+  ],
+  "caution": null
+ },
+ "sz-liuxiang-lindun": {
+  "name": "Liuxiang",
+  "full": "Suzhou Liuxiang Hotel (Guanqian Street Pingjiang Road)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/200i1a00000193oz88B7C_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0200u120008cmel2j1C36_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0AD1u120009ez0k3z11B6_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1112000cj94c0sE9B8_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200l190000015qrmm04B4_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.6,
+  "reviews": 6819,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "30–35 m² each",
+   "beds": "Queen + queen",
+   "baths": "One each",
+   "window": "Yes",
+   "metro": "3 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "~12 min by taxi"
+   ]
+  ],
+  "good": [
+   "Between the two best old-town streets, metro 3 min away",
+   "9.6 from 6,800 reviews; roof terrace"
+  ],
+  "watch": [
+   "Some reviews mention road-works dust",
+   "Breakfast is extra and pricey"
+  ],
+  "caution": null
+ },
+ "sz-jinling-aster-sanxiang": {
+  "name": "Jinling",
+  "full": "Jinling Aster Hotel Suzhou",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/200m160000010kh1z7538_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/200k160000010f9r8BB62_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6712000deqvmnv17EB_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/2006160000010b7d22675_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3412000deqw1dp040F_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.2,
+  "reviews": 4075,
+  "spec": {
+   "layout": "2 rooms",
+   "size": "25 m² each",
+   "beds": "Queen + queen",
+   "baths": "One each",
+   "window": null,
+   "metro": "2 min",
+   "centre": "Outside the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "~15 min, direct metro"
+   ]
+  ],
+  "good": [
+   "Five-star hotel, metro at the door",
+   "Breakfast with local dishes (extra)"
+  ],
+  "watch": [
+   "3.6–4.4 km from the old town’s main streets",
+   "1992 building; some facilities dated"
+  ],
+  "caution": null
+ },
+ "sz-citadines-jinji-lake": {
+  "name": "Citadines",
+  "full": "Citadines Suzhou Jinji Lake",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/0582212000sp0xhqsC8A1_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5612000bbuhwa7DB6F_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5z12000b9qp8n232A1_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3c12000b9pkd8a03F8_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4l12000b9qn5f690DF_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.4,
+  "reviews": 2774,
+  "spec": {
+   "layout": "Flat, 2 bedrooms",
+   "size": "134 m² in all",
+   "beds": "King + queen",
+   "baths": "2",
+   "window": "Yes, floor-to-ceiling",
+   "metro": "2 min",
+   "centre": "Outside the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "~20 min by taxi"
+   ]
+  ],
+  "good": [
+   "Huge flat with kitchen and washer-dryer",
+   "Metro at the door, mall downstairs"
+  ],
+  "watch": [
+   "Some reviews mention dated fittings and road noise"
+  ],
+  "caution": "Cancellation terms not checked"
+ },
+ "sz-hongfeng-apartment-sip": {
+  "name": "Hongfeng",
+  "full": "Hongfeng Apartment (Suzhou Industrial Park Station Branch)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc4u12000hm77466DD02_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc3q12000hm8mc7s11B8_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/0201512000dthfo7l9DDC_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc6612000dzeaskb3A49_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.5,
+  "reviews": 911,
+  "spec": {
+   "layout": "Flat, 2 bedrooms",
+   "size": "72–78 m² in all",
+   "beds": "King + single",
+   "baths": "1 shared",
+   "window": "Yes (city view)",
+   "metro": "6 min",
+   "centre": "Outside the old town"
+  },
+  "facts": [
+   [
+    "Location",
+    "In the modern business district"
+   ],
+   [
+    "Train station",
+    "Not the one our trains use: a cross-town trip"
+   ]
+  ],
+  "good": [
+   "Biggest by far, with a living room",
+   "18th floor with a city view"
+  ],
+  "watch": [
+   "One bathroom between three",
+   "Single bed for Casper"
+  ],
+  "caution": "Away from the old town"
+ },
+ "sz-phoenix-intl-apartment": {
+  "name": "Phoenix",
+  "full": "Phoenix International Serviced Apartment (Jinji Lake, Gate of the Orient)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc6m12000ry1mhl1B290_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2w12000ry1m3b79CD8_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5j12000t8b9kvsD589_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2712000ry1msp25325_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc4912000ry1ofjxB812_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.3,
+  "reviews": 1174,
+  "spec": {
+   "layout": "Flat, 2 bedrooms",
+   "size": "110 m² in all",
+   "beds": "Queen + double",
+   "baths": "Not stated",
+   "window": null,
+   "metro": "7 min",
+   "centre": "Outside the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "~25 min by taxi"
+   ]
+  ],
+  "good": [
+   "Huge flat with kitchen, washer and dryer",
+   "Near the lake where the New Year show is"
+  ],
+  "watch": [
+   "Some reviews mention dated facilities; photos look staged",
+   "Far from the old town (taxi ~20 min)"
+  ],
+  "caution": "Non-refundable"
+ },
+ "sz-anyi-hotel-guanqian": {
+  "name": "Anyi",
+  "full": "Anyi Hotel (Guanqian Street Pingjiang Road Branch)",
+  "photos": [
+   "https://ak-d.tripcdn.com/images/1mc2112000jv3ai1u3E3F_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc1412000jv403xc0E6F_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2u12000jv3a12i5E36_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc2b12000jv25iiz0643_R_960_660_R5_D.jpg",
+   "https://ak-d.tripcdn.com/images/1mc5512000jv1micm9829_R_960_660_R5_D.jpg"
+  ],
+  "rating": 9.7,
+  "reviews": 3622,
+  "spec": {
+   "layout": "Flat, 2 bedrooms",
+   "size": "40 m² in all",
+   "beds": "Queen + queen",
+   "baths": "1 shared",
+   "window": "Yes (photos)",
+   "metro": "7 min",
+   "centre": "In the old town"
+  },
+  "facts": [
+   [
+    "Train station",
+    "10–15 min by taxi"
+   ]
+  ],
+  "good": [
+   "On the main shopping street, new in 2025",
+   "Two bedrooms with a connecting door"
+  ],
+  "watch": [
+   "Compact, one bathroom",
+   "Entrance is hard to find the first time"
+  ],
+  "caution": "Last unit at this price"
+ }
+}
