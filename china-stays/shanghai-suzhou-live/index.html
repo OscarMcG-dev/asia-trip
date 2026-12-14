@@ -65,7 +65,10 @@ header h1{font-size:31px;font-weight:750;letter-spacing:-.02em;margin:4px 0 12px
 .stay{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;margin-bottom:14px}
 .stay.gone{box-shadow:none;opacity:.72}
 .photos{display:flex;gap:2px;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--raised);height:190px}
-.photos img{height:100%;width:auto;max-width:88%;object-fit:cover;scroll-snap-align:start;flex:none;cursor:zoom-in}
+.photos figure{position:relative;margin:0;height:100%;flex:none;scroll-snap-align:start;max-width:88%}
+.photos img{height:100%;width:auto;max-width:100%;object-fit:cover;display:block;cursor:zoom-in}
+.photos figcaption{position:absolute;left:8px;bottom:8px;padding:2px 8px;border-radius:999px;font:600 11.5px var(--body);background:rgba(10,14,18,.72);color:#fff;max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.photos figure.room figcaption{background:var(--indigo);color:#fff}
 .photos .none{margin:auto;color:var(--muted);font-size:13px}
 .head{padding:12px 14px 4px;display:grid;gap:6px}
 .head .row{display:flex;align-items:baseline;gap:8px;justify-content:space-between}
@@ -99,6 +102,11 @@ header h1{font-size:31px;font-weight:750;letter-spacing:-.02em;margin:4px 0 12px
 .opt .price small{display:block;font-size:11.5px;color:var(--muted)}
 .opt .cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:6px}
 .opt .cells .cell{background:var(--raised)}
+.roomg{display:grid;gap:6px}
+.roomg .rn{font:500 10.5px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--indigo)}
+.thumbs{display:flex;gap:4px;overflow-x:auto}
+.thumbs img{height:62px;width:88px;object-fit:cover;border-radius:7px;flex:none;cursor:zoom-in;background:var(--raised)}
+.thumbs .more{height:62px;min-width:62px;border-radius:7px;display:flex;align-items:center;justify-content:center;background:var(--indigo-soft);color:var(--indigo);font:600 13px var(--mono);cursor:zoom-in;flex:none;border:0}
 .choose{font-size:13px;background:var(--indigo-soft);border-radius:9px;padding:6px 9px}
 .choose small{display:block;font:500 10.5px var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--indigo)}
 .choose b{font-weight:600}
@@ -117,8 +125,13 @@ details.more .panel{margin:8px 0}
 .empty{padding:30px;text-align:center;color:var(--muted)}
 footer{margin-top:28px;display:grid;gap:8px}
 footer .tile{background:var(--surface);border:1px solid var(--line);font-size:13px;color:var(--muted)}
-.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
-.lightbox img{max-width:96vw;max-height:92vh;border-radius:8px}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:9;gap:10px;touch-action:pan-y}
+.lightbox img{max-width:96vw;max-height:80vh;border-radius:8px}
+.lightbox .cap{color:#fff;font-size:13.5px;text-align:center;padding:0 16px}
+.lightbox .cap small{display:block;color:#aab4bd;font:500 12px var(--mono)}
+.lightbox button{all:unset;cursor:pointer;position:absolute;top:50%;transform:translateY(-50%);width:44px;height:64px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:30px;background:rgba(255,255,255,.08);border-radius:10px}
+.lightbox .prev{left:6px} .lightbox .next{right:6px}
+.lightbox .x{top:calc(14px + env(safe-area-inset-top,0px));right:12px;transform:none;height:44px;font-size:24px}
 @media (max-width:560px){
   header h1{font-size:27px}
   .spec3{gap:5px;margin:10px 10px}
@@ -200,13 +213,36 @@ function spark(h){
 }
 const cell = (k, v, cls = '') => v == null || v === '' ? '' : `<div class="cell ${cls}"><small>${esc(k)}</small><span>${v}</span></div>`;
 
+// Galleries opened by the lightbox: each entry is a list of {src, cap, sub}.
+let GAL = [];
+const gal = items => (GAL.push(items), GAL.length - 1);
+const norm = x => String(x || '').trim().toLowerCase();
+// Trip.com's own room types for a target; narrowed to the room the live check picked when there is one.
+function roomsFor(st, t){
+  const all = meta[st.id]?.rooms?.[t.label] || [];
+  const picked = (t.best?.picked || []).map(p => norm(p.name));
+  const hit = picked.length ? all.filter(r => picked.includes(norm(r.room))) : [];
+  return hit.length ? hit : all;
+}
+const roomName = r => r.room.split(/\s+(?:MAX|\[|\()/)[0];
+function roomBlock(r){
+  if (!r.photos?.length && !r.area) return '';
+  const g = gal(r.photos.map((src, j) => ({src, cap: roomName(r), sub: `Room photo ${j + 1} of ${r.photos.length} · ${[r.area, r.beds, r.window].filter(Boolean).join(' · ')}`})));
+  const win = /no window|hallway/i.test(r.window || '') ? 'bad' : (/some rooms/i.test(r.window || '') ? 'warn' : '');
+  const shown = r.photos.slice(0, 4);
+  return `<div class="roomg"><div class="rn">${esc(roomName(r))}</div>
+    ${r.photos.length ? `<div class="thumbs">${shown.map((u, j) => `<img src="${esc(u.replace('_R_960_660_', '_R_300_225_'))}" data-g="${g}" data-i="${j}" alt="${esc(roomName(r))} photo ${j + 1}" loading="lazy">`).join('')}${r.photos.length > shown.length ? `<button class="more" type="button" data-g="${g}" data-i="${shown.length}">+${r.photos.length - shown.length}</button>` : ''}</div>` : ''}
+    <div class="cells">${cell('Size', esc(r.area))}${cell('Beds', esc(r.beds))}${cell('Window', esc(r.window), win)}${cell('Layout', esc(r.layout))}</div></div>`;
+}
+
 function optTile(st, t, i, hist){
   const b = t.best;
   const sub = [PRIV[t.privacy], t.note].filter(Boolean).join(' · ');
   if (!b){
     const why = t.options.flatMap(o => o.missing || []).map(x => x.replace(/\\/g, '')).join('; ') || 'Could not check';
     return `<div class="opt off"><div class="top"><div><div class="lab">${esc(t.label)}</div><div class="cell" style="background:none;padding:0"><small>${esc(sub)}</small></div></div><div class="price">—</div></div>
-      <div class="cells">${cell('Status', esc(/sold out/i.test(why) ? 'Sold out' : why), 'bad')}${i === 0 && st.was ? cell('Was, ' + st.was.on, nz(st.was.total)) : ''}</div></div>`;
+      <div class="cells">${cell('Status', esc(/sold out/i.test(why) ? 'Sold out' : why), 'bad')}${i === 0 && st.was ? cell('Was, ' + st.was.on, nz(st.was.total)) : ''}</div>
+      ${roomsFor(st, t).map(roomBlock).join('')}</div>`;
   }
   const [c, k] = split(b, t.privacy);
   const was = i === 0 && st.was ? st.was.total : (i === 0 && st.found ? st.found.total : null);
@@ -221,6 +257,7 @@ function optTile(st, t, i, hist){
       ${b.left != null && b.left <= 5 ? cell('Left', b.left === 1 ? 'Last one' : `${b.left} of this type`, b.left <= 2 ? 'bad' : 'warn') : cell('Left', 'Plenty', 'good')}
       ${chg ? cell('vs ' + (st.was || st.found).on, chg) : ''}
     </div>
+    ${roomsFor(st, t).map(roomBlock).join('')}
     <div class="choose"><small>On ${SITE[b.site]}, choose</small><b>${esc(pick)}</b></div></div>`;
 }
 
@@ -230,7 +267,13 @@ function card(st, i){
   const [cls, label] = stayStatus(st);
   const from = cheapest(st);
   const sp = m.spec || {};
-  const photos = (m.photos || []).slice(0, 6);
+  const leadT = (a ? [...a.targets].filter(t => t.best).sort((x, y) => x.best.total - y.best.total)[0] : null) || (a ? a.targets[0] : st.targets[0]);
+  const leadRooms = leadT ? roomsFor(st, leadT) : [];
+  const roomPics = leadRooms.flatMap(r => r.photos.slice(0, leadRooms.length > 1 ? 3 : 6).map(src => ({src, cap: roomName(r), sub: [r.area, r.beds, r.window].filter(Boolean).join(' · '), room: true})));
+  const seen = new Set(leadRooms.flatMap(r => r.photos).map(u => u.split('/images/')[1]?.split('_')[0]));
+  const hotelPics = (m.photos || []).filter(u => !seen.has(u.split('/images/')[1]?.split('_')[0])).slice(0, roomPics.length ? 4 : 6).map(src => ({src, cap: 'Hotel', sub: m.full || m.name}));
+  const photos = [...roomPics, ...hotelPics];
+  const pg = gal(photos.map(p => ({src: p.src, cap: p.room ? p.cap : 'Hotel photo', sub: p.sub})));
   const targets = a ? a.targets : st.targets.map(t => ({...t, best: null, options: []}));
   const winCls = /not|no window|hallway/i.test(sp.window || '') || !sp.window ? 'warn' : '';
   const goods = (m.good || []), watch = [...(m.caution ? [m.caution] : []), ...(m.watch || []), ...(m.foreigners_ok && m.foreigners_ok !== true && m.foreigners_ok !== 'yes' ? ['Foreign guests not confirmed'] : [])];
@@ -239,7 +282,7 @@ function card(st, i){
   if (m.privacy_note) facts.push(`<div class="tile">${esc(m.privacy_note)}</div>`);
   const primary = st.sources[0];
   return `<article class="stay ${cls === 'gone' ? 'gone' : ''}" id="${esc(st.id)}">
-    <div class="photos">${photos.length ? photos.map((u, j) => `<img src="${esc(u)}" alt="${esc(m.name)} photo ${j + 1}" loading="lazy">`).join('') : '<span class="none">No photos</span>'}</div>
+    <div class="photos">${photos.length ? photos.map((p, j) => `<figure class="${p.room ? 'room' : ''}"><img src="${esc(p.src)}" data-g="${pg}" data-i="${j}" alt="${esc(p.cap)} photo" loading="lazy"><figcaption>${esc(p.room ? p.cap : 'Hotel')}</figcaption></figure>`).join('') : '<span class="none">No photos</span>'}</div>
     <div class="head">
       <div class="row"><h3>${esc(m.name || st.id)}</h3><span class="from">${from ? 'from ' + nz(from) : '—'}</span></div>
       ${m.full && m.full !== m.name ? `<div class="full">${esc(m.full)}${m.local ? ' · ' + esc(m.local) : ''}</div>` : ''}
@@ -283,6 +326,7 @@ function render(){
   if (filter === 'short') list = list.filter(st => st.shortlist);
   if (filter === 'new') list = list.filter(st => st.new);
   list.sort((x, y) => (cheapest(x) ?? 1e9) - (cheapest(y) ?? 1e9));
+  GAL = [];
   $('#main').innerHTML = list.length ? list.map(card).join('') : '<div class="empty">Nothing here.</div>';
   document.querySelectorAll('#filters .btn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === filter)));
 }
@@ -311,9 +355,23 @@ async function loadAvail(){
   }catch(e){ renderStatus(e.message); }
 }
 
+function openGallery(g, i){
+  const items = GAL[g]; if (!items?.length) return;
+  const lb = document.createElement('div'); lb.className = 'lightbox'; lb.setAttribute('role', 'dialog');
+  lb.innerHTML = `<img alt=""><div class="cap"></div>${items.length > 1 ? '<button class="prev" type="button" aria-label="Previous">‹</button><button class="next" type="button" aria-label="Next">›</button>' : ''}<button class="x" type="button" aria-label="Close">✕</button>`;
+  const show = n => { i = (n + items.length) % items.length; lb.querySelector('img').src = items[i].src; lb.querySelector('.cap').innerHTML = `${esc(items[i].cap)}<small>${esc(items[i].sub || '')}</small>`; };
+  const close = () => { lb.remove(); document.removeEventListener('keydown', key); };
+  const key = e => { if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') show(i + 1); if (e.key === 'ArrowLeft') show(i - 1); };
+  lb.onclick = e => { if (e.target.closest('.prev')) show(i - 1); else if (e.target.closest('.next')) show(i + 1); else if (e.target.closest('.x') || e.target === lb) close(); };
+  let x0 = null;
+  lb.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+  lb.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
+  document.addEventListener('keydown', key);
+  document.body.append(lb); show(i);
+}
 document.addEventListener('click', e => {
-  const img = e.target.closest('.photos img');
-  if (img){ const lb = document.createElement('div'); lb.className = 'lightbox'; lb.innerHTML = `<img src="${esc(img.src)}" alt="">`; lb.onclick = () => lb.remove(); document.body.append(lb); }
+  const el = e.target.closest('[data-g]');
+  if (el) openGallery(+el.dataset.g, +el.dataset.i);
 });
 
 async function boot(){
