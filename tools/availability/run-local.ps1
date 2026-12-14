@@ -34,6 +34,7 @@ try {
   git init -q -b $branch
   git config user.name 'stays-bot (Oscar PC)'
   git config user.email 'stays-bot@users.noreply.github.com'
+  git config core.autocrlf false  # a CRLF warning on stderr would stop the script under ErrorActionPreference=Stop
   git add availability.json
   git commit -qm "Availability (PC) $((Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm'))Z"
   git push -qf https://github.com/OscarMcG-dev/asia-trip.git $branch
